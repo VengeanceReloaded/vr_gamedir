@@ -268,6 +268,7 @@ Profil =
 	VR_TNT = 561,		-- VR: Devin's slot (61) before
 	VR_COBRA = 563,		-- VR: Hamous's slot (63) before
 	VR_JEEP = 662,		-- VR: the ice cream truck's slot (162) before
+	VR_DOC = 580,		-- VR: Willis's slot (80) before
 }
 
 Facts = 
@@ -650,6 +651,7 @@ function HandleEarlyMorningEvents()
 	SetMoneyInSoldierProfile( Profil.VINCE, 0 )
 	SetMoneyInSoldierProfile( Profil.STEVE, 0 )
 	SetMoneyInSoldierProfile( Profil.JENNY, 0 )
+	SetMoneyInSoldierProfile( Profil.VR_DOC, 0 )	-- VR: Doc Koolhan, V:R's doctor, got this in Willis's slot (Vengeance/VRRoles.h)
 
 	-- Vince is no longer expecting money
 	SetFactFalse( Facts.FACT_VINCE_EXPECTING_MONEY )

@@ -178,6 +178,9 @@ Profil =
 	MIGUEL = 57,
 	CARLOS = 58,
 	IRA = 59,
+	VR_SANDMAN = 558,	-- VR: Carlos's slot (58) before (Vengeance/VRProfiles.h)
+	VR_SPARKY = 559,	-- VR: Ira's slot (59) before
+	VR_FRAZZLER = 560,	-- VR: Dimitri's slot (60) before
 	DIMITRI = 60,
 	ROBOT = 62,
 	DYNAMO = 66,
@@ -636,6 +639,15 @@ function RecruitRPCAdditionalHandling( usProfile )
 		AddVolunteers( 2 )
 		AddIntel( 2 )
 	elseif ( usProfile == Profil.IRA ) then
+		AddVolunteers( 2 )
+		AddIntel( 5 )
+	-- VR: V:R's rebels, who used to sit in the slots of Carlos, Ira and Dimitri, bring what those three bring (Vengeance/VRRoles.h)
+	elseif ( usProfile == Profil.VR_SANDMAN ) then
+		AddVolunteers( 2 )
+	elseif ( usProfile == Profil.VR_FRAZZLER ) then
+		AddVolunteers( 2 )
+		AddIntel( 2 )
+	elseif ( usProfile == Profil.VR_SPARKY ) then
 		AddVolunteers( 2 )
 		AddIntel( 5 )
 	end

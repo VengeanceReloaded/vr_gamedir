@@ -104,6 +104,9 @@ Profil =
     MATT      = 148,
     JOEY      = 90,
     VR_HANK   = 647,	-- VR: Keith's slot (147) before (Vengeance/VRProfiles.h)
+    VR_COCKEYE = 639,	-- VR: Doreen's slot (139) before
+    VR_MANUEL = 609,	-- VR: Martha's slot (109) before
+    VR_PACOS  = 590,	-- VR: Joey's slot (90) before
 }
 
 Town = 
@@ -324,9 +327,23 @@ function HandleLoyaltyChangeForNPCAction( ubNPCProfileId )
 		IncrementTownLoyalty( Town.DRASSEN, LOYALTY_BONUS_CHILDREN_FREED_DOREEN_SPARED )
 	end
 
+	-- VR: Cockeye frees the children herself. She used to get this by sitting in Doreen's slot; a copy of
+	-- Doreen's block for her (her script's record 6, action 10 BOOST_TOWN_LOYALTY). Town 2 is hers too (Vengeance/VRRoles.h)
+	if ubNPCProfileId == Profil.VR_COCKEYE then
+		IncrementTownLoyalty( Town.DRASSEN, LOYALTY_BONUS_CHILDREN_FREED_DOREEN_SPARED )
+	end
+
     -- If Joey is still alive
 	if ubNPCProfileId == Profil.MARTHA then
 		if ( CheckMercIsDead(Profil.JOEY) == false ) then 
+			IncrementTownLoyalty( Town.CAMBRIA, LOYALTY_BONUS_MARTHA_WHEN_JOEY_RESCUED )
+		end
+	end
+
+	-- VR: Manuel's boy Pacos is home and alive. Manuel used to get this by sitting in Martha's slot; a copy of
+	-- Martha's block for him (his script's record 19, action 10 BOOST_TOWN_LOYALTY). Town 6 is his town too (Vengeance/VRRoles.h)
+	if ubNPCProfileId == Profil.VR_MANUEL then
+		if ( CheckMercIsDead(Profil.VR_PACOS) == false ) then
 			IncrementTownLoyalty( Town.CAMBRIA, LOYALTY_BONUS_MARTHA_WHEN_JOEY_RESCUED )
 		end
 	end

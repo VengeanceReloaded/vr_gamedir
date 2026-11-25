@@ -7,6 +7,7 @@ Facts =
 	FACT_SKYRIDER_CLOSE_TO_CHOPPER = 43,
 	FACT_MARIA_ESCORTED_AT_LEATHER_SHOP = 117,
 	FACT_JOEY_NEAR_MARTHA = 110,
+	VR_FACT_PACOS_NEAR_MANUEL = 615,	-- VR: copy of 110 for Pacos and Manuel (Vengeance/VRStoryNumbers.h)
 	FACT_JOHN_ALIVE = 190,
 	FACT_MARY_OR_JOHN_ARRIVED = 192,
 	FACT_CHALICE_STOLEN = 184,
@@ -150,6 +151,7 @@ Profil =
 	MARIA = 88,
 	ANGEL = 89,
 	JOEY = 90,
+	VR_PACOS = 590,	-- VR: Joey's slot (90) before (Vengeance/VRProfiles.h)
 	TONY = 91,
 	FRANK = 92,
 	SPIKE = 93,
@@ -521,6 +523,11 @@ function HandleAtNewGridNo( ProfileId )
 			elseif ( ProfileId == Profil.JOEY and CheckNPCSectorBool( Profil.JOEY, 8, SectorY.MAP_ROW_G, 0) == true and CheckFact(Facts.FACT_JOEY_NEAR_MARTHA,0) == true ) then
 					ActionStopMerc(Profil.JOEY)
 					TriggerNPCRecord( Profil.JOEY, 9 )
+			-- VR: Pacos, V:R's runaway boy, home with Manuel in G8. He used to do this by sitting in Joey's slot; a copy
+			-- of Joey's block for him, with V:R's copy of fact 110 (Vengeance/VRRoles.h)
+			elseif ( ProfileId == Profil.VR_PACOS and CheckNPCSectorBool( Profil.VR_PACOS, 8, SectorY.MAP_ROW_G, 0) == true and CheckFact(Facts.VR_FACT_PACOS_NEAR_MANUEL,0) == true ) then
+					ActionStopMerc(Profil.VR_PACOS)
+					TriggerNPCRecord( Profil.VR_PACOS, 9 )
 			end
 		
 		-- Drassen stuff for John & Mary

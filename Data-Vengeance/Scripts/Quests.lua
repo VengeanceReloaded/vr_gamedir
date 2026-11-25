@@ -37,6 +37,9 @@ nQuests =
 	QUEST_HELD_IN_TIXA = 27,
 	-- VR: V:R's copy of quest 10 for Hank, who used to run it from Keith's slot (Vengeance/VRStoryNumbers.h, VRRoles.h)
 	VR_QUEST_HANKS_NEIGHBOURS = 140,
+	-- VR: V:R's copies of quests 5 and 20 for Pacos and Manuel, and for Cockeye (Vengeance/VRStoryNumbers.h)
+	VR_QUEST_RUNAWAY_BOY = 141,
+	VR_QUEST_FREE_CHILDREN = 142,
 	-- max Quests 254
 }
 
@@ -147,6 +150,11 @@ function InternalEndQuest( ubQuest, sSectorX, sSectorY, fUpdateHistory )
 		-- VR: Hank's quest gives what quest 10 gave while it was his (the same reward points)
 		elseif ( ubQuest == nQuests.VR_QUEST_HANKS_NEIGHBOURS ) then
 				GiveQuestRewardPoint( sSectorX, sSectorY, 6, NO_PROFILE )
+		-- VR: the runaway boy's and the sweatshop's quests give what quests 5 and 20 gave while they were theirs
+		elseif ( ubQuest == nQuests.VR_QUEST_RUNAWAY_BOY ) then
+				GiveQuestRewardPoint( sSectorX, sSectorY, 5, NO_PROFILE )
+		elseif ( ubQuest == nQuests.VR_QUEST_FREE_CHILDREN ) then
+				GiveQuestRewardPoint( sSectorX, sSectorY, 4, NO_PROFILE )
 		elseif ( ubQuest == nQuests.QUEST_KINGPIN_MONEY ) then
 				GiveQuestRewardPoint( sSectorX, sSectorY, 6, NO_PROFILE )		
 		elseif ( ubQuest == nQuests.QUEST_BLOODCATS ) then
