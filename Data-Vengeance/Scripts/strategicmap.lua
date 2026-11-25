@@ -425,6 +425,10 @@ FactorySpecialValues =
 -- The code checks that too and won't allow us to even turn a factory on in this case, so the player knows he has something else to do first.
 function SetFactoryLeftoverProgress(sSectorX, sSectorY, bSectorZ, usFacilityType, usProductionNumber, sProgressLeft)
 	
+	-- VR: switched off: later 1.13 addition: factories gated by Arulco's sectors and 1.13's facility numbers. V:R's
+	-- VR: switched off: FacilityTypes.xml has no production lines, and there 5, 15, 23, 24, 25 are other facilities (Munitions Factory,
+	-- VR: switched off: Laboratory, Town Pharmacy, Public Aid Station, Snack and Shack) (B-S2, 2026-11-25)
+	--[[
 	if ( bSectorZ == 0 ) then
 	
 		if ( sSectorX == 13 and sSectorY == SectorY.MAP_ROW_C and usFacilityType == 23 ) then
@@ -457,6 +461,7 @@ function SetFactoryLeftoverProgress(sSectorX, sSectorY, bSectorZ, usFacilityType
 		end
 		
 	end
+	]]
 	
 end
 
@@ -466,6 +471,10 @@ function GetFactoryLeftoverProgress(sSectorX, sSectorY, bSectorZ, usFacilityType
 	
 	val = -1
 	
+	-- VR: switched off: later 1.13 addition: factories gated by Arulco's sectors and 1.13's facility numbers. V:R's
+	-- VR: switched off: FacilityTypes.xml has no production lines, and there 5, 15, 23, 24, 25 are other facilities (Munitions Factory,
+	-- VR: switched off: Laboratory, Town Pharmacy, Public Aid Station, Snack and Shack) (B-S2, 2026-11-25)
+	--[[
 	if ( bSectorZ == 0 ) then
 	
 		if ( sSectorX == 13 and sSectorY == SectorY.MAP_ROW_C and usFacilityType == 23 ) then
@@ -539,6 +548,7 @@ function GetFactoryLeftoverProgress(sSectorX, sSectorY, bSectorZ, usFacilityType
 		end
 		
 	end
+	]]
 	
 	return val
 
@@ -955,6 +965,9 @@ function HandleSectorTacticalEntry( sSectorX, sSectorY, bSectorZ, fHasEverBeenPl
 				
 			end
 			
+			-- VR: switched off: later 1.13 addition: San Mona's black market by Arulco geography. On V:R's C6 it would unlock
+			-- VR: switched off: whatever door is at 12834, and guard tile 13312 is a wall there (B-S8, 2026-11-25)
+			--[[
 			-- if we haven't pissed of the black market, spawn dealer
 			if ( CheckCivGroupHostile(CivGroup.BLACKMARKET_GROUP) == false ) then
 				
@@ -967,6 +980,7 @@ function HandleSectorTacticalEntry( sSectorX, sSectorY, bSectorZ, fHasEverBeenPl
 				CreateArmedCivilain(CivGroup.BLACKMARKET_GROUP, SoldierClass.SOLDIER_CLASS_ELITE, 13312, 0)
 				CreateArmedCivilain(CivGroup.BLACKMARKET_GROUP, SoldierClass.SOLDIER_CLASS_ELITE, 12995, 0)
 			end
+			]]
 			
 		elseif ( sSectorX == 5 and sSectorY == SectorY.MAP_ROW_C) then
 			-- only add merchants if Kingpin is alive and not hostile towards us
@@ -1107,6 +1121,9 @@ MapSymbols = {
 function GetIntelAndQuestMapData( aLevel )
 
 	-- surface
+	-- VR: switched off: later 1.13 addition: quest-map markers with hints about Arulco's places and 1.13's quests,
+	-- VR: switched off: several of whose numbers V:R's characters use with other stories; V:R's own markers are to be written (B-S10, 2026-11-25)
+	--[[
 	if ( aLevel == 0 ) then
 		
 		-- mark sectors related to quests		
@@ -1281,4 +1298,5 @@ function GetIntelAndQuestMapData( aLevel )
 		end
 		
 	end
+	]]
 end

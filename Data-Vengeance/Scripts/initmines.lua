@@ -52,6 +52,7 @@ calls to this script:
 
 -- Initialize the pseudo random number generator
 math.randomseed( os.time() ); math.random(); math.random(); math.random()
+math.randomseed( os.time() + math.floor( os.clock() * 1000 ) ); math.random(); math.random(); math.random()	-- VR: the game loads this script afresh for each call, so a seed of os.time() alone gives two calls in the same second the same numbers; os.clock() (time since the game started, in milliseconds here) differs between them
 -- http://lua-users.org/wiki/MathLibraryTutorial
 
 MineType = { Silver = 0, Gold = 1, Oil = 2 }

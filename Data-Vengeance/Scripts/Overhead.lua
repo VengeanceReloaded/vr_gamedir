@@ -1765,6 +1765,9 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 				
 			end
 			
+		-- VR: switched off: later 1.13 addition: gives item 1761, which is 'Nada' in V:R, and replaces wall tiles on
+		-- VR: switched off: V:R's maps with build_29.sti pieces chosen for 1.13's tilesets (B-O, 2026-11-25)
+		--[[
 		elseif ( sLuaactionid == InteractiveAction.TAKE_FIRE_EXTINGUISHER_1 ) then
 		
 			-- 1761 fire extinguisher
@@ -1783,6 +1786,7 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 			-- the empty wall is in another tileset
 			DestroyAndReplaceDecal(sGridNo - 160, "build_29.sti", 9)
 		
+		]]
 		end
 		
 	end
@@ -1807,6 +1811,9 @@ PhotoFlag =
 -- sIntelPrice: price of item in intel
 -- sOptimalNumber: how many items the trader should have at maximum
 function AddArmsDealerAdditionalIntelData()
+	-- VR: switched off: later 1.13 addition: stock for 1.13's black-market dealer 68 in San Mona; V:R has no dealer 68
+	-- VR: switched off: and items 1735-1738 and 1744 are 'Nada' in V:R (B-O, 2026-11-25)
+	--[[
 	
 	-- price is affected by player progress - on higher progress items get cheaper (as they are less useful at that point)
 	progress = CurrentPlayerProgressPercentage()
@@ -1880,6 +1887,7 @@ function AddArmsDealerAdditionalIntelData()
 	AddArmsDealerAdditionalIntelDataItem(68, 1538, 1 * ratio, 5)	-- Stim
 	AddArmsDealerAdditionalIntelDataItem(68, 1744, 7 * ratio, 2)	-- Ballistic Shield
 	
+	]]
 end
 
 function SetPhotoState( aIndex, aState )
@@ -2056,6 +2064,8 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 		
 		-- Tixa
 		elseif ( (sSectorY == SectorY.MAP_ROW_J) and (sSectorX == 9) ) then
+		-- VR: switched off: later 1.13 addition: photo of Tixa's torture room; V:R's J9 is a desert sector (B-O, 2026-11-25)
+		--[[
 		
 			if ((room == 19) or (room == 20) or (room == 21)) then
 			
@@ -2068,9 +2078,12 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				end
 				
 			end
+		]]
 		
 		-- Balime
 		elseif ( (sSectorY == SectorY.MAP_ROW_L) and (sSectorX == 12) ) then
+		-- VR: switched off: later 1.13 addition: photo of Balime's museum; V:R's L12 is Malino (B-O, 2026-11-25)
+		--[[
 		
 			if ((room == 37) ) then
 			
@@ -2083,9 +2096,12 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				end
 				
 			end
+		]]
 		
 		-- Grumm
 		elseif ( (sSectorY == SectorY.MAP_ROW_G) and (sSectorX == 2) ) then
+		-- VR: switched off: later 1.13 addition: photo of Grumm's radioactive works; V:R's G2 is Doran (B-O, 2026-11-25)
+		--[[
 		
 			if ((room == 1) or (room == 7) or (room == 8)) then
 			
@@ -2098,9 +2114,12 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				end
 				
 			end
+		]]
 		
 		-- Meduna
 		elseif ( (sSectorY == SectorY.MAP_ROW_N) and (sSectorX == 5) ) then
+		-- VR: switched off: later 1.13 addition: photo of Meduna arena's royal lodge; V:R's N5 is Burton (B-O, 2026-11-25)
+		--[[
 		
 			if ((room == 17) ) then
 			
@@ -2113,6 +2132,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				end
 				
 			end
+		]]
 			
 		elseif ( (sSectorY == SectorY.MAP_ROW_N) and (sSectorX == 4) ) then
 		
@@ -2179,6 +2199,9 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 	
 		-- Tixa
 		if ( (sSectorY == SectorY.MAP_ROW_J) and (sSectorX == 9) ) then
+		-- VR: switched off: later 1.13 addition: photo of Tixa's basement torture rooms; V:R's J9 is not Tixa, and the rooms
+		-- VR: switched off: exist on V:R's map, so it would fire (B-O, 2026-11-25)
+		--[[
 		
 			if ((room == 3) or (room == 9) or (room == 10) or (room == 12)) then
 			
@@ -2191,6 +2214,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				end
 				
 			end
+		]]
 			
 		-- Orta
 		elseif ( (sSectorY == SectorY.MAP_ROW_K) and (sSectorX == 4) ) then
@@ -2229,6 +2253,9 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 			
 		-- Meduna
 		elseif ( (sSectorY == SectorY.MAP_ROW_P) and (sSectorX == 3) ) then
+		-- VR: switched off: later 1.13 addition: photo of Meduna's bunker control room; V:R's P3 is Burton, and room 24
+		-- VR: switched off: exists on V:R's map, so it would fire (B-O, 2026-11-25)
+		--[[
 		
 			if ((room == 24) ) then
 			
@@ -2241,6 +2268,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				end
 				
 			end
+		]]
 		
 		end
 		
@@ -3063,8 +3091,11 @@ function HandleAdditionalDialogue(sSectorX, sSectorY, bSectorZ, ubProfile, iFace
 				-- Alma base
 				if ( (sSectorX == 13) and (sSectorY == SectorY.MAP_ROW_H) ) then		SetAdditionalDialogue(ubProfile, iFaceIndex, "Speech//Additional//Buns_chaotic//almabase.mp3", "This must be where the savant has set up shop. Very impressive.")
 				
+				-- VR: switched off: later 1.13 addition: Buns' comment on 1.13's Hicks farm; V:R's F10 is a distribution centre (B-O, 2026-11-25)
+				--[[
 				-- Hicks farm
 				elseif ( (sSectorX == 10) and (sSectorY == SectorY.MAP_ROW_F) ) then	SetAdditionalDialogue(ubProfile, iFaceIndex, "Speech//Additional//Buns_chaotic//hicksfarm.ogg", "Nothing but crude brutes. The savant would not ally with them... at least... I hope not.")
+				]]
 		
 				end
 				

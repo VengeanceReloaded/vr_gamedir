@@ -1,4 +1,5 @@
 math.randomseed( os.time() ); math.random(); math.random(); math.random()
+math.randomseed( os.time() + math.floor( os.clock() * 1000 ) ); math.random(); math.random(); math.random()	-- VR: the game loads this script afresh for each call, so a seed of os.time() alone gives two calls in the same second the same numbers; os.clock() (time since the game started, in milliseconds here) differs between them
 
 local MAX_EMAIL_LINES = 10 		-- Max number of lines can be shown in a message
 local MAX_MESSAGES_PAGE = 18 	-- Max number of messages per page
@@ -590,7 +591,11 @@ function HandleEarlyMorningEvents()
 	-- their block for them, with the same five stops (Vengeance/VRRoles.h)
 	COBRAid,COBRAx,COBRAy,COBRAz = CheckNPCinSector(Profil.VR_COBRA)
 
-	if ( CheckNPCLife(Profil.VR_COBRA) > 0 and CheckMercIsDead (Profil.VR_COBRA) == false and CheckMercIsDead (Profil.VR_JEEP) == false and (not ( (gWorldSectorX == COBRAx) and (gWorldSectorY == COBRAy) and (gWorldSectorZ == 0) )) ) then
+	-- not while Cobra is hired or the Jeep is the player's: 1.13's C++ before this script checked that (FindSoldierByProfileID
+	-- with player mercs only), the script lost it. WhatKindOfMercAmI() looks at player mercs only and gives 0 for none
+	if ( CheckNPCLife(Profil.VR_COBRA) > 0 and CheckMercIsDead (Profil.VR_COBRA) == false and CheckMercIsDead (Profil.VR_JEEP) == false
+		and WhatKindOfMercAmI(Profil.VR_COBRA) == 0 and WhatKindOfMercAmI(Profil.VR_JEEP) == 0
+		and (not ( (gWorldSectorX == COBRAx) and (gWorldSectorY == COBRAy) and (gWorldSectorZ == 0) )) ) then
 
 		-- Ok, COBRA's sector not loaded, so time to move!
 		-- Might be same sector as before, if so, oh well!
