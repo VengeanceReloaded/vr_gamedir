@@ -103,6 +103,7 @@ Profil =
     AUNTIE    = 76,
     MATT      = 148,
     JOEY      = 90,
+    VR_HANK   = 647,	-- VR: Keith's slot (147) before (Vengeance/VRProfiles.h)
 }
 
 Town = 
@@ -332,6 +333,13 @@ function HandleLoyaltyChangeForNPCAction( ubNPCProfileId )
 
     -- Hillbilly problem solved
 	if ubNPCProfileId == Profil.KEITH then
+		IncrementTownLoyalty( Town.CAMBRIA, LOYALTY_BONUS_KEITH_WHEN_HILLBILLY_SOLVED )
+	end
+
+	-- VR: Hank's neighbours (Babyface and Dick) dealt with. He used to get this by sitting in Keith's slot; a copy of
+	-- Keith's block for him (his script's record 19, action 10 BOOST_TOWN_LOYALTY, calls this). He keeps shop in G9 as
+	-- Keith does, town 6 (Town.CAMBRIA here; Salinas in V:R's town names) (Vengeance/VRRoles.h)
+	if ubNPCProfileId == Profil.VR_HANK then
 		IncrementTownLoyalty( Town.CAMBRIA, LOYALTY_BONUS_KEITH_WHEN_HILLBILLY_SOLVED )
 	end
 

@@ -35,6 +35,8 @@ nQuests =
 	QUEST_KILL_DEIDRANNA = 25,				-- Start quest 50, End quest 51
 	QUEST_KINGPIN_ANGEL_MARIA = 26,
 	QUEST_HELD_IN_TIXA = 27,
+	-- VR: V:R's copy of quest 10 for Hank, who used to run it from Keith's slot (Vengeance/VRStoryNumbers.h, VRRoles.h)
+	VR_QUEST_HANKS_NEIGHBOURS = 140,
 	-- max Quests 254
 }
 
@@ -141,6 +143,9 @@ function InternalEndQuest( ubQuest, sSectorX, sSectorY, fUpdateHistory )
 		elseif ( ubQuest == nQuests.QUEST_ESCORT_TOURISTS ) then
 				GiveQuestRewardPoint( sSectorX, sSectorY, 5, NO_PROFILE )	
 		elseif ( ubQuest == nQuests.QUEST_ARMY_FARM ) then
+				GiveQuestRewardPoint( sSectorX, sSectorY, 6, NO_PROFILE )
+		-- VR: Hank's quest gives what quest 10 gave while it was his (the same reward points)
+		elseif ( ubQuest == nQuests.VR_QUEST_HANKS_NEIGHBOURS ) then
 				GiveQuestRewardPoint( sSectorX, sSectorY, 6, NO_PROFILE )
 		elseif ( ubQuest == nQuests.QUEST_KINGPIN_MONEY ) then
 				GiveQuestRewardPoint( sSectorX, sSectorY, 6, NO_PROFILE )		

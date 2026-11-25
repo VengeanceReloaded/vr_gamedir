@@ -374,6 +374,7 @@ Profil =
 	Gabby = 104,
 	Bob = 84,
 	Devin = 61,
+	VR_TNT = 561,	-- VR: Devin's slot (61) before (Vengeance/VRProfiles.h)
 }
 
 local DIF_LEVEL_EASY = 1
@@ -500,6 +501,10 @@ function InitNPCs()
 
 	-- Set up Devin so he will be placed
 	SetNPCData1 ( Profil.Devin, 3 )
+
+	-- VR: TNT travels as Devin does (StrategicEventHandler.lua); he used to sit in Devin's slot and get the line above.
+	-- Set him up the same way so he is placed on the first morning (Vengeance/VRRoles.h)
+	SetNPCData1 ( Profil.VR_TNT, 3 )
 end
 
 function InitNewGame()

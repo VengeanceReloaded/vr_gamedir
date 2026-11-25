@@ -262,6 +262,11 @@ Profil =
 	MADAME = 107,
 	JOHN = 118,
 	MARY = 119,
+	-- VR: V:R's characters who used to borrow a behaviour of this script by sitting in a 1.13 slot have numbers of
+	-- their own now (Vengeance/VRProfiles.h); the behaviour is copied for them below (Vengeance/VRRoles.h)
+	VR_TNT = 561,		-- VR: Devin's slot (61) before
+	VR_COBRA = 563,		-- VR: Hamous's slot (63) before
+	VR_JEEP = 662,		-- VR: the ice cream truck's slot (162) before
 }
 
 Facts = 
@@ -428,7 +433,9 @@ local gubCambriaMedicalObjects
 
 function HandleEarlyMorningEvents()
 
-	for i = 0, 254 do
+	-- VR: up to 999 instead of 254: V:R's characters have profile numbers up to 719 (NUM_PROFILES is 1000 in the V:R
+	-- executable), and the old executable reset their flags here while they sat in slots below 255
+	for i = 0, 999 do
 		if ( WhoIs(ProfileType.RPC,i) == i or WhoIs(ProfileType.NPC,i) == i or WhoIs(ProfileType.Vehicle,i) == i ) then
 			-- Set FALSE
 			-- Loop through all *NPCs* and reset "default response used recently" flags
@@ -510,6 +517,42 @@ function HandleEarlyMorningEvents()
 		end
 	end
 
+	-- VR: TNT, V:R's travelling explosives dealer. He used to do this by sitting in Devin's slot; a copy of Devin's
+	-- block for him, with the same five stops. His counter starts at 3 in GameInit.lua (InitNPCs), so he is placed
+	-- on the first morning (Vengeance/VRRoles.h)
+	if ( CheckLastDateSpokenTot(Profil.VR_TNT) == 0 ) then
+
+		TNTData = CheckNPCData1 (Profil.VR_TNT)
+		i = TNTData + 1
+		SetNPCData1 (Profil.VR_TNT,i)
+
+		if ( CheckNPCData1 (Profil.VR_TNT) > 3 ) then
+			TNTid,TNTx,TNTy,TNTz = CheckNPCinSector(Profil.VR_TNT)
+			if ( not ( (gWorldSectorX == TNTx) and (gWorldSectorY == TNTy) and (gWorldSectorZ == 0) ) ) then
+
+				-- Ok, TNT's sector not loaded, so time to move!
+				-- Might be same sector as before, if so, oh well!
+				p = math.random(1, 5)
+				if ( p == 1 ) then
+					--G9
+					AddNPCtoSector (Profil.VR_TNT,9,7,0)
+				elseif ( p == 2 ) then
+					--D13
+					AddNPCtoSector (Profil.VR_TNT,13,4,0)
+				elseif ( p == 3 ) then
+					--C5
+					AddNPCtoSector (Profil.VR_TNT,5,3,0)
+				elseif ( p == 4 ) then
+					--H2
+					AddNPCtoSector (Profil.VR_TNT,2,8,0)
+				elseif ( p == 5 ) then
+					--C6
+					AddNPCtoSector (Profil.VR_TNT,6,3,0)
+				end
+			end
+		end
+	end
+
 	-- Stop moving the truck if Hamous is dead!!
 	-- Stop moving them if the player has the truck or Hamous is hired!
 	
@@ -540,6 +583,38 @@ function HandleEarlyMorningEvents()
 			-- D9
 			AddNPCtoSector (Profil.HAMOUS,9,4,0) 
 			AddNPCtoSector (Profil.PROF_ICECREAM,9,4,0) 
+		end
+	end
+
+	-- VR: Cobra and his Jeep, who used to do this by sitting in the slots of Hamous and the ice cream truck; a copy of
+	-- their block for them, with the same five stops (Vengeance/VRRoles.h)
+	COBRAid,COBRAx,COBRAy,COBRAz = CheckNPCinSector(Profil.VR_COBRA)
+
+	if ( CheckNPCLife(Profil.VR_COBRA) > 0 and CheckMercIsDead (Profil.VR_COBRA) == false and CheckMercIsDead (Profil.VR_JEEP) == false and (not ( (gWorldSectorX == COBRAx) and (gWorldSectorY == COBRAy) and (gWorldSectorZ == 0) )) ) then
+
+		-- Ok, COBRA's sector not loaded, so time to move!
+		-- Might be same sector as before, if so, oh well!
+		i = math.random(1, 5)
+		if i == 1 then
+			-- G6
+			AddNPCtoSector (Profil.VR_COBRA,6,7,0)
+			AddNPCtoSector (Profil.VR_JEEP,6,7,0)
+		elseif i == 2 then
+			-- F12
+			AddNPCtoSector (Profil.VR_COBRA,12,6,0)
+			AddNPCtoSector (Profil.VR_JEEP,12,6,0)
+		elseif i == 3 then
+			-- D7
+			AddNPCtoSector (Profil.VR_COBRA,7,4,0)
+			AddNPCtoSector (Profil.VR_JEEP,7,4,0)
+		elseif i == 4 then
+			-- D3
+			AddNPCtoSector (Profil.VR_COBRA,3,4,0)
+			AddNPCtoSector (Profil.VR_JEEP,3,4,0)
+		elseif i == 5 then
+			-- D9
+			AddNPCtoSector (Profil.VR_COBRA,9,4,0)
+			AddNPCtoSector (Profil.VR_JEEP,9,4,0)
 		end
 	end
 
