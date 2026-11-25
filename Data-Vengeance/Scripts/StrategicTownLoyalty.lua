@@ -351,7 +351,7 @@ function HandleLoyaltyChangeForNPCAction( ubNPCProfileId )
 
 	-- VR: a new reward, not a copy of a slot's: Larissa (632), the nurse, when Gordon has been calmed down and hired
 	-- (her record 7 ends quest 133 with action 10 BOOST_TOWN_LOYALTY). Her town, 6 in her profile, gains what Martha's
-	-- reward gives (15 points). Amounts chosen on 26 Nov; the penalty (records 8 and 9, action 11, which 1.13 has
+	-- reward gives (15 points). Amounts chosen on 25 Nov; the penalty (records 8 and 9, action 11, which 1.13 has
 	-- switched off) is in Vengeance\VRGordon in the source
 	if ubNPCProfileId == Profil.VR_LARISSA then
 		IncrementTownLoyalty( Town.CAMBRIA, LOYALTY_BONUS_MARTHA_WHEN_JOEY_RESCUED )
