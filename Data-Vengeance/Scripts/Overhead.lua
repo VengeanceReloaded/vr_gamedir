@@ -1234,9 +1234,10 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 		-- hacking this pc lowers hacking difficulty in other places
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_CENTRALSAM_PC_3 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "It seems all of the SAM sites are connected to the Meduna SAM.")
+				-- VR: V:R calls Meduna Burton (N3 Burton Airport, N4 Burton SAM Site), 2026-11-26
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "It seems all of the SAM sites are connected to the Burton SAM.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Perhaps you can hack it remotely?")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "... Establishing connection to Meduna air control")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "... Establishing connection to Burton air control")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "... Password: ********")		
 
 				-- depending on how good we are, this might work
@@ -1247,7 +1248,7 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "... rm: You have no permission for this command")
 					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "... sudo rm -rf *")
 					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "... ...")
-					SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN,     "We successfully hacked the server, hacking in Meduna SAM will now be easier.")
+					SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN,     "We successfully hacked the server, hacking in Burton SAM will now be easier.")
 					SetScreenMsg(FontColour.FONT_MCOLOR_RED,     "... Automated server disconnect")
 					SetModderLUAFact(sLuaactionid, ActionState.STATE_GAVEREWARD_END)
 				else
@@ -1326,7 +1327,8 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 			end	
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_MEDUNASAM_COMPUTERBANK_1 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "This station keeps track of all aircraft arriving in Meduna airport.")
+				-- VR: V:R calls Meduna Burton (N3 Burton Airport, N4 Burton SAM Site), 2026-11-26
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "This station keeps track of all aircraft arriving in Burton Airport.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Cargo planes from foreign countries seem to arrive frequently.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "It seems the army is significantly employing foreign mercenaries.")
 			end		
