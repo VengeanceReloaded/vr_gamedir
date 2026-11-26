@@ -492,17 +492,21 @@ function HandleAtNewGridNo( ProfileId )
 			end	
 		end
 	
+		-- VR: Skyrider is hired, not escorted (Andrzej, 26 Nov 2026). Hired (on the team, not an EPC) and close to his chopper
+		-- in B13 for the first time, he stops and says his arrival lines (record 15). The helicopter is not set up here: it
+		-- becomes the player's with its sector (the V:R executable, Vengeance/VRPilot).
+		if ( ProfileId == Profil.SKYRIDER and WhatKindOfMercAmI( ProfileId ) == What.MERC_TYPE__NPC and CheckFact( Facts.FACT_SKYRIDER_CLOSE_TO_CHOPPER, ProfileId ) == false and CheckNPCSectorBool( Profil.SKYRIDER, 13, SectorY.MAP_ROW_B, 0 ) == true and PythSpacesAway( Profil.SKYRIDER,8842 ) < 11 ) then
+			ActionStopMerc(Profil.SKYRIDER)
+			SetFactTrue( Facts.FACT_SKYRIDER_CLOSE_TO_CHOPPER )
+			TriggerNPCRecord( Profil.SKYRIDER, 15 )
+		end
+	
 		if ( WhatKindOfMercAmI (ProfileId) == What.MERC_TYPE__EPC ) then -- what EPC
 		
-			-- Skyrider
-			if ( ProfileId == Profil.SKYRIDER and CheckNPCSectorBool( Profil.SKYRIDER, 13, SectorY.MAP_ROW_B, 0 ) == true and PythSpacesAway( Profil.SKYRIDER,8842 ) < 11 ) then
-					ActionStopMerc(Profil.SKYRIDER)
-					SetFactTrue( Facts.FACT_SKYRIDER_CLOSE_TO_CHOPPER )
-					TriggerNPCRecord( Profil.SKYRIDER, 15 )
-					SetUpHelicopterForPlayer( 13, SectorY.MAP_ROW_B, Profil.SKYRIDER, 163 ) -- 163 helicopter
+			-- VR: Skyrider is never escorted any more; 1.13's branch for him here took him off the team and set up the helicopter
 			
 			-- Mary & John				
-			elseif ( ( CheckNPCSectorBool( Profil.MARY, 13, SectorY.MAP_ROW_B, 0 ) == true ) or ( CheckNPCSectorBool( Profil.JOHN, 13, SectorY.MAP_ROW_B, 0 ) == true ) ) then
+			if ( ( CheckNPCSectorBool( Profil.MARY, 13, SectorY.MAP_ROW_B, 0 ) == true ) or ( CheckNPCSectorBool( Profil.JOHN, 13, SectorY.MAP_ROW_B, 0 ) == true ) ) then
 					
 					-- Mary	
 					if ( ProfileId == Profil.MARY ) then

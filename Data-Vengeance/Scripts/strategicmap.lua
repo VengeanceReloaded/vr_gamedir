@@ -1239,11 +1239,9 @@ function GetIntelAndQuestMapData( aLevel )
 			
 		end
     
-    if ( gubQuest( Quests.QUEST_ESCORT_SKYRIDER ) == qStatus.QUESTINPROGRESS ) then
-			
-			SetIntelAndQuestMapDataForSector(13, 2, -1, MapSymbols.HELI, "Escort Skyrider here", "")
-					
-		elseif ( gubQuest( Quests.QUEST_ESCORT_SKYRIDER ) == qStatus.QUESTNOTSTARTED and gubQuest( Quests.QUEST_CHOPPER_PILOT ) == qStatus.QUESTINPROGRESS ) then
+    -- VR: no escort of Skyrider (Andrzej, 26 Nov 2026): quest 17 never starts, so no "Escort Skyrider here" marker,
+    -- and finding him does not wait for it
+    if ( gubQuest( Quests.QUEST_CHOPPER_PILOT ) == qStatus.QUESTINPROGRESS ) then
 			
 			-- list all possible sectors where Skyrider might hide
 			SetIntelAndQuestMapDataForSector(15, 2, -1, MapSymbols.QUESTIONMARK_BLUE, "Find chopper pilot", "")
