@@ -511,12 +511,9 @@ function HandleAtNewGridNo( ProfileId )
 						HandleJohnArrival( Profil.JOHN )
 					end
 					
-			-- Maria		
-			elseif ( ProfileId == Profil.MARIA and CheckNPCSectorBool( Profil.MARIA, 6, SectorY.MAP_ROW_C, 0) == true and CheckFact(Facts.FACT_MARIA_ESCORTED_AT_LEATHER_SHOP,Profil.MARIA) == true ) then
-			
-				if ( NPCInRoom( Profil.ANGEL, 2 ) == true ) then
-					TriggerNPCRecord( Profil.ANGEL, 12 )
-				end
+			-- VR: Maria lives in Angel's shop from the start and is never escorted there; 1.13's rescue quest
+			-- (QUEST_RESCUE_MARIA) is switched off, and with it this branch that began the reunion (Angel's record 12)
+			-- (Andrzej, 27 Nov 2026)
 
 			-- Joey
 			elseif ( ProfileId == Profil.JOEY and CheckNPCSectorBool( Profil.JOEY, 8, SectorY.MAP_ROW_G, 0) == true and CheckFact(Facts.FACT_JOEY_NEAR_MARTHA,0) == true ) then

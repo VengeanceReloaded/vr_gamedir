@@ -375,6 +375,7 @@ Profil =
 	Bob = 84,
 	Devin = 61,
 	VR_TNT = 561,	-- VR: Devin's slot (61) before (Vengeance/VRProfiles.h)
+	Maria = 88,
 }
 
 local DIF_LEVEL_EASY = 1
@@ -505,6 +506,13 @@ function InitNPCs()
 	-- VR: TNT travels as Devin does (StrategicEventHandler.lua); he used to sit in Devin's slot and get the line above.
 	-- Set him up the same way so he is placed on the first morning (Vengeance/VRRoles.h)
 	SetNPCData1 ( Profil.VR_TNT, 3 )
+
+	-- VR: Maria lives with her brother Angel in his leather shop in San Mona (C6) from the start, as if her rescue
+	-- were long over; 1.13's quest to rescue her (QUEST_RESCUE_MARIA) is switched off (Andrzej, 27 Nov 2026).
+	-- She stands in front of the counter at its west end; behind it, a single row, she would block Angel's only way
+	-- to his place there.
+	AddNPCtoSector( Profil.Maria, 6, SectorY.MAP_ROW_C, 0 )
+	SetProfileStrategicInsertionData( Profil.Maria, 12698 )
 end
 
 function InitNewGame()
