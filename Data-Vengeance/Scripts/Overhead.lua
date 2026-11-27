@@ -152,6 +152,8 @@ Profil =
 	ANGEL = 89,
 	JOEY = 90,
 	VR_PACOS = 590,	-- VR: Joey's slot (90) before (Vengeance/VRProfiles.h)
+	VR_IGGY = 640,	-- VR: Jim's slot (140) before; a hitman as the slot made him (Vengeance/VRSpecialEnemies.h)
+	VR_MORRIS = 641,	-- VR: Jack's slot (141) before; a hitman as the slot made him
 	TONY = 91,
 	FRANK = 92,
 	SPIKE = 93,
@@ -171,7 +173,7 @@ Profil =
 	MADAME = 107,
 	YANNI = 108,
 	MARTHA = 109,
-	JOE = 110,
+	TIFFANY = 110,	-- VR: 1.13's script named this JOE a second time, which made Profil.JOE 110 (Soldier Profile.h: TIFFANY)
 	JASMIN = 111,
 	CHARLIE = 112,
 	JAKE = 113,
@@ -447,7 +449,11 @@ local function HandleMaryArrival( ID )
 	--new requirements: player close by
 	elseif ( PythSpacesAway( ID,8228) < 40 ) then
 	
-		if ( not TileIsOutOfBounds ( ClosestPC( ID, sDist )) and sDist > NPC_TALK_RADIUS * 2 ) then
+		-- VR: ClosestPC returns the tile and the distance (vr LuaInitNPCs.cpp); 1.13's call passed the distance in
+		-- as an argument, which Lua cannot fill, and both functions returned nothing
+		local sGridNo
+		sGridNo, sDist = ClosestPC( ID )
+		if ( not TileIsOutOfBounds( sGridNo ) and sDist > NPC_TALK_RADIUS * 2 ) then
 			--too far away
 			return
 		end
@@ -485,7 +491,7 @@ function HandleAtNewGridNo( ProfileId )
 					end	
 				end
  
-				if ( CheckCombatMode == false ) then
+				if ( CheckCombatMode() == false ) then	-- VR: 1.13's script compared the function itself
 					EnterTeamCombatMode(Team.CIV_TEAM)
 				end	
 	
@@ -535,19 +541,25 @@ function HandleAtNewGridNo( ProfileId )
 				HandleMaryArrival( nil )
 		end
 		
+		end -- End what EPC
+
+	-- VR: the hitmen, at team level as in 1.13's C++ (Tactical/Overhead.cpp: else if bTeam == CIV_TEAM && IsAssassin()
+	-- && bNeutral); 1.13's script had this inside the player's branch, where it could never run, and used ClosestPC
+	-- as if it returned anything. V:R's hitmen Iggy and Morris join 1.13's six: the bosses keep what their old slots
+	-- gave them (Andrzej, 27 Nov 2026)
 	elseif ( TeamSoldier == Team.CIV_TEAM and ProfileId ~= NO_PROFILE and CheckSoldierNeutral( ProfileId ) == true ) then
 	
-		if ( ProfileId == Profil.JIM or ProfileId == Profil.JACK or ProfileId == Profil.OLAF or ProfileId == Profil.RAY or ProfileId == Profil.OLGA or ProfileId == Profil.TYRONE ) then
+		if ( ProfileId == Profil.JIM or ProfileId == Profil.JACK or ProfileId == Profil.OLAF or ProfileId == Profil.RAY or ProfileId == Profil.OLGA or ProfileId == Profil.TYRONE
+			or ProfileId == Profil.VR_IGGY or ProfileId == Profil.VR_MORRIS ) then
 	
-			if ( not TileIsOutOfBounds( ClosestPC( ProfileId, sDesiredMercDist )) ) then 
+			local sGridNo, sDesiredMercDist = ClosestPC( ProfileId )
+			if ( not TileIsOutOfBounds( sGridNo ) ) then
 				if ( sDesiredMercDist <= NPC_TALK_RADIUS * 2 ) then
 					CancelAIAction ( ProfileId ) 
 					AddToShouldBecomeHostileOrSayQuoteList( GetPlayerMercID(ProfileId) )
 				end
 			end
 		end
-		
-		end -- End what EPC
 	end -- End team
 end
 	
@@ -2672,7 +2684,7 @@ function VerifyPhotoState(aIndex)
 		
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_CAMBRIA_HOSPITAL_MORGUE) then
 		
-			if ( GetNumHostilesInSector(8, SectorY.MAP_ROW_F, 0) )  then
+			if ( GetNumHostilesInSector(8, SectorY.MAP_ROW_F, 0) > 0 )  then
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 14 )					
@@ -2688,7 +2700,7 @@ function VerifyPhotoState(aIndex)
 		
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM) then
 		
-			if ( GetNumHostilesInSector(13, SectorY.MAP_ROW_H, 0) )  then
+			if ( GetNumHostilesInSector(13, SectorY.MAP_ROW_H, 0) > 0 )  then
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 20 )					
@@ -2704,7 +2716,7 @@ function VerifyPhotoState(aIndex)
 			
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS) then
 		
-			if ( GetNumHostilesInSector(14, SectorY.MAP_ROW_H, 0) )  then
+			if ( GetNumHostilesInSector(14, SectorY.MAP_ROW_H, 0) > 0 )  then
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 20 )					
@@ -2720,7 +2732,7 @@ function VerifyPhotoState(aIndex)
 		
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_ALMA_PRISON_TORTURE) then
 		
-			if ( GetNumHostilesInSector(13, SectorY.MAP_ROW_I, 0) )  then
+			if ( GetNumHostilesInSector(13, SectorY.MAP_ROW_I, 0) > 0 )  then
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 20 )					
@@ -2736,7 +2748,7 @@ function VerifyPhotoState(aIndex)
 			
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE) then
 		
-			if ( GetNumHostilesInSector(9, SectorY.MAP_ROW_J, 0) )  then
+			if ( GetNumHostilesInSector(9, SectorY.MAP_ROW_J, 0) > 0 )  then
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 20 )					
@@ -2752,7 +2764,7 @@ function VerifyPhotoState(aIndex)
 			
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE_DOWNSTAIRS) then
 		
-			if ( GetNumHostilesInSector(9, SectorY.MAP_ROW_J, 1) )  then
+			if ( GetNumHostilesInSector(9, SectorY.MAP_ROW_J, 1) > 0 )  then
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 25 )					
@@ -2785,7 +2797,7 @@ function VerifyPhotoState(aIndex)
 		
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_ORTA_LABS) then
 		
-			if ( GetNumHostilesInSector(9, SectorY.MAP_ROW_J, 1) )  then
+			if ( GetNumHostilesInSector(4, SectorY.MAP_ROW_K, 1) > 0 )  then	-- VR: Orta (K4-1), where the photo is taken; 1.13 tested Tixa's J9-1
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 15 )					
@@ -2801,7 +2813,7 @@ function VerifyPhotoState(aIndex)
 			
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE) then
 		
-			if ( GetNumHostilesInSector(9, SectorY.MAP_ROW_J, 1) )  then
+			if ( GetNumHostilesInSector(4, SectorY.MAP_ROW_K, 1) > 0 )  then	-- VR: Orta (K4-1); 1.13 tested J9-1
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 12 )					
@@ -2817,7 +2829,7 @@ function VerifyPhotoState(aIndex)
 		
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING) then
 		
-			if ( GetNumHostilesInSector(9, SectorY.MAP_ROW_J, 1) )  then
+			if ( GetNumHostilesInSector(4, SectorY.MAP_ROW_K, 1) > 0 )  then	-- VR: Orta (K4-1); 1.13 tested J9-1
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 14 )					
@@ -2849,7 +2861,7 @@ function VerifyPhotoState(aIndex)
 		
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_GRUMM_RADIOACTIVE) then
 		
-			if ( GetNumHostilesInSector(2, SectorY.MAP_ROW_G, 0) )  then
+			if ( GetNumHostilesInSector(2, SectorY.MAP_ROW_G, 0) > 0 )  then
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 10 )					
@@ -2871,7 +2883,7 @@ function VerifyPhotoState(aIndex)
 			
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_MEDUNA_BUNKER) then
 		
-			if ( GetNumHostilesInSector(3, SectorY.MAP_ROW_P, 1) )  then
+			if ( GetNumHostilesInSector(3, SectorY.MAP_ROW_P, 1) > 0 )  then
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 30 )					
@@ -2887,7 +2899,7 @@ function VerifyPhotoState(aIndex)
 			
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_SAM_DRASSEN) then
 		
-			if ( GetNumHostilesInSector(15, SectorY.MAP_ROW_D, 0) )  then
+			if ( GetNumHostilesInSector(15, SectorY.MAP_ROW_D, 0) > 0 )  then
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 12 )					
@@ -2903,7 +2915,7 @@ function VerifyPhotoState(aIndex)
 		
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA) then
 		
-			if ( GetNumHostilesInSector(2, SectorY.MAP_ROW_D, 0) )  then
+			if ( GetNumHostilesInSector(2, SectorY.MAP_ROW_D, 0) > 0 )  then
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 12 )					
@@ -2919,7 +2931,7 @@ function VerifyPhotoState(aIndex)
 		
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL) then
 		
-			if ( GetNumHostilesInSector(2, SectorY.MAP_ROW_D, 0) )  then
+			if ( GetNumHostilesInSector(8, SectorY.MAP_ROW_I, 0) > 0 )  then	-- VR: the central SAM (I8), where the photo is taken; 1.13 tested D2
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 14 )					
@@ -2935,7 +2947,7 @@ function VerifyPhotoState(aIndex)
 		
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA) then
 		
-			if ( GetNumHostilesInSector(4, SectorY.MAP_ROW_N, 0) )  then
+			if ( GetNumHostilesInSector(4, SectorY.MAP_ROW_N, 0) > 0 )  then
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 16 )					

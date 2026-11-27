@@ -557,10 +557,12 @@ function HandleEarlyMorningEvents()
 
 	-- Stop moving the truck if Hamous is dead!!
 	-- Stop moving them if the player has the truck or Hamous is hired!
+	-- VR: the second check was lost when this moved from C++ to script; put back as in V:R's copy for Cobra below
+	-- (WhatKindOfMercAmI looks at the player's mercs only and gives 0 for none)
 	
 	HAMOUSid,HAMOUSx,HAMOUSy,HAMOUSz = CheckNPCinSector(Profil.HAMOUS)
 
-	if ( CheckNPCLife(Profil.HAMOUS) > 0 and CheckMercIsDead (Profil.HAMOUS) == false and CheckMercIsDead (Profil.PROF_ICECREAM) == false and (not ( (gWorldSectorX == HAMOUSx) and (gWorldSectorY == HAMOUSy) and (gWorldSectorZ == 0) )) ) then
+	if ( CheckNPCLife(Profil.HAMOUS) > 0 and CheckMercIsDead (Profil.HAMOUS) == false and CheckMercIsDead (Profil.PROF_ICECREAM) == false and WhatKindOfMercAmI(Profil.HAMOUS) == 0 and WhatKindOfMercAmI(Profil.PROF_ICECREAM) == 0 and (not ( (gWorldSectorX == HAMOUSx) and (gWorldSectorY == HAMOUSy) and (gWorldSectorZ == 0) )) ) then
 
 		-- Ok, HAMOUS's sector not loaded, so time to move!
 		-- Might be same sector as before, if so, oh well!

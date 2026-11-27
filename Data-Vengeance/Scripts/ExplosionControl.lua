@@ -193,7 +193,7 @@ if ActionID == 13 then
 			end	
 		end
  
-	if ( CheckCombatMode == false ) then
+	if ( CheckCombatMode() == false ) then	-- VR: 1.13's script compared the function itself
 		EnterTeamCombatMode(Team.CIV_TEAM)
 	end	
 	
