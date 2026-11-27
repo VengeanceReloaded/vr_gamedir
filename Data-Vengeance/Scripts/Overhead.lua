@@ -492,14 +492,9 @@ function HandleAtNewGridNo( ProfileId )
 			end	
 		end
 	
-		-- VR: Skyrider is hired, not escorted (Andrzej, 26 Nov 2026). Hired (on the team, not an EPC) and close to his chopper
-		-- in B13 for the first time, he stops and says his arrival lines (record 15). The helicopter is not set up here: it
-		-- becomes the player's with its sector (the V:R executable, Vengeance/VRPilot).
-		if ( ProfileId == Profil.SKYRIDER and WhatKindOfMercAmI( ProfileId ) == What.MERC_TYPE__NPC and CheckFact( Facts.FACT_SKYRIDER_CLOSE_TO_CHOPPER, ProfileId ) == false and CheckNPCSectorBool( Profil.SKYRIDER, 13, SectorY.MAP_ROW_B, 0 ) == true and PythSpacesAway( Profil.SKYRIDER,8842 ) < 11 ) then
-			ActionStopMerc(Profil.SKYRIDER)
-			SetFactTrue( Facts.FACT_SKYRIDER_CLOSE_TO_CHOPPER )
-			TriggerNPCRecord( Profil.SKYRIDER, 15 )
-		end
+		-- VR: Skyrider's arrival lines at his chopper are said by the V:R executable (Vengeance/VRPilot), 27 Nov 2026.
+		-- Once he is hired the game reads NPCData\000.npc for him instead of his own script, so his record 15 cannot be
+		-- reached from here; the block that triggered it from this function is gone.
 	
 		if ( WhatKindOfMercAmI (ProfileId) == What.MERC_TYPE__EPC ) then -- what EPC
 		
