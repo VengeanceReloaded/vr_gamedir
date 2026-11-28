@@ -154,6 +154,9 @@ Profil =
 	VR_PACOS = 590,	-- VR: Joey's slot (90) before (Vengeance/VRProfiles.h)
 	VR_IGGY = 640,	-- VR: Jim's slot (140) before; a hitman as the slot made him (Vengeance/VRSpecialEnemies.h)
 	VR_MORRIS = 641,	-- VR: Jack's slot (141) before; a hitman as the slot made him
+	VR_DENTIST = 611,	-- VR: V:R's own; T-Rex's slot (111) before
+	VR_MENDAX = 612,	-- VR: V:R's own; the Drugist's slot (112) before
+	VR_AYALA = 643,	-- VR: Ray's slot (143) before
 	TONY = 91,
 	FRANK = 92,
 	SPIKE = 93,
@@ -736,7 +739,21 @@ ModSpecificActions =
 	PHOTO_FLAGS_SAM_CENTRAL = 96,
 	PHOTO_FLAGS_SAM_MEDUNA = 97,
 	
-	PHOTO_FLAGS_END = 100,
+	-- VR: V:R's own targets (2026-11-27), in modder facts 101-111: free (strategicmap.lua's ModSpecificFacts start
+	-- VR: at 123), and the laptop keeps texts for photo numbers below 256. PHOTO_FLAGS_END was 100
+	PHOTO_FLAGS_VR_MENDAX = 101,
+	PHOTO_FLAGS_VR_DENTIST = 102,
+	PHOTO_FLAGS_VR_IGGY = 103,
+	PHOTO_FLAGS_VR_MORRIS = 104,
+	PHOTO_FLAGS_VR_AYALA = 105,
+	PHOTO_FLAGS_VR_SLAY = 106,
+	PHOTO_FLAGS_VR_MOM = 107,
+	PHOTO_FLAGS_VR_IMPOSTOR = 108,
+	PHOTO_FLAGS_VR_TIFFANY = 109,
+	PHOTO_FLAGS_VR_BURTON_HELIBASE = 110,
+	PHOTO_FLAGS_VR_KINGPIN_FORT = 111,
+	
+	PHOTO_FLAGS_END = 120,
 	-- |||||||||||||||||||||||||||||||||| photo data |||||||||||||||||||||||||||||||||||||
 	
 }
@@ -1916,6 +1933,11 @@ function SetPhotoState( aIndex, aState )
 	end
 end
 
+-- VR: how many tiles apart two tiles are, the larger of the column and row distances (V:R's maps are 160 x 160)
+local function VRTilesApart( a, b )
+	return math.max( math.abs( (a % 160) - (b % 160) ), math.abs( math.floor( a / 160 ) - math.floor( b / 160 ) ) )
+end
+
 -- sSectorX, sSectorY, bSectorZ: sector coordinates
 -- sGridNo: tile that we photographed. When we take a photo this function is run on all tiles we see in a 2-tile radius around where we clicked
 -- bLevel: height level (floor or roof)
@@ -2015,6 +2037,70 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CARMEN) < PhotoFlag.TAKEN ) then
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of Carmen.")
 				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_CARMEN, PhotoFlag.TAKEN )
+			end
+		
+		-- VR: V:R's own people (2026-11-27); the message names them as the player meets them
+		elseif ( usTargetProfile == Profil.VR_MENDAX ) then
+		
+			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MENDAX) < PhotoFlag.TAKEN ) then
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of Paul.")
+				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_MENDAX, PhotoFlag.TAKEN )
+			end
+		
+		elseif ( usTargetProfile == Profil.VR_DENTIST ) then
+		
+			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DENTIST) < PhotoFlag.TAKEN ) then
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of the Dentist.")
+				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_DENTIST, PhotoFlag.TAKEN )
+			end
+		
+		elseif ( usTargetProfile == Profil.VR_IGGY ) then
+		
+			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IGGY) < PhotoFlag.TAKEN ) then
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of Iggy.")
+				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_IGGY, PhotoFlag.TAKEN )
+			end
+		
+		elseif ( usTargetProfile == Profil.VR_MORRIS ) then
+		
+			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MORRIS) < PhotoFlag.TAKEN ) then
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of Morris.")
+				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_MORRIS, PhotoFlag.TAKEN )
+			end
+		
+		elseif ( usTargetProfile == Profil.VR_AYALA ) then
+		
+			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_AYALA) < PhotoFlag.TAKEN ) then
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of the Colonel.")
+				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_AYALA, PhotoFlag.TAKEN )
+			end
+		
+		elseif ( usTargetProfile == Profil.SLAY ) then
+		
+			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_SLAY) < PhotoFlag.TAKEN ) then
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of Terry.")
+				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_SLAY, PhotoFlag.TAKEN )
+			end
+		
+		elseif ( usTargetProfile == Profil.ANNIE ) then
+		
+			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MOM) < PhotoFlag.TAKEN ) then
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of Annie.")
+				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_MOM, PhotoFlag.TAKEN )
+			end
+		
+		elseif ( usTargetProfile == Profil.CHRIS ) then
+		
+			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR) < PhotoFlag.TAKEN ) then
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of Chris.")
+				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR, PhotoFlag.TAKEN )
+			end
+		
+		elseif ( usTargetProfile == Profil.TIFFANY ) then
+		
+			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY) < PhotoFlag.TAKEN ) then
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of Joe.")
+				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY, PhotoFlag.TAKEN )
 			end
 		
 		end
@@ -2183,7 +2269,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 		-- Chitzena SAM
 		elseif ( (sSectorY == SectorY.MAP_ROW_D) and (sSectorX == 2) ) then
 		
-			if ((room == 7) or (room == 8) ) then
+			if ((room == 14) or (room == 15) or (room == 16) or (room == 17) ) then	-- VR: V:R's control building, the terminal in room 17; 1.13's map has it in rooms 7 and 8, which V:R's has not
 			
 				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA) < PhotoFlag.TAKEN ) then
 				
@@ -2208,6 +2294,37 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				
 				end
 			
+			end
+			
+		-- VR: Burton Airport's helicopter base (N3): the pads the army's helicopters park on, Mod_Settings.ini
+		-- VR: [Enemy Heli] ENEMYHELI_BASE_PARKPOSITION_1 and _2 (18475, 18469); any tile within 4 of either
+		elseif ( (sSectorY == SectorY.MAP_ROW_N) and (sSectorX == 3) ) then
+		
+			if ( (VRTilesApart( sGridNo, 18475 ) <= 4) or (VRTilesApart( sGridNo, 18469 ) <= 4) ) then
+			
+				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) < PhotoFlag.TAKEN ) then
+				
+					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of the helicopter base.")
+					
+					SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE, PhotoFlag.TAKEN )
+				
+				end
+				
+			end
+			
+		-- VR: Kingpin's fort (O9): every room there is the fort (Vengeance/VRKingpinFort.cpp IsOffLimits)
+		elseif ( (sSectorY == SectorY.MAP_ROW_O) and (sSectorX == 9) ) then
+		
+			if ( room > 0 ) then
+			
+				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT) < PhotoFlag.TAKEN ) then
+				
+					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo inside Kingpin's fort.")
+					
+					SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT, PhotoFlag.TAKEN )
+				
+				end
+				
 			end
 			
 		end
@@ -2337,9 +2454,21 @@ function GetPhotoData( aType )
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MEDUNA_ARENA) == PhotoFlag.TAKEN ) then			SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MEDUNA_ARENA, "It seems there is some sort of entertainment arena in Meduna.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MEDUNA_BUNKER) == PhotoFlag.TAKEN ) then			SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MEDUNA_BUNKER, "We managed to photograph the control room of the royal bunker.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_DRASSEN) == PhotoFlag.TAKEN ) then				SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_DRASSEN, "We documented the control center of a surface to air battery near Drassen.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA) == PhotoFlag.TAKEN ) then			SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA, "We documented the control center of a surface to air battery near Chitzena.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL) == PhotoFlag.TAKEN ) then				SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL, "We documented the control center of a surface to air battery near Cambria.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA) == PhotoFlag.TAKEN ) then				SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA, "We documented the control center of a surface to air battery in Meduna.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA) == PhotoFlag.TAKEN ) then			SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA, "We documented the control center of a surface to air battery near Oronegro.")	end	-- VR: V:R calls that part of the country Oronegro
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL) == PhotoFlag.TAKEN ) then				SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL, "We documented the control center of a surface to air battery near Salinas.")	end	-- VR: V:R calls that part of the country Salinas
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA) == PhotoFlag.TAKEN ) then				SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA, "We documented the control center of a surface to air battery in Burton.")	end	-- VR: V:R's Meduna is Burton
+		-- VR: V:R's own targets
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MENDAX) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MENDAX, "We photographed a foreigner in Doran who calls himself Paul.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DENTIST) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DENTIST, "An elderly German in Burton is known to the locals only as 'the Dentist'.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IGGY) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IGGY, "A man matching the description of a missing heavy weapons specialist was seen in Burton.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MORRIS) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MORRIS, "A photo of a high-ranking foreign officer at a camp in the south.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_AYALA) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_AYALA, "We photographed a colonel of the airborne troops in Omerta.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_SLAY) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_SLAY, "We photographed an invalid in Doran who calls himself Terry.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MOM) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MOM, "We photographed a woman who calls herself Annie.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR, "We photographed a man who calls himself Chris.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY, "A photo of a hired gun who goes by Joe.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE, "We photographed the helicopter base at Burton Airport.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT, "We photographed the inside of Kingpin's fort.")	end
 		
 	elseif ( aType == PhotoFlag.VERIFIED ) then
 	
@@ -2454,7 +2583,7 @@ function GetPhotoData( aType )
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_DRASSEN) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_DRASSEN, "Rebels detailed the control center of a recently occupied anti-air installation in the north-east. It can be presumed that other installations use similar hardware.")
 		end
 				
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA, "Images leaked to us show details of a surface to air missile battery near chitzena. The immediate placement at the coast is an obvious weakpoint, especially considering the lack of marine forces.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA, "Images leaked to us show details of a surface to air missile battery near Oronegro. The immediate placement at the coast is an obvious weakpoint, especially considering the lack of marine forces.")	-- VR: V:R calls that part of the country Oronegro
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA, "Rebels detailed the control center of a recently occupied anti-air installation in the north-west. It can be presumed that other installations use similar hardware.")
 		end
 		
@@ -2462,8 +2591,53 @@ function GetPhotoData( aType )
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL, "The central anti-air installation was recently taken by rebels after fierce fighting. Apart from the sizeable garrison, it included mine-fields and internal gas deployment systems.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA, "Images leaked to us show details of a heavily guarded surface to air missile battery in Meduna. It can only be controlled via a command console, making that an obvious weakpoint. It is unknown whether the different batteries are somehow linked to each other.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA, "The anti-air battery in Meduna itself has fallen to the rebels. It is unknown whether there are any loyalist aircraft left against whom this could be used.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA, "Images leaked to us show details of a heavily guarded surface to air missile battery in Burton. It can only be controlled via a command console, making that an obvious weakpoint. It is unknown whether the different batteries are somehow linked to each other.")	-- VR: V:R's Meduna is Burton
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA, "The anti-air battery in Burton itself has fallen to the rebels. It is unknown whether there are any loyalist aircraft left against whom this could be used.")	-- VR: V:R's Meduna is Burton
+		end
+		
+		-- VR: V:R's own targets
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MENDAX) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MENDAX, "'Paul' is Jules Lagrange, 'Mendax', founder of the Weekly Leaks portal. He is wanted by the American and Australian governments for exposing classified information and is looking for political asylum. Whoever shelters him gets his sources too.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MENDAX) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MENDAX, "Jules Lagrange, 'Mendax', founder of Weekly Leaks, is confirmed dead. What he had not yet published may be lost with him.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DENTIST) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DENTIST, "'The Dentist' is Wernher Zuchs, a former member of Organisation Todt, tried in absentia for war crimes. He plans fortifications for regimes and has them built with forced labour. If he works for the junta, its new installations will be hard to crack.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DENTIST) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DENTIST, "Wernher Zuchs, 'the Dentist', wanted since 1976 for war crimes, is confirmed dead.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IGGY) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IGGY, "Igmus 'Iggy' Palkov, a heavy weapons expert listed as missing in action since Burton fell, has been identified among enemy forces. Having fought on both sides of the revolution, he knows a great deal about each.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IGGY) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IGGY, "Igmus 'Iggy' Palkov, once of the queen's elite forces and later of the revolution, is confirmed dead.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MORRIS) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MORRIS, "Rodrigo Morris, the 'Trident of Tracona', former deputy commander of the Traconian military, was believed killed after the battle of Varrez. He is alive, in Arulco, and leads death squads in the south. He is wanted for war crimes.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MORRIS) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MORRIS, "Rodrigo Morris, the 'Trident of Tracona', wanted for war crimes, is confirmed dead.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_AYALA) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_AYALA, "Colonel Jose Ayala is a paratrooper officer of the Arulcan army. An officer of his rank knows where and when the airborne troops will strike next.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_AYALA) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_AYALA, "Colonel Jose Ayala, a paratrooper officer of the Arulcan army. KIA.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_SLAY) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_SLAY, "'Terry' is Richard Ruttwen, 'Slay', a Canadian sniper on Intercept's Most Wanted list. He usually shoots from rooftops, and the governments that want him arrested have also been his best clients.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_SLAY) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_SLAY, "Richard Ruttwen, 'Slay', the sniper on Intercept's Most Wanted list, is confirmed dead.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MOM) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MOM, "'Annie' is the 'Matron of Mayhem', MOM, a Scottish assassin on Intercept's Most Wanted list. She kills with sarin and other nerve gases, and rarely only her target.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MOM) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MOM, "The 'Matron of Mayhem', wanted by Intercept for mass murder with nerve gas, is confirmed dead.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR, "'Chris' is Kris Carver, 'The Impostor', an American master of disguise on Intercept's Most Wanted list, wanted for multiple murders. This photo may be the only true likeness of him for a while.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR, "Kris Carver, 'The Impostor', wanted by Intercept for multiple murders, is confirmed dead.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY, "'Joe' is a mob hitman. Someone with money and enemies has brought him to Arulco.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY, "A mob hitman known as Joe is confirmed dead.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE, "Images of Burton Airport show where the army bases, refuels and rearms its helicopters.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE, "Images of the helicopter base at Burton Airport, taken after the base fell to the rebels. Of little use to the war effort now.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT, "Images from inside Kingpin's fort show how much firepower the San Mona syndicate keeps outside its home town.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT, "Images from inside Kingpin's fort. With Peter Klauss dead, the syndicate that held it is breaking apart.")
 		end
 		
 	end
@@ -2919,13 +3093,13 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 12 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Chitzena.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Oronegro.")	-- VR: V:R calls that part of the country Oronegro
 			
 			else
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 6 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Chitzena. Amount lowered as sector is no longer government-controlled and thus the information is outdated.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Oronegro. Amount lowered as sector is no longer government-controlled and thus the information is outdated.")	-- VR: V:R calls that part of the country Oronegro
 			
 			end
 		
@@ -2935,13 +3109,13 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 14 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Cambria.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Salinas.")	-- VR: V:R calls that part of the country Salinas
 			
 			else
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 7 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Cambria. Amount lowered as sector is no longer government-controlled and thus the information is outdated.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Salinas. Amount lowered as sector is no longer government-controlled and thus the information is outdated.")	-- VR: V:R calls that part of the country Salinas
 			
 			end
 		
@@ -2951,13 +3125,190 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 16 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation in Meduna.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation in Burton.")	-- VR: V:R's Meduna is Burton
 			
 			else
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 8 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation in Meduna. Amount lowered as sector is no longer government-controlled and thus the information is outdated.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation in Burton. Amount lowered as sector is no longer government-controlled and thus the information is outdated.")	-- VR: V:R's Meduna is Burton
+			
+			end
+		
+		-- VR: V:R's own targets
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_MENDAX) then
+		
+			if ( MercIsDead(Profil.VR_MENDAX) )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 8 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Jules Lagrange. Amount lowered due to death.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 20 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Jules Lagrange.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_DENTIST) then
+		
+			if ( MercIsDead(Profil.VR_DENTIST) )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 10 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Wernher Zuchs. Amount lowered due to death.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 25 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Wernher Zuchs.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_IGGY) then
+		
+			if ( MercIsDead(Profil.VR_IGGY) )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 5 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Igmus Palkov. Amount lowered due to death.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 12 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Igmus Palkov.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_MORRIS) then
+		
+			if ( MercIsDead(Profil.VR_MORRIS) )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 15 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Rodrigo Morris. Amount lowered due to death.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 30 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Rodrigo Morris.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_AYALA) then
+		
+			if ( MercIsDead(Profil.VR_AYALA) )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 8 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Colonel Jose Ayala. Amount lowered due to death.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 20 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Colonel Jose Ayala.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_SLAY) then
+		
+			if ( MercIsDead(Profil.SLAY) )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 6 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Richard Ruttwen. Amount lowered due to death.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 15 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Richard Ruttwen.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_MOM) then
+		
+			if ( MercIsDead(Profil.ANNIE) )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 6 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying the Matron of Mayhem. Amount lowered due to death.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 15 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying the Matron of Mayhem.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR) then
+		
+			if ( MercIsDead(Profil.CHRIS) )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 6 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Kris Carver. Amount lowered due to death.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 15 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying Kris Carver.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY) then
+		
+			if ( MercIsDead(Profil.TIFFANY) )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 4 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying the hitman Joe. Amount lowered due to death.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 10 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for identifying the hitman Joe.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) then
+		
+			if ( GetNumHostilesInSector(3, SectorY.MAP_ROW_N, 0) > 0 )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 16 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the helicopter base at Burton Airport.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 6 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the helicopter base at Burton Airport. Amount lowered as the base is no longer government-controlled.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT) then
+		
+			if ( MercIsDead(Profil.KINGPIN) )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 6 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting Kingpin's fort. Amount lowered, as Kingpin's organisation is breaking apart.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 14 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting Kingpin's fort.")
 			
 			end
 		
