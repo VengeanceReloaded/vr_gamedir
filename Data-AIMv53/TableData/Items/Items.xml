@@ -66186,7 +66186,7 @@
 		<uiIndex>2524</uiIndex>
 		<szItemName>Norse helm</szItemName>
 		<szLongItemName>Norse helm</szLongItemName>
-		<szItemDesc>Among medieval warriors, few are as reknowned as the Vikings. So infamous as to have an age named after them, the Vikings left a legacy on the face of Europe and on the world and are remembered to this day as that of a vicious warrior and a skilled explorer.</szItemDesc>
+		<szItemDesc>Among medieval warriors, few are as reknowned as the Vikings. So infamous as to have an age named after them, they left a legacy on the face of Europe and on the world and are remembered for being vicious warriors and a skilled explorers.</szItemDesc>
 		<szBRName>Norse helm</szBRName>
 		<szBRDesc>Not for sale through BR.</szBRDesc>
 		<usItemClass>2048</usItemClass>
@@ -66205,11 +66205,11 @@
 		<ShowStatus>1</ShowStatus>
 		<NotBuyable>1</NotBuyable>
 		<SciFi>1</SciFi>
-		<NotInEditor>1</NotInEditor>
+		<AimBonus>-2</AimBonus>
 		<APBonus>2</APBonus>
 		<PercentAPReduction>2</PercentAPReduction>
 		<StealthBonus>2</StealthBonus>
-		<VisionRangeBonus>2</VisionRangeBonus>
+		<PercentTunnelVision>3</PercentTunnelVision>
 	</ITEM>
 	<ITEM>
 		<uiIndex>2525</uiIndex>
@@ -71263,17 +71263,14 @@
 		<ubCoolness>2</ubCoolness>
 		<Damageable>1</Damageable>
 		<Metal>1</Metal>
-		<STAND_MODIFIERS />
-		<CROUCH_MODIFIERS />
-		<PRONE_MODIFIERS />
 	</ITEM>
 	<ITEM>
 		<uiIndex>2803</uiIndex>
 		<szItemName>AK kit</szItemName>
 		<szLongItemName>AK Conversion Kit</szLongItemName>
-		<szItemDesc>This conversion Kit will turn your vintage SKS rifle or certain AK variants into a modernized version.</szItemDesc>
+		<szItemDesc>This conversion Kit will turn your vintage SKS rifle or certain AK variants into upgraded/modernized versions.</szItemDesc>
 		<szBRName>AK Conversion Kit</szBRName>
-		<szBRDesc>This conversion Kit will turn your vintage SKS rifle or certain AK variants into a modernized version.</szBRDesc>
+		<szBRDesc>This kit can be used to convert SKS or certain AK rifles into modernized rail integrated versions.</szBRDesc>
 		<usItemClass>268435456</usItemClass>
 		<ubGraphicType>5</ubGraphicType>
 		<ubGraphicNum>825</ubGraphicNum>

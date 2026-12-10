@@ -8,6 +8,14 @@
 		<mergeType>4</mergeType>
 		<APCost>100</APCost>
 	</MERGE>
+		<MERGE>
+		<firstItemIndex>20</firstItemIndex>
+		<secondItemIndex>2812</secondItemIndex>
+		<firstResultingItemIndex>2015</firstResultingItemIndex>
+		<secondResultingItemIndex>2809</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
+	</MERGE>
 	<MERGE>
 		<firstItemIndex>26</firstItemIndex>
 		<secondItemIndex>2803</secondItemIndex>
@@ -2233,6 +2241,22 @@
 		<APCost>100</APCost>
 	</MERGE>
 		<MERGE>
+		<firstItemIndex>726</firstItemIndex>
+		<secondItemIndex>2812</secondItemIndex>
+		<firstResultingItemIndex>2017</firstResultingItemIndex>
+		<secondResultingItemIndex>2809</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
+	</MERGE>
+		<MERGE>
+		<firstItemIndex>727</firstItemIndex>
+		<secondItemIndex>2812</secondItemIndex>
+		<firstResultingItemIndex>2016</firstResultingItemIndex>
+		<secondResultingItemIndex>2809</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
+	</MERGE>
+		<MERGE>
 		<firstItemIndex>790</firstItemIndex>
 		<secondItemIndex>2902</secondItemIndex>
 		<firstResultingItemIndex>2086</firstResultingItemIndex>
@@ -4279,6 +4303,54 @@
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>1</mergeType>
 		<APCost>32</APCost>
+	</MERGE>
+		<MERGE>
+		<firstItemIndex>2013</firstItemIndex>
+		<secondItemIndex>2812</secondItemIndex>
+		<firstResultingItemIndex>2014</firstResultingItemIndex>
+		<secondResultingItemIndex>2809</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
+	</MERGE>
+		<MERGE>
+		<firstItemIndex>2014</firstItemIndex>
+		<secondItemIndex>2809</secondItemIndex>
+		<firstResultingItemIndex>2013</firstResultingItemIndex>
+		<secondResultingItemIndex>2812</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
+	</MERGE>
+		<MERGE>
+		<firstItemIndex>2015</firstItemIndex>
+		<secondItemIndex>2809</secondItemIndex>
+		<firstResultingItemIndex>20</firstResultingItemIndex>
+		<secondResultingItemIndex>2812</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
+	</MERGE>
+		<MERGE>
+		<firstItemIndex>2016</firstItemIndex>
+		<secondItemIndex>2809</secondItemIndex>
+		<firstResultingItemIndex>727</firstResultingItemIndex>
+		<secondResultingItemIndex>2812</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
+	</MERGE>
+		<MERGE>
+		<firstItemIndex>2017</firstItemIndex>
+		<secondItemIndex>2809</secondItemIndex>
+		<firstResultingItemIndex>726</firstResultingItemIndex>
+		<secondResultingItemIndex>2812</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
+	</MERGE>
+		<MERGE>
+		<firstItemIndex>2018</firstItemIndex>
+		<secondItemIndex>2809</secondItemIndex>
+		<firstResultingItemIndex>15</firstResultingItemIndex>
+		<secondResultingItemIndex>2812</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
 	</MERGE>
 		<MERGE>
 		<firstItemIndex>2086</firstItemIndex>
