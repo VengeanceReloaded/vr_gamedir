@@ -1,6 +1,22 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <MERGELIST>
 	<MERGE>
+		<firstItemIndex>14</firstItemIndex>
+		<secondItemIndex>2803</secondItemIndex>
+		<firstResultingItemIndex>2026</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>26</firstItemIndex>
+		<secondItemIndex>2803</secondItemIndex>
+		<firstResultingItemIndex>2025</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
+	</MERGE>
+	<MERGE>
 		<firstItemIndex>62</firstItemIndex>
 		<secondItemIndex>1022</secondItemIndex>
 		<firstResultingItemIndex>38</firstResultingItemIndex>
@@ -2207,6 +2223,14 @@
 		<secondResultingItemIndex>1022</secondResultingItemIndex>
 		<mergeType>4</mergeType>
 		<APCost>20</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>614</firstItemIndex>
+		<secondItemIndex>2803</secondItemIndex>
+		<firstResultingItemIndex>2027</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>100</APCost>
 	</MERGE>
 		<MERGE>
 		<firstItemIndex>790</firstItemIndex>
