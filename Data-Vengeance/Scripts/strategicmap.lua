@@ -430,19 +430,39 @@ ModSpecificFacts =
 	TIXA_PRISON_SUBLEVEL_VOLUNTEERSGAINED = 124,
 	ALMA_PRISON_VOLUNTEERSGAINED = 125,
 	
-	-- |||||||||||||||||||||||||||||||||| factories |||||||||||||||||||||||||||||||||||||
-	FACTORY_PROGRESS_DRASSEN_TSHIRTFACTORY_1 = 159,		-- 9 products
-	FACTORY_PROGRESS_CAMBRIA_HICKSFARM_1 = 168,			-- 4 products
-	FACTORY_PROGRESS_GRUMM_MUNITIONSFACTORY_1 = 172,	-- 6 products
-	FACTORY_PROGRESS_GRUMM_BOMBWORKSHOP_1 = 178,		-- 5 products
-	FACTORY_PROGRESS_GRUMM_ORTAFACTORY = 183,			-- 6 products
-	-- |||||||||||||||||||||||||||||||||| factories |||||||||||||||||||||||||||||||||||||
+	-- VR: the factories' progress is in facts 600 to 699, see VRFactories below
 }
 
-FactorySpecialValues =
+-- VR: V:R's factories (vr Vengeance/docs/design-factories.md). A production line is known by its facility type and by its
+-- place among that type's lines in FacilityTypes.xml, counted from 0; a line with <VRSector> is in that sector only, so
+-- one number per line is enough. "first" is the modder fact of a type's line 0, "room" how many facts are kept for it:
+-- new lines go to the end of a type's list, or saved games mix them up.
+VRFactories =
 {
-	FACTORY_PROGRESS_DRASSEN_TSHIRTFACTORY_UPGRADE = 6,
+	[5]  = { first = 600, room = 40 },		-- Munitions Factory: ammunition in H2, shells in G2, ammunition in N7
+	[15] = { first = 640, room = 10 },		-- Laboratory: rocket rifles in K4
+	[29] = { first = 650, room = 10 },		-- Friendly Farmer: food in E9
+	[51] = { first = 660, room = 10 },		-- Oil Rig: tanks of gas in B1, I3 and M10
+	[59] = { first = 670, room = 30 },		-- Sewing Workshop: cloth and clothes in C13
 }
+
+VR_FACTORY_LAB = 15
+VR_FACTORY_SEWING = 59
+VR_SEWING_UPGRADE = 7						-- the line of the workshop's upgrade; every later line needs it
+VR_FACT_CHILDREN_MAY_GO = 620				-- Cockeye has given in or is dead (VR_FACT_COCKEYE_HAD_CHANGE_OF_HEART)
+
+-- the modder fact of a production line, nil if it has none
+function VRFactoryFact( usFacilityType, usProductionNumber )
+
+	local factory = VRFactories[usFacilityType]
+
+	if ( factory == nil or usProductionNumber >= factory.room ) then
+		return nil
+	end
+
+	return factory.first + usProductionNumber
+
+end
 
 -- sSectorX, sSectorY and bSectorZ indicate the sector coordinates
 -- usFacilityType is facility number from FacilitTypes.xml
@@ -455,136 +475,68 @@ FactorySpecialValues =
 -- In the code, values < 0 indicate a factory is offline, >= 0 online.
 -- We thus add '1' to every value, so we store the progress as 1 + sProgressLeft, this means a luafact value of <= 0 is offline, > 0 is online
 --
--- We also use the Getter to check for other conditions, like quest progress. For example, even if we control Drassen, we can only use the T-Shirt factory once Doreen is gone.
+-- We also use the Getter to check for other conditions, like quest progress. For example, even if we control Drassen, we can only use the sewing workshop once its children may go.
 -- We achieve that by returning a value < -10 if these extra conditions are not satisfied.
 -- The code checks that too and won't allow us to even turn a factory on in this case, so the player knows he has something else to do first.
 function SetFactoryLeftoverProgress(sSectorX, sSectorY, bSectorZ, usFacilityType, usProductionNumber, sProgressLeft)
-	
-	-- VR: switched off: later 1.13 addition: factories gated by Arulco's sectors and 1.13's facility numbers. V:R's
-	-- VR: switched off: FacilityTypes.xml has no production lines, and there 5, 15, 23, 24, 25 are other facilities (Munitions Factory,
-	-- VR: switched off: Laboratory, Town Pharmacy, Public Aid Station, Snack and Shack) (B-S2, 2026-11-25)
-	--[[
-	if ( bSectorZ == 0 ) then
-	
-		if ( sSectorX == 13 and sSectorY == SectorY.MAP_ROW_C and usFacilityType == 23 ) then
-	
-			SetModderLUAFact(ModSpecificFacts.FACTORY_PROGRESS_DRASSEN_TSHIRTFACTORY_1 + usProductionNumber, 1 + sProgressLeft)
-			
-			-- if we 'finished' the upgrade (see comment in GetFactoryLeftoverProgress(...), notify us of that fact
-			if ( usProductionNumber == FactorySpecialValues.FACTORY_PROGRESS_DRASSEN_TSHIRTFACTORY_UPGRADE and sProgressLeft > 170 ) then
-			
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Upgrade in T-Shirt Factory is finished.")
-			
-			end
-	
-		elseif ( sSectorX == 10 and sSectorY == SectorY.MAP_ROW_F and usFacilityType == 24 ) then
-		
-			SetModderLUAFact(ModSpecificFacts.FACTORY_PROGRESS_CAMBRIA_HICKSFARM_1 + usProductionNumber, 1 + sProgressLeft)
-			
-		elseif ( sSectorX == 2 and sSectorY == SectorY.MAP_ROW_H and usFacilityType == 5 ) then
-		
-			SetModderLUAFact(ModSpecificFacts.FACTORY_PROGRESS_GRUMM_MUNITIONSFACTORY_1 + usProductionNumber, 1 + sProgressLeft)
-			
-		elseif ( sSectorX == 2 and sSectorY == SectorY.MAP_ROW_G and usFacilityType == 25 ) then
-		
-			SetModderLUAFact(ModSpecificFacts.FACTORY_PROGRESS_GRUMM_BOMBWORKSHOP_1 + usProductionNumber, 1 + sProgressLeft)
-			
-		elseif ( sSectorX == 4 and sSectorY == SectorY.MAP_ROW_K and usFacilityType == 15 ) then
-		
-			SetModderLUAFact(ModSpecificFacts.FACTORY_PROGRESS_GRUMM_ORTAFACTORY + usProductionNumber, 1 + sProgressLeft)
-		
+
+	local fact = VRFactoryFact( usFacilityType, usProductionNumber )
+
+	if ( bSectorZ == 0 and fact ~= nil ) then
+
+		SetModderLUAFact( fact, 1 + sProgressLeft )
+
+		-- the upgrade is finished (see GetFactoryLeftoverProgress)
+		if ( usFacilityType == VR_FACTORY_SEWING and usProductionNumber == VR_SEWING_UPGRADE and sProgressLeft > 170 ) then
+			SetScreenMsg( FontColour.FONT_MCOLOR_LTGREEN, "The sewing workshop in Drassen can make uniforms now." )
 		end
-		
+
 	end
-	]]
-	
+
 end
 
 function GetFactoryLeftoverProgress(sSectorX, sSectorY, bSectorZ, usFacilityType, usProductionNumber, sProgressLeft)
-	
+
 	CANT_ACTIVATE_FACTORY = -20
-	
+
 	val = -1
-	
-	-- VR: switched off: later 1.13 addition: factories gated by Arulco's sectors and 1.13's facility numbers. V:R's
-	-- VR: switched off: FacilityTypes.xml has no production lines, and there 5, 15, 23, 24, 25 are other facilities (Munitions Factory,
-	-- VR: switched off: Laboratory, Town Pharmacy, Public Aid Station, Snack and Shack) (B-S2, 2026-11-25)
-	--[[
-	if ( bSectorZ == 0 ) then
-	
-		if ( sSectorX == 13 and sSectorY == SectorY.MAP_ROW_C and usFacilityType == 23 ) then
-	
-			-- The T-Shirt factory can only be used once Doreen is gone, one way or the other
-			if ( gubQuest( Quests.QUEST_FREE_CHILDREN ) == qStatus.QUESTDONE ) then
-				
-				val = GetModderLUAFact(ModSpecificFacts.FACTORY_PROGRESS_DRASSEN_TSHIRTFACTORY_1 + usProductionNumber) - 1
-				
-				-- The T-Shirt factory can be 'upgraded' to also produce uniforms
-				-- The upgrade is not an item, it exists purely in the lua values
-				-- We've set the upgrade time to be 03:01. As we set the progress on each full hour, there will be a point in time where the value is 180
-				-- We use that value as 'upgrade has been done'. The upgrade cannot be built anymore -> val = CANT_ACTIVATE_FACTORY.
-				-- The uniform production lines always return CANT_ACTIVATE_FACTORY if the upgrade is not there yet.
-				if ( usProductionNumber == FactorySpecialValues.FACTORY_PROGRESS_DRASSEN_TSHIRTFACTORY_UPGRADE and val > 170 ) then
-				
-					val = CANT_ACTIVATE_FACTORY
-					
-				elseif ( usProductionNumber > FactorySpecialValues.FACTORY_PROGRESS_DRASSEN_TSHIRTFACTORY_UPGRADE ) then
-				
-					tmp = GetModderLUAFact(ModSpecificFacts.FACTORY_PROGRESS_DRASSEN_TSHIRTFACTORY_1 + FactorySpecialValues.FACTORY_PROGRESS_DRASSEN_TSHIRTFACTORY_UPGRADE) - 1
-					
-					if ( tmp < 170 ) then
-					
-						val = CANT_ACTIVATE_FACTORY
-						
-					end
-				
-				end
-				
-			else
-			
-				val = CANT_ACTIVATE_FACTORY
-				
-			end
-			
-		elseif ( sSectorX == 10 and sSectorY == SectorY.MAP_ROW_F and usFacilityType == 24 ) then
-		
-			-- the Hicks farm can only be used if the quest was solved by killing the Hicks family
-			if ( MercIsDead(Profil.DARREL) and MercIsDead(Profil.DARYL) ) then
 
-				val = GetModderLUAFact(ModSpecificFacts.FACTORY_PROGRESS_CAMBRIA_HICKSFARM_1 + usProductionNumber) - 1
-				
-			else
-			
-				val = CANT_ACTIVATE_FACTORY
-				
-			end
-			
-		elseif ( sSectorX == 2 and sSectorY == SectorY.MAP_ROW_H and usFacilityType == 5 ) then
-			
-			val = GetModderLUAFact(ModSpecificFacts.FACTORY_PROGRESS_GRUMM_MUNITIONSFACTORY_1 + usProductionNumber) - 1
-		
-		elseif ( sSectorX == 2 and sSectorY == SectorY.MAP_ROW_G and usFacilityType == 25 ) then
-			
-			val = GetModderLUAFact(ModSpecificFacts.FACTORY_PROGRESS_GRUMM_BOMBWORKSHOP_1 + usProductionNumber) - 1
-			
-		elseif ( sSectorX == 4 and sSectorY == SectorY.MAP_ROW_K and usFacilityType == 15 ) then
-		
-			-- the Orta factory can only be used once Ernest gave us the rifles (and presumably control over the assembly lines)
-			if ( (CheckFact( Facts.FACT_CONVO_ERNEST, 0 ) == true) ) then
+	local fact = VRFactoryFact( usFacilityType, usProductionNumber )
 
-				val = GetModderLUAFact(ModSpecificFacts.FACTORY_PROGRESS_GRUMM_ORTAFACTORY + usProductionNumber) - 1
-				
-			else
-			
+	if ( bSectorZ == 0 and fact ~= nil ) then
+
+		val = GetModderLUAFact( fact ) - 1
+
+		if ( usFacilityType == VR_FACTORY_SEWING ) then
+
+			-- nobody sews for us while Cockeye keeps the children at the machines
+			if ( CheckFact( VR_FACT_CHILDREN_MAY_GO, 0 ) ~= true ) then
+
 				val = CANT_ACTIVATE_FACTORY
-				
+
+			-- The workshop can be upgraded to make uniforms. The upgrade is no item, it exists only as this line's progress:
+			-- it takes 3 hours and 1 minute, progress comes in full hours, so it stops at 180, and that means "done". It
+			-- cannot be built a second time, and the lines after it cannot run before it.
+			elseif ( usProductionNumber == VR_SEWING_UPGRADE and val > 170 ) then
+
+				val = CANT_ACTIVATE_FACTORY
+
+			elseif ( usProductionNumber > VR_SEWING_UPGRADE and
+					 GetModderLUAFact( VRFactoryFact( VR_FACTORY_SEWING, VR_SEWING_UPGRADE ) ) - 1 <= 170 ) then
+
+				val = CANT_ACTIVATE_FACTORY
+
 			end
-			
+
+		-- the rocket rifles need what Ernest knows: he has given in (and shown his storage)
+		elseif ( usFacilityType == VR_FACTORY_LAB and CheckFact( Facts.FACT_CONVO_ERNEST, 0 ) ~= true ) then
+
+			val = CANT_ACTIVATE_FACTORY
+
 		end
-		
+
 	end
-	]]
-	
+
 	return val
 
 end

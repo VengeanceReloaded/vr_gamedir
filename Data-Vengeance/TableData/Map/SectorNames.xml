@@ -8,6 +8,7 @@
     <szDetailedExploredName>Tropical</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
+    <usCivilianPopulation>2</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A2</SectorGrid>
@@ -18,6 +19,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
     <wealth>4</wealth>
+    <usCivilianPopulation>70</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A3</SectorGrid>
@@ -28,6 +30,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
     <wealth>4</wealth>
+    <usCivilianPopulation>70</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A4</SectorGrid>
@@ -84,6 +90,7 @@
     <usNaturalDirt>150</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
     <wealth>1</wealth>
+    <usCivilianPopulation>4</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A10</SectorGrid>
@@ -95,6 +102,7 @@
     <usNaturalDirt>150</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
     <wealth>1</wealth>
+    <usCivilianPopulation>30</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A11</SectorGrid>
@@ -104,6 +112,7 @@
     <szDetailedExploredName>Farmland</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
+    <usCivilianPopulation>4</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A12</SectorGrid>
@@ -159,6 +168,8 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
     <wealth>6</wealth>
+    <usCivilianPopulation>60</usCivilianPopulation>
+    <maxworkers>50</maxworkers>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B2</SectorGrid>
@@ -171,6 +182,10 @@
     <usPrisonRoomNumber>107</usPrisonRoomNumber>
     <usPrisonRoomNumber>108</usPrisonRoomNumber>
     <wealth>6</wealth>
+    <usCivilianPopulation>150</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B3</SectorGrid>
@@ -199,6 +214,7 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <wealth>1</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B6</SectorGrid>
@@ -209,6 +225,7 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <wealth>1</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B7</SectorGrid>
@@ -228,6 +245,7 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <wealth>1</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B9</SectorGrid>
@@ -246,6 +264,7 @@
     <usNaturalDirt>150</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
     <wealth>1</wealth>
+    <usCivilianPopulation>4</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B11</SectorGrid>
@@ -265,6 +284,7 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
     <wealth>1</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B13</SectorGrid>
@@ -276,6 +296,10 @@
     <usNaturalDirt>100</usNaturalDirt>
     <sRadioScanModifier>2</sRadioScanModifier>
     <wealth>7</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B14</SectorGrid>
@@ -286,6 +310,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>1</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B15</SectorGrid>
@@ -314,6 +342,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
     <wealth>4</wealth>
+    <usCivilianPopulation>40</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C2</SectorGrid>
@@ -353,6 +385,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>8</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C6</SectorGrid>
@@ -363,6 +396,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>4</wealth>
+    <usCivilianPopulation>150</usCivilianPopulation>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C7</SectorGrid>
@@ -427,6 +461,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>4</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>C14</SectorGrid>
@@ -474,6 +512,9 @@
     <usNaturalDirt>300</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
     <sRadioScanModifier>2</sRadioScanModifier>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D3</SectorGrid>
@@ -505,6 +546,7 @@
     <usPrisonRoomNumber>9</usPrisonRoomNumber>
     <usPrisonRoomNumber>10</usPrisonRoomNumber>
     <wealth>12</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D6</SectorGrid>
@@ -515,6 +557,7 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <wealth>1</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D7</SectorGrid>
@@ -579,6 +622,11 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>6</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
+    <maxworkers>100</maxworkers>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D14</SectorGrid>
@@ -589,6 +637,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>4</wealth>
+    <usCivilianPopulation>20</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D15</SectorGrid>
@@ -600,6 +652,9 @@
     <usNaturalDirt>160</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
     <sRadioScanModifier>2</sRadioScanModifier>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>  
    <SECTOR>
     <SectorGrid>D16</SectorGrid>
@@ -673,6 +728,7 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
     <wealth>1</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E8</SectorGrid>
@@ -692,6 +748,7 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
     <wealth>1</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E10</SectorGrid>
@@ -819,6 +876,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>2</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F8</SectorGrid>
@@ -829,6 +890,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>7</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F9</SectorGrid>
@@ -839,6 +904,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>2</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F10</SectorGrid>
@@ -847,6 +915,7 @@
     <szExploredName>Distribution Centre</szExploredName>
     <szDetailedExploredName>Distribution Centre</szDetailedExploredName>
     <wealth>1</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F11</SectorGrid>
@@ -911,6 +980,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>7</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G2</SectorGrid>
@@ -921,6 +991,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>8</wealth>
+    <usCivilianPopulation>150</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G3</SectorGrid>
@@ -931,6 +1002,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>7</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G4</SectorGrid>
@@ -968,6 +1040,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>2</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G8</SectorGrid>
@@ -978,6 +1054,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>10</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G9</SectorGrid>
@@ -991,6 +1068,10 @@
     <usPrisonRoomNumber>66</usPrisonRoomNumber>
     <usPrisonRoomNumber>67</usPrisonRoomNumber>
     <wealth>8</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G10</SectorGrid>
@@ -1038,6 +1119,10 @@
     <usNaturalDirt>100</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
     <wealth>1</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G15</SectorGrid>
@@ -1066,6 +1151,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>11</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H2</SectorGrid>
@@ -1076,6 +1162,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>10</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H3</SectorGrid>
@@ -1086,6 +1173,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>10</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H4</SectorGrid>
@@ -1096,6 +1184,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>7</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H5</SectorGrid>
@@ -1133,6 +1225,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>2</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H9</SectorGrid>
@@ -1143,6 +1239,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>2</wealth>
+    <usCivilianPopulation>40</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H10</SectorGrid>
@@ -1152,6 +1252,7 @@
     <szDetailedExploredName>Hard Labor Camp</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <usCivilianPopulation>50</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H11</SectorGrid>
@@ -1181,6 +1282,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
     <wealth>12</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H14</SectorGrid>
@@ -1192,6 +1296,10 @@
     <usNaturalDirt>100</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
     <wealth>11</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H15</SectorGrid>
@@ -1238,6 +1346,8 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>10</wealth>
+    <usCivilianPopulation>60</usCivilianPopulation>
+    <maxworkers>200</maxworkers>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I4</SectorGrid>
@@ -1266,6 +1376,7 @@
     <sWaterType>3</sWaterType>
     <usNaturalDirt>135</usNaturalDirt>
     <wealth>1</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I7</SectorGrid>
@@ -1276,6 +1387,7 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
     <wealth>1</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I8</SectorGrid>
@@ -1287,6 +1399,8 @@
     <usNaturalDirt>850</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
     <sRadioScanModifier>2</sRadioScanModifier>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I9</SectorGrid>
@@ -1297,6 +1411,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>10</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I10</SectorGrid>
@@ -1349,6 +1464,8 @@
     <usPrisonRoomNumber>50</usPrisonRoomNumber>
     <usPrisonRoomNumber>51</usPrisonRoomNumber>
     <wealth>7</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
     <SECTOR>
     <SectorGrid>I14</SectorGrid>
@@ -1360,6 +1477,11 @@
     <usNaturalDirt>100</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
     <wealth>9</wealth>
+    <usCivilianPopulation>200</usCivilianPopulation>
+    <maxworkers>150</maxworkers>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I15</SectorGrid>
@@ -1371,6 +1493,10 @@
     <usNaturalDirt>100</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
     <wealth>7</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I16</SectorGrid>
@@ -1409,6 +1535,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>7</wealth>
+    <usCivilianPopulation>20</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J4</SectorGrid>
@@ -1468,6 +1598,7 @@
     <usPrisonRoomNumber>9</usPrisonRoomNumber>
     <usPrisonRoomNumber>55</usPrisonRoomNumber>
     <usPrisonRoomNumber>124</usPrisonRoomNumber>
+    <usCivilianPopulation>100</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J10</SectorGrid>
@@ -1632,6 +1763,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>15</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K12</SectorGrid>
@@ -1642,6 +1777,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>15</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K13</SectorGrid>
@@ -1770,6 +1909,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>15</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L11</SectorGrid>
@@ -1780,6 +1923,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>30</wealth>
+    <usCivilianPopulation>150</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L12</SectorGrid>
@@ -1790,6 +1934,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>30</wealth>
+    <usCivilianPopulation>150</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L13</SectorGrid>
@@ -1855,6 +2003,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>12</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M4</SectorGrid>
@@ -1865,6 +2016,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>12</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M5</SectorGrid>
@@ -1875,6 +2029,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>12</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M6</SectorGrid>
@@ -1921,6 +2078,8 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>10</wealth>
+    <usCivilianPopulation>60</usCivilianPopulation>
+    <maxworkers>160</maxworkers>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M11</SectorGrid>
@@ -1931,6 +2090,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>15</wealth>
+    <usCivilianPopulation>30</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M12</SectorGrid>
@@ -1941,6 +2101,10 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>15</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
+    <bloodcatraidpossible>1</bloodcatraidpossible>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M13</SectorGrid>
@@ -2006,6 +2170,7 @@
     <usNaturalDirt>100</usNaturalDirt>
     <sRadioScanModifier>2</sRadioScanModifier>
     <wealth>20</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N4</SectorGrid>
@@ -2018,6 +2183,7 @@
     <usCurfewValue>2</usCurfewValue>
     <sRadioScanModifier>2</sRadioScanModifier>
     <wealth>12</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N5</SectorGrid>
@@ -2028,6 +2194,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>15</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N6</SectorGrid>
@@ -2038,6 +2205,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>12</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
+    <zombieraidpossible>1</zombieraidpossible>
+    <banditraidpossible>1</banditraidpossible>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N7</SectorGrid>
@@ -2152,6 +2322,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>12</wealth>
+    <usCivilianPopulation>10</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O3</SectorGrid>
@@ -2162,6 +2333,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>2</wealth>
+    <usCivilianPopulation>100</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O4</SectorGrid>
@@ -2172,6 +2344,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>25</wealth>
+    <usCivilianPopulation>300</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O5</SectorGrid>
@@ -2182,6 +2355,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>12</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O6</SectorGrid>
@@ -2246,6 +2420,7 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
     <wealth>30</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O13</SectorGrid>
@@ -2310,6 +2485,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>50</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P4</SectorGrid>
@@ -2392,6 +2568,7 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>30</wealth>
+    <usCivilianPopulation>150</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P13</SectorGrid>
@@ -2402,6 +2579,7 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>30</wealth>
+    <usCivilianPopulation>50</usCivilianPopulation>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P14</SectorGrid>
