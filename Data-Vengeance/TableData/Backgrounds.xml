@@ -1404,6 +1404,8 @@
 		<approach_direct>3</approach_direct>
 		<spotter>9</spotter>
 		<scrounging>1</scrounging>
+		<exploration_assignment>100</exploration_assignment>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -1424,6 +1426,8 @@
 		<approach_friendly>20</approach_friendly>
 		<approach_threaten>-20</approach_threaten>
 		<disarm_trap>10</disarm_trap>
+		<hackerskill>20</hackerskill>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -1455,6 +1459,11 @@
 		<cth_blades>3</cth_blades>
 		<cth_vs_creatures>10</cth_vs_creatures>
 		<spotter>5</spotter>
+		<ap_forest>3</ap_forest>
+		<ap_plains>2</ap_plains>
+		<ambush_radius>10</ambush_radius>
+		<tracker_ability>20</tracker_ability>
+		<snake_defense>30</snake_defense>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -1483,6 +1492,7 @@
 		<spotter>5</spotter>
 		<traplevel>1</traplevel>
 		<insurance>50</insurance>
+		<fortify_assignment>80</fortify_assignment>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -1514,6 +1524,8 @@
 		<breachingcharge>50</breachingcharge>
 		<disarm_trap>40</disarm_trap>
 		<traplevel>1</traplevel>
+		<croucheddefense>-3</croucheddefense>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -1557,6 +1569,8 @@
 		<approach_friendly>10</approach_friendly>
 		<approach_threaten>10</approach_threaten>
 		<approach_recruit>-10</approach_recruit>
+		<hackerskill>30</hackerskill>
+		<fortify_assignment>20</fortify_assignment>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -1586,6 +1600,7 @@
 		<sleep>-1</sleep> 
 		<hearing_night>2</hearing_night>
 		<level_underground>1</level_underground>
+		<fortify_assignment>20</fortify_assignment>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -1627,6 +1642,9 @@
 		<approach_threaten>20</approach_threaten>
 		<capitulation>50</capitulation>
 		<spotter>20</spotter>
+		<ambush_radius>10</ambush_radius>
+		<croucheddefense>-6</croucheddefense>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -1654,6 +1672,9 @@
 		<speed_bandaging>10</speed_bandaging>
 		<approach_friendly>5</approach_friendly>
 		<speed_run>3</speed_run>
+		<disease_diagnose>10</disease_diagnose>
+		<disease_treatment>10</disease_treatment>
+		<croucheddefense>-4</croucheddefense>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -1707,6 +1728,9 @@
 		<capitulation>-50</capitulation>
 		<drink_energyregen>100</drink_energyregen>
 		<druguse>1</druguse>
+		<ap_forest>2</ap_forest>
+		<ap_plains>2</ap_plains>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND> 
@@ -1752,6 +1776,8 @@
 		<approach_threaten>20</approach_threaten>
 		<approach_recruit>10</approach_recruit>
 		<capitulation>50</capitulation>
+		<croucheddefense>-3</croucheddefense>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>  
@@ -1771,6 +1797,7 @@
 		<approach_direct>-10</approach_direct>
 		<approach_threaten>-20</approach_threaten>
 		<approach_recruit>-30</approach_recruit>
+		<fortify_assignment>50</fortify_assignment>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -1872,6 +1899,9 @@
 		<hearing_night>1</hearing_night>
 		<hearing_day>1</hearing_day>
 		<spotter>5</spotter>
+		<ambush_radius>10</ambush_radius>
+		<tracker_ability>20</tracker_ability>
+		<croucheddefense>-5</croucheddefense>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND> 
@@ -2001,6 +2031,10 @@
 		<resistance_physical>5</resistance_physical>
 		<drink_energyregen>100</drink_energyregen>
 		<druguse>1</druguse>
+		<ap_forest>3</ap_forest>
+		<snake_defense>40</snake_defense>
+		<tracker_ability>10</tracker_ability>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>  
@@ -2450,6 +2484,7 @@
 		<approach_threaten>-5</approach_threaten>
 		<approach_recruit>10</approach_recruit>
 		<mine_income>50</mine_income>
+		<fortify_assignment>100</fortify_assignment>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -3157,6 +3192,8 @@
 		<carrystrength>6</carrystrength>
 		<spotter>5</spotter>
 		<capitulation>25</capitulation>
+		<ap_plains>3</ap_plains>
+		<croucheddefense>-6</croucheddefense>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -3357,6 +3394,7 @@
 		<approach_recruit>10</approach_recruit>
 		<mine_income>50</mine_income>
 
+		<fortify_assignment>100</fortify_assignment>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -3486,6 +3524,7 @@
 		<approach_direct>10</approach_direct>
 		<approach_recruit>10</approach_recruit>
 		<oil_rig_income>50</oil_rig_income>
+		<fortify_assignment>100</fortify_assignment>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -3513,6 +3552,8 @@
 		<drink_energyregen>50</drink_energyregen>
 		<prisonguard>10</prisonguard>
 		<spotter>2</spotter>
+		<administration_assignment>30</administration_assignment>
+		<fortify_assignment>50</fortify_assignment>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -3536,6 +3577,7 @@
 		<approach_threaten>-9</approach_threaten>
 		<approach_recruit>12</approach_recruit>
 		<oil_rig_income>50</oil_rig_income>
+		<fortify_assignment>100</fortify_assignment>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -4527,6 +4569,8 @@
 		<water>-5</water>
 		<drink_energyregen>200</drink_energyregen>
 		<carrystrength>3</carrystrength>
+		<croucheddefense>-3</croucheddefense>
+		<smoker>2</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -4548,6 +4592,9 @@
 		<approach_threaten>20</approach_threaten>
 		<capitulation>50</capitulation>
 		<spotter>20</spotter>
+		<ap_forest>3</ap_forest>
+		<ambush_radius>15</ambush_radius>
+		<croucheddefense>-8</croucheddefense>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -4561,14 +4608,29 @@
 		<no_female>1</no_female>
 	</BACKGROUND>
 	<!-- Empty -->
-	<BACKGROUND>
+  <BACKGROUND>
 		<uiIndex>209</uiIndex>
-		<szName>Placeholder</szName>
-		<szShortName>Placeholder</szShortName>
-		<szDescription>Not needed!</szDescription>
+		<szName>B-Movie Star</szName>
+		<szShortName>B-Movie Star</szShortName>
+		<szDescription>Target of thrown popcorn in cinemas around the world, scoffed by critics &#10;yet adored by loyal fans.</szDescription>
+		<ap_urban>3</ap_urban>
+		<ap_fortify>20</ap_fortify>
+		<ap_artillery>10</ap_artillery>
+		<ap_assault>2</ap_assault>
+		<approach_friendly>20</approach_friendly>
+		<resistance_suppression>-3</resistance_suppression>
+		<approach_friendly>10</approach_friendly>
+		<approach_threaten>-10</approach_threaten>
+		<approach_recruit>5</approach_recruit>
+		<capitulation>10</capitulation>
+		<betterprices_guns>5</betterprices_guns>
+		<betterprices>10</betterprices>
+		<camo>10</camo>
+		<croucheddefense>-3</croucheddefense>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
-	</BACKGROUND>
+  </BACKGROUND>
 	<!-- Empty -->
 	<BACKGROUND>
 		<uiIndex>210</uiIndex>
@@ -4646,14 +4708,29 @@
 		<no_female>1</no_female>
 	</BACKGROUND>
 	<!-- Empty -->
-	<BACKGROUND>
+  <BACKGROUND>
 		<uiIndex>216</uiIndex>
-		<szName>Placeholder</szName>
-		<szShortName>Placeholder</szShortName>
-		<szDescription>Not needed!</szDescription>
+		<szName>Military Advisor</szName>
+		<szShortName>Military Advisor</szShortName>
+		<szDescription>Pointing the gun in the right direction is a start, but someone  &#10;needs to teach these people how to teach other people where to point.</szDescription>
+		<leadership>10</leadership>
+		<ap_assault>3</ap_assault>
+		<resistance_fear>10</resistance_fear>
+		<resistance_suppression>10</resistance_suppression>
+		<resistance_physical>10</resistance_physical>
+		<interrogation>150</interrogation>
+		<carrystrength>2</carrystrength>
+		<approach_direct>10</approach_direct>
+		<approach_recruit>10</approach_recruit>
+		<spotter>7</spotter>
+		<capitulation>100</capitulation>
+                <betterprices_guns>10</betterprices_guns>
+		<ap_forest>3</ap_forest>
+		<ambush_radius>10</ambush_radius>
+		<croucheddefense>-5</croucheddefense>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
-	</BACKGROUND>
+  </BACKGROUND>
 	<!-- Empty -->
 	<BACKGROUND>
 		<uiIndex>217</uiIndex>
@@ -4666,9 +4743,41 @@
 	<!-- Empty -->
 	<BACKGROUND>
 		<uiIndex>218</uiIndex>
-		<szName>Placeholder</szName>
-		<szShortName>Placeholder</szShortName>
-		<szDescription>Not needed!</szDescription>
+		<szName>Wilderness Guide</szName>
+		<szShortName>Guide</szShortName>
+		<szDescription>Brings city folk into the untracked wilderness, and brings them back &#10; out alive, usually.</szDescription>
+		<leadership>3</leadership>
+		<ap_polar>3</ap_polar>
+		<ap_desert>3</ap_desert>
+		<ap_swamp>3</ap_swamp>
+		<ap_urban>-2</ap_urban>
+		<ap_river>3</ap_river>
+		<ap_coastal>3</ap_coastal>
+		<ap_tropical>3</ap_tropical>
+		<ap_mountain>3</ap_mountain>
+		<ap_inventory>-5</ap_inventory>	
+		<agility>3</agility>
+		<medical>5</medical>
+		<wisdom>5</wisdom>
+		<leadership>3</leadership>
+		<travel_foot>4</travel_foot>
+		<carrystrength>4</carrystrength>
+		<stealth>5</stealth>
+		<hearing_night>1</hearing_night>
+		<hearing_day>1</hearing_day>
+		<drink_energyregen>150</drink_energyregen>
+		<food>-10</food>
+		<water>-10</water>
+		<speed_run>5</speed_run>
+		<spotter>8</spotter>
+		<approach_friendly>10</approach_friendly>
+		<approach_direct>10</approach_direct>
+		<approach_threaten>10</approach_threaten>
+		<approach_recruit>10</approach_recruit>
+		<ap_forest>3</ap_forest>
+		<ap_plains>3</ap_plains>
+		<ambush_radius>10</ambush_radius>
+		<tracker_ability>30</tracker_ability>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -6845,6 +6954,8 @@
 		<water>-10</water>
 		<drink_energyregen>250</drink_energyregen>
 		<xenophobic>1</xenophobic>
+		<ap_forest>2</ap_forest>
+		<ap_plains>2</ap_plains>
 	</BACKGROUND>
 	<BACKGROUND>
 		<uiIndex>320</uiIndex>
@@ -7039,6 +7150,7 @@
 		<hearing_day>2</hearing_day>
 		<camo>15</camo>
 		<spotter>20</spotter>
+		<hackerskill>50</hackerskill>
 	</BACKGROUND>
 	<BACKGROUND>
 		<uiIndex>327</uiIndex>
@@ -7122,6 +7234,8 @@
 		<hearing_night>1</hearing_night>
 		<hearing_day>1</hearing_day>
 		<spotter>5</spotter>
+		<ambush_radius>10</ambush_radius>
+		<tracker_ability>20</tracker_ability>
 	</BACKGROUND>
 	<BACKGROUND>
 		<uiIndex>331</uiIndex>
@@ -7150,6 +7264,10 @@
 		<cth_blades>3</cth_blades>
 		<cth_vs_creatures>10</cth_vs_creatures>
 		<spotter>5</spotter>
+		<ap_forest>3</ap_forest>
+		<ap_plains>2</ap_plains>
+		<ambush_radius>10</ambush_radius>
+		<tracker_ability>20</tracker_ability>
 	</BACKGROUND>
 	<BACKGROUND>
 		<uiIndex>332</uiIndex>
@@ -7184,6 +7302,10 @@
 		<approach_direct>10</approach_direct>
 		<approach_threaten>10</approach_threaten>
 		<approach_recruit>10</approach_recruit>
+		<ap_forest>3</ap_forest>
+		<ap_plains>3</ap_plains>
+		<ambush_radius>10</ambush_radius>
+		<tracker_ability>20</tracker_ability>
 	</BACKGROUND>
 	<BACKGROUND>
 		<uiIndex>333</uiIndex>
@@ -7207,6 +7329,7 @@
 		<breachingcharge>10</breachingcharge>
 		<spotter>5</spotter>
 		<scrounging>1</scrounging>
+		<exploration_assignment>100</exploration_assignment>
 	</BACKGROUND>
 	<BACKGROUND>
 		<uiIndex>334</uiIndex>
@@ -7229,6 +7352,7 @@
 		<betterprices>13</betterprices>
 		<spotter>5</spotter>
 		<scrounging>1</scrounging>
+		<exploration_assignment>100</exploration_assignment>
     </BACKGROUND>
 	<BACKGROUND>
 		<uiIndex>335</uiIndex>
@@ -7254,6 +7378,7 @@
 		<hearing_day>1</hearing_day>
 		<hearing_night>1</hearing_night>
 		<spotter>5</spotter>
+		<exploration_assignment>100</exploration_assignment>
 	</BACKGROUND>
 	<BACKGROUND>
 		<uiIndex>336</uiIndex>
@@ -7278,6 +7403,7 @@
 		<prisonguard>200</prisonguard>
 		<spotter>5</spotter>
 		<food>50</food>
+		<tracker_ability>10</tracker_ability>
 	</BACKGROUND>
 	<!-- Arsenal -->
 	<BACKGROUND>
@@ -7300,6 +7426,7 @@
 		<cth_blades>5</cth_blades>
 		<approach_direct>5</approach_direct>
 		<approach_threaten>9</approach_threaten>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -7328,6 +7455,9 @@
 		<stealth>10</stealth>
 		<increased_maxcth>3</increased_maxcth>
 		<interrogation>150</interrogation>
+		<tracker_ability>10</tracker_ability>
+		<croucheddefense>-3</croucheddefense>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>  		
 	</BACKGROUND>
@@ -7347,6 +7477,8 @@
 		<capitulation>25</capitulation>
 		<druguse>1</druguse>
 		<drugitem>2801</drugitem>
+		<administration_assignment>100</administration_assignment>
+		<smoker>2</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -7375,6 +7507,9 @@
 		<increased_maxcth>3</increased_maxcth>
 		<druguse>1</druguse>
 		<drugitem>2801</drugitem>
+		<ap_forest>3</ap_forest>
+		<ap_plains>3</ap_plains>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -7392,6 +7527,7 @@
 		<approach_threaten>5</approach_threaten>
 		<approach_recruit>20</approach_recruit>
 		<scrounging>1</scrounging>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<agility>6</agility>
 		<strength>3</strength>
@@ -7443,6 +7579,11 @@
 		<marksmanship>-10</marksmanship>
 		<increased_maxcth>-5</increased_maxcth>
 		<spotter>-10</spotter>
+		<ap_forest>3</ap_forest>
+		<ap_plains>3</ap_plains>
+		<ambush_radius>5</ambush_radius>
+		<tracker_ability>10</tracker_ability>
+		<snake_defense>25</snake_defense>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -7458,6 +7599,10 @@
 		<resistance_fear>5</resistance_fear>
 		<resistance_alcohol>20</resistance_alcohol>
 		<ap_urban>-7</ap_urban>
+		<ap_plains>3</ap_plains>
+		<disease_diagnose>5</disease_diagnose>
+		<snake_defense>20</snake_defense>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
