@@ -5,8 +5,8 @@ invaders and Queen loyalists. What each event does and what was changed: Vengean
 Off unless MINI_EVENTS_ENABLED is TRUE in Ja2_Options.INI.
 
 V:R's rules for this file:
-- TOWNS below are V:R's towns (Cities.xml), ASSIGNMENTS are V:R's (40 squads, so everything after the squads is 20 higher
-  than in 1.13). Vengeance/tools/mini_events_check.py checks both, the lengths of the texts and words that do not fit.
+- TOWNS below are V:R's towns (Cities.xml), ASSIGNMENTS are the code's (40 squads; 1.13's own table is still the one
+  for 20, so everything after the squads was 20 too low there). Vengeance/tools/mini_events_check.py checks both, the lengths of the texts and words that do not fit.
 - Never "rebels" for the player's side, and no event gives away that the Queen is a double.
 
 For inner workings, see MiniEvents.h/cpp
