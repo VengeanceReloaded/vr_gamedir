@@ -465,7 +465,8 @@ function InitNPCs()
 
 	PlayerTeamSawJoey(false)
 
-	-- anv: VR - Darrel uses Bob's profile, and we don't want to overwite his position
+	-- VR: Bob (84), 1.13's frightened miner, is not placed for now. He waits with the NPCs and quests to be
+	-- reintroduced (Andrzej, 19 December 2026); this block is kept for that. V:R's maps have no placement for him yet.
 --[[
 	-- Add Bob
 	if 	(newGAME_STYLE == 1 and iniENABLE_CREPITUS == 1) then
