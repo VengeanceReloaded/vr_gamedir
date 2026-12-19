@@ -2297,10 +2297,10 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 			end
 			
 		-- VR: Burton Airport's helicopter base (N3): the pads the army's helicopters park on, Mod_Settings.ini
-		-- VR: [Enemy Heli] ENEMYHELI_BASE_PARKPOSITION_1 and _2 (18475, 18469); any tile within 4 of either
+		-- VR: [Enemy Heli] ENEMYHELI_BASE_PARKPOSITION_1 and _2 (16869, 16863); any tile within 4 of either
 		elseif ( (sSectorY == SectorY.MAP_ROW_N) and (sSectorX == 3) ) then
 		
-			if ( (VRTilesApart( sGridNo, 18475 ) <= 4) or (VRTilesApart( sGridNo, 18469 ) <= 4) ) then
+			if ( (VRTilesApart( sGridNo, 16869 ) <= 4) or (VRTilesApart( sGridNo, 16863 ) <= 4) ) then
 			
 				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) < PhotoFlag.TAKEN ) then
 				
