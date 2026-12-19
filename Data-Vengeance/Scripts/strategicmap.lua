@@ -71,6 +71,14 @@ Quests =
 	QUEST_KILL_DEIDRANNA = 25,				-- Start quest 50, End quest 51 - Kill Deidranna
 	QUEST_KINGPIN_ANGEL_MARIA = 26,
 	QUEST_HELD_IN_TIXA = 27,
+
+	-- VR: V:R's own quests (Vengeance/VRStoryNumbers.h)
+	VR_QUEST_ESCORT_CONMAN = 130,
+	VR_QUEST_RETURN_BUYER_MONEY = 131,
+	VR_QUEST_CALM_DOWN_GORDON = 133,
+	VR_QUEST_HANKS_NEIGHBOURS = 140,
+	VR_QUEST_RUNAWAY_BOY = 141,
+	VR_QUEST_FREE_CHILDREN = 142,
 	
 	-- max Quests 254
 }
@@ -90,6 +98,19 @@ Facts = {
 	FACT_BOUNTYHUNTER_SECTOR_2 = 381,
 	FACT_BOUNTYHUNTER_KILLED_1 = 382,
 	FACT_BOUNTYHUNTER_KILLED_2 = 383,
+	FACT_BLOODCAT_LAIR_CLEANED = 259,
+
+	-- VR: facts of V:R's quests (Vengeance/VRStoryNumbers.h), for the markers on the map
+	VR_FACT_GORDON_DEAD = 517,
+	VR_FACT_GORDON_RECRUITED = 518,
+	VR_FACT_ENRICO_TELLS_PLAYER_TO_KILL_DOUBLE = 541,
+	VR_FACT_CONMAN_ESCORTED = 571,
+	VR_FACT_CONMAN_GAVE_MONEY_BACK = 577,
+	VR_FACT_CONMAN_SPOTTED_1_SENT = 604,
+	VR_FACT_CONMAN_SPOTTED_2_SENT = 605,
+	VR_FACT_CONMAN_SPOTTED_3_SENT = 606,
+	VR_FACT_HANK_NEIGHBOURS_KILLED = 610,
+	VR_FACT_PACOS_ESCORTED = 613,
 }
 
 History = {
@@ -181,6 +202,16 @@ Profil =
 	VR_SANDMAN = 558,	-- VR: Carlos's slot (58) before (Vengeance/VRProfiles.h)
 	VR_SPARKY = 559,	-- VR: Ira's slot (59) before
 	VR_FRAZZLER = 560,	-- VR: Dimitri's slot (60) before
+	VR_JOEY = 571,	-- VR: the camp's survivor; the conversion makes it 1.13's number 90 (Vengeance/VRProfiles.h)
+	VR_GORDON = 572,	-- VR: the conversion makes it 1.13's number 103
+	VR_PACOS = 590,	-- VR: Manuel's boy; the conversion makes it 1.13's number 114
+	VR_MANUEL = 609,	-- VR: Martha's slot (109) before
+	VR_AGATHA = 614,	-- VR: 1.13's Pacos's slot (114) before
+	VR_LARISSA = 632,	-- VR: Jenny's slot (132) before
+	VR_COCKEYE = 639,	-- VR: Doreen's slot (139) before
+	VR_HANK = 647,	-- VR: Keith's slot (147) before
+	VR_DWIGHT = 702,
+	VR_RAJEEV = 703,
 	DIMITRI = 60,
 	ROBOT = 62,
 	DYNAMO = 66,
@@ -188,6 +219,7 @@ Profil =
 	CONRAD = 70,
 	DARREL = 73,
 	QUEEN = 75,
+	AUNTIE = 76,
 	CARMEN = 78,
 	KINGPIN = 86,
 	MARIA = 88,
@@ -1139,186 +1171,214 @@ MapSymbols = {
 	FACTORY_NOCONTROL = 22,
 }
 
+-- VR: V:R's own markers for the quests that can run in V:R, as open as 1.13's: the right sector, or a handful of possible
+-- VR: ones for somebody who has to be found first (Andrzej, 19 December 2026: "As 1.13."). 1.13's version of this part
+-- VR: named Arulco's places and quests. The list to read, with the reasons: vr\Vengeance\docs\quest-markers.md.
+
+-- VR: The hint texts. They show in the box of a sector that is clicked on the map; keep them under about 40 letters.
+QuestHints = {
+	SURVIVORS			= "Find the camp's survivors",
+	LIAISON				= "Meet the Agency's contact",
+	FIND_MIGUEL			= "Find Miguel",
+	STEAL_CHALICE		= "Take the Chalice from the fort",
+	CHALICE_KINGPIN		= "Bring the Chalice to Kingpin",
+	CHALICE_YANNI		= "Bring the Chalice back to Yanni",
+	KINGPIN_MONEY		= "Give Kingpin his money back",
+	FIND_SCIENTIST		= "Find the runaway scientist",
+	ROBOT_PARTS			= "Bring MadLab a rifle and a camera",
+	FIND_LAIR			= "Find and clear the bloodcat lair",
+	TELL_AUNTIE			= "Tell Auntie the bloodcats are dead",
+	FIND_PILOT			= "Find the chopper pilot",
+	FREE_DYNAMO			= "Free Dynamo",
+	KILL_DEIDRANNA		= "Kill Deidranna",
+	KILL_DOUBLE			= "Kill Deidranna's double",
+	ESCORT_DWIGHT		= "Bring Dwight to his buyer",
+	FETCH_DWIGHT		= "Take Dwight along again",
+	DWIGHT_HIDING		= "Find Dwight and the farmer's money",
+	DWIGHT_SEEN			= "Dwight was seen here",
+	REPAY_FARMER		= "Give the farmer his money back",
+	CALM_GORDON			= "Calm down Gordon",
+	TELL_LARISSA		= "Tell Larissa about Gordon",
+	HANKS_NEIGHBOURS	= "Deal with Hank's neighbours",
+	TELL_HANK			= "Tell Hank his neighbours are gone",
+	FIND_PACOS			= "Find Pacos",
+	PACOS_HOME			= "Bring Pacos home to Manuel",
+	COCKEYE				= "Deal with Cockeye",
+	CHILDREN			= "Cockeye's child workers",
+}
+
+-- VR: true while a quest is open
+local function QuestOpen( ubQuest )
+	return gubQuest( ubQuest ) == qStatus.QUESTINPROGRESS
+end
+
+-- VR: a marker on a sector; the column is a number from 1 to 16, the row one of SectorY
+local function MarkSector( sSectorX, sSectorY, symbol, text )
+	SetIntelAndQuestMapDataForSector( sSectorX, sSectorY, -1, symbol, text, "" )
+end
+
+-- VR: a marker on the sector a character is in; none once he is dead
+local function MarkCharacter( profile, symbol, text )
+	if ( CheckMercIsDead( profile ) == false ) then
+		MarkSector( GetCharacterSectorX( profile ), GetCharacterSectorY( profile ), symbol, text )
+	end
+end
+
 -- this function allows us to data for the intel/quest map
 -- aLevel is the world level (0: surface)
 -- set data by using SetIntelAndQuestMapDataForSector(sectorx, sextory, MapColour, symbol, text for description window, short text for map)
 function GetIntelAndQuestMapData( aLevel )
 
-	-- surface
-	-- VR: switched off: later 1.13 addition: quest-map markers with hints about Arulco's places and 1.13's quests,
-	-- VR: switched off: several of whose numbers V:R's characters use with other stories; V:R's own markers are to be written (B-S10, 2026-11-25)
-	--[[
-	if ( aLevel == 0 ) then
-		
-		-- mark sectors related to quests		
-		if ( gubQuest( Quests.QUEST_DELIVER_LETTER ) == qStatus.QUESTINPROGRESS ) then
-			
-			SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.FATIMA), GetCharacterSectorY(Profil.FATIMA), -1, MapSymbols.EXCLAMATIONMARK_BLUE, "Deliver letter to rebels", "")
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_FOOD_ROUTE ) == qStatus.QUESTINPROGRESS ) then
-			
-			-- list possible locations of Father Walker
-			SetIntelAndQuestMapDataForSector(13, 3, -1, MapSymbols.CHURCH, "Find Father Walker", "")
-			SetIntelAndQuestMapDataForSector(13, 4, -1, MapSymbols.CHURCH, "Find Father Walker", "")
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_KINGPIN_IDOL ) == qStatus.QUESTINPROGRESS ) then
-			
-			if ( (CheckFact( Facts.FACT_CHALICE_STOLEN, 0 ) == true) ) then
-				SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.KINGPIN), GetCharacterSectorY(Profil.KINGPIN), -1, MapSymbols.CHALICE, "Return chalice to Kingpin", "")
-			else
-				SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.ELDIN), GetCharacterSectorY(Profil.ELDIN), -1, MapSymbols.CHALICE, "Steal Chalice from museum", "")
-			end
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_KINGPIN_MONEY ) == qStatus.QUESTINPROGRESS ) then
-			
-			SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.KINGPIN), GetCharacterSectorY(Profil.KINGPIN), -1, MapSymbols.EXCLAMATIONMARK_BLUE, "Return money to Kingpin", "")
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_RUNAWAY_JOEY ) == qStatus.QUESTINPROGRESS ) then
-			
-			if ( (CheckFact( Facts.FACT_JOEY_ESCORTED, 0 ) == true) ) then
-				SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.MARTHA), GetCharacterSectorY(Profil.MARTHA), -1, MapSymbols.EXCLAMATIONMARK_BLUE, "Return Joey to Martha", "")
-			else
-				-- we list all locations Martha mentions... even though he will never be present at some of them. Misdirection!
-				SetIntelAndQuestMapDataForSector(6, 9, -1, MapSymbols.QUESTIONMARK_BLUE, "Find Joey", "")
-				SetIntelAndQuestMapDataForSector(2, 1, -1, MapSymbols.QUESTIONMARK_BLUE, "Find Joey", "")				
-				SetIntelAndQuestMapDataForSector(5, 3, -1, MapSymbols.QUESTIONMARK_BLUE, "Find Joey", "")
-				SetIntelAndQuestMapDataForSector(6, 3, -1, MapSymbols.QUESTIONMARK_BLUE, "Find Joey", "")
-				SetIntelAndQuestMapDataForSector(5, 4, -1, MapSymbols.QUESTIONMARK_BLUE, "Find Joey", "")
-				SetIntelAndQuestMapDataForSector(4, 4, -1, MapSymbols.QUESTIONMARK_BLUE, "Find Joey", "")
-			end
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_RESCUE_MARIA ) == qStatus.QUESTINPROGRESS ) then
-			
-			if ( (CheckFact( Facts.FACT_MARIA_ESCORTED, 0 ) == true) ) then
-				SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.ANGEL), GetCharacterSectorY(Profil.ANGEL), -1, MapSymbols.EXCLAMATIONMARK_BLUE, "Return Maria to Angel", "")
-			else
-				SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.MARIA), GetCharacterSectorY(Profil.MARIA), -1, MapSymbols.PRISON, "Free Maria", "")
-			end
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_CHITZENA_IDOL ) == qStatus.QUESTINPROGRESS ) then
-			
-			if ( (CheckFact( Facts.FACT_CHALICE_STOLEN, 0 ) == true) ) then
-				SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.YANNI), GetCharacterSectorY(Profil.YANNI), -1, MapSymbols.CHALICE, "Return chalice to Yanni", "")
-			else
-				SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.ELDIN), GetCharacterSectorY(Profil.ELDIN), -1, MapSymbols.CHALICE, "Steal Chalice from museum", "")
-			end
-			
-		end
-				
-		if ( gubQuest( Quests.QUEST_ARMY_FARM ) == qStatus.QUESTINPROGRESS ) then
-			
-			SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.DARREL), GetCharacterSectorY(Profil.DARREL), -1, MapSymbols.EXCLAMATIONMARK_BLUE, "Pacify the Hicks clan", "")
-			
-		end
-				
-		if ( gubQuest( Quests.QUEST_FIND_SCIENTIST ) == qStatus.QUESTINPROGRESS ) then
-			
-			-- list all possible sectors where Madlab might hide
-			SetIntelAndQuestMapDataForSector(7, 8, -1, MapSymbols.QUESTIONMARK_BLUE, "Find scientist", "")
-			SetIntelAndQuestMapDataForSector(16, 8, -1, MapSymbols.QUESTIONMARK_BLUE, "Find scientist", "")
-			SetIntelAndQuestMapDataForSector(11, 9, -1, MapSymbols.QUESTIONMARK_BLUE, "Find scientist", "")
-			SetIntelAndQuestMapDataForSector(4, 5, -1, MapSymbols.QUESTIONMARK_BLUE, "Find scientist", "")
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_DELIVER_VIDEO_CAMERA ) == qStatus.QUESTINPROGRESS ) then
-			
-			-- list all possible sectors where Madlab might hide
-			SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.MADLAB), GetCharacterSectorY(Profil.MADLAB), -1, MapSymbols.EXCLAMATIONMARK_BLUE, "Give gun & camera to Madlab", "")
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_BLOODCATS ) == qStatus.QUESTINPROGRESS ) then
-			
-			-- Annie only mentions that the bloodcat nest is 'east of her house', so we are rather liberal with hints here
-			SetIntelAndQuestMapDataForSector(15, 8, -1, MapSymbols.QUESTIONMARK_BLUE, "Destroy bloodcat nest", "")
-			SetIntelAndQuestMapDataForSector(16, 8, -1, MapSymbols.QUESTIONMARK_BLUE, "Destroy bloodcat nest", "")
-			SetIntelAndQuestMapDataForSector(15, 9, -1, MapSymbols.QUESTIONMARK_BLUE, "Destroy bloodcat nest", "")
-			SetIntelAndQuestMapDataForSector(16, 9, -1, MapSymbols.QUESTIONMARK_BLUE, "Destroy bloodcat nest", "")
-			SetIntelAndQuestMapDataForSector(15, 10, -1, MapSymbols.QUESTIONMARK_BLUE, "Destroy bloodcat nest", "")
-			
-		end
-    
-    -- VR: no escort of Skyrider (Andrzej, 26 Nov 2026): quest 17 never starts, so no "Escort Skyrider here" marker,
-    -- and finding him does not wait for it
-    if ( gubQuest( Quests.QUEST_CHOPPER_PILOT ) == qStatus.QUESTINPROGRESS ) then
-			
-			-- list all possible sectors where Skyrider might hide
-			SetIntelAndQuestMapDataForSector(15, 2, -1, MapSymbols.QUESTIONMARK_BLUE, "Find chopper pilot", "")
-			SetIntelAndQuestMapDataForSector(14, 5, -1, MapSymbols.QUESTIONMARK_BLUE, "Find chopper pilot", "")
-			SetIntelAndQuestMapDataForSector(12, 4, -1, MapSymbols.QUESTIONMARK_BLUE, "Find chopper pilot", "")
-			SetIntelAndQuestMapDataForSector(16, 3, -1, MapSymbols.QUESTIONMARK_BLUE, "Find chopper pilot", "")
-			
-		end
-		
-
-		
-		if ( gubQuest( Quests.QUEST_FREE_DYNAMO ) == qStatus.QUESTINPROGRESS ) then
-			
-			SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.DYNAMO), GetCharacterSectorY(Profil.DYNAMO), -1, MapSymbols.PRISON, "Free Dynamo", "")
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_ESCORT_TOURISTS ) == qStatus.QUESTINPROGRESS ) then
-			
-			SetIntelAndQuestMapDataForSector(13, 2, -1, MapSymbols.HELI, "Escort John & Mary here", "")
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_FREE_CHILDREN ) == qStatus.QUESTINPROGRESS ) then
-			
-			SetIntelAndQuestMapDataForSector(13, 3, -1, MapSymbols.PRISON, "Free factory children", "")
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_LEATHER_SHOP_DREAM ) == qStatus.QUESTINPROGRESS ) then
-			
-			if ( (CheckFact( Facts.FACT_ANGEL_LEFT_DEED, 0 ) == true) ) then
-				SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.KYLE), GetCharacterSectorY(Profil.KYLE), -1, MapSymbols.EXCLAMATIONMARK_BLUE, "Give deed to Kyle", "")
-			else
-				SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.ANGEL), GetCharacterSectorY(Profil.ANGEL), -1, MapSymbols.EXCLAMATIONMARK_BLUE, "Get deed from Angel", "")
-			end
-			
-		end
-		
-		if ( gubQuest( Quests.QUEST_ESCORT_SHANK ) == qStatus.QUESTINPROGRESS ) then
-			
-			SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.JAKE), GetCharacterSectorY(Profil.JAKE), -1, MapSymbols.EXCLAMATIONMARK_BLUE, "Escort Shank to Jake", "")
-			
-		end
-		
-		if ( not (gubQuest( Quests.QUEST_KILL_DEIDRANNA ) == qStatus.QUESTDONE) ) then
-			
-			SetIntelAndQuestMapDataForSector(GetCharacterSectorX(Profil.QUEEN), GetCharacterSectorY(Profil.QUEEN), -1, MapSymbols.ASSASSINATION_TARGET, "Kill Deidranna", "")
-			
-		end
-				
-		if ( gubQuest( Quests.QUEST_KINGPIN_ANGEL_MARIA ) == qStatus.QUESTINPROGRESS ) then
-			
-			-- list all possible sectors where Maria & Angel might hide
-			SetIntelAndQuestMapDataForSector(11, 1, -1, MapSymbols.QUESTIONMARK_BLUE, "Kill or protect Angel & Maria", "")
-			SetIntelAndQuestMapDataForSector(5, 2, -1, MapSymbols.QUESTIONMARK_BLUE, "Kill or protect Angel & Maria", "")
-			SetIntelAndQuestMapDataForSector(6, 2, -1, MapSymbols.QUESTIONMARK_BLUE, "Kill or protect Angel & Maria", "")
-			SetIntelAndQuestMapDataForSector(8, 2, -1, MapSymbols.QUESTIONMARK_BLUE, "Kill or protect Angel & Maria", "")
-			SetIntelAndQuestMapDataForSector(12, 2, -1, MapSymbols.QUESTIONMARK_BLUE, "Kill or protect Angel & Maria", "")
-			SetIntelAndQuestMapDataForSector(14, 2, -1, MapSymbols.QUESTIONMARK_BLUE, "Kill or protect Angel & Maria", "")
-			SetIntelAndQuestMapDataForSector(3, 3, -1, MapSymbols.QUESTIONMARK_BLUE, "Kill or protect Angel & Maria", "")
-			SetIntelAndQuestMapDataForSector(7, 4, -1, MapSymbols.QUESTIONMARK_BLUE, "Kill or protect Angel & Maria", "")
-			
-		end
-		
+	-- VR: as in 1.13, everything is marked on the surface, also what lies below it
+	if ( not ( aLevel == 0 ) ) then
+		return
 	end
-	]]
+
+	local FIND = MapSymbols.QUESTIONMARK_BLUE
+	local GOAL = MapSymbols.EXCLAMATIONMARK_BLUE
+
+	-- The Mission Briefing (1.13's "Deliver Letter"): it names the training camp and a contact in Omerta.
+	-- The quest only ends when Joey is handed the Briefing, so nothing is marked there once he is on the team.
+	if ( QuestOpen( Quests.QUEST_DELIVER_LETTER ) and CheckNPCIsRPC( Profil.VR_JOEY ) == false ) then
+		MarkCharacter( Profil.VR_JOEY, GOAL, QuestHints.SURVIVORS )
+	end
+	if ( not ( gubQuest( Quests.QUEST_DELIVER_LETTER ) == qStatus.QUESTNOTSTARTED ) and gubQuest( Quests.QUEST_FOOD_ROUTE ) == qStatus.QUESTNOTSTARTED ) then
+		MarkCharacter( Profil.VR_AGATHA, GOAL, QuestHints.LIAISON )
+	end
+
+	-- Agatha's search for Miguel (1.13's "Food Route"): every place somebody names, though he is in one of them only
+	if ( QuestOpen( Quests.QUEST_FOOD_ROUTE ) and CheckMercIsDead( Profil.MIGUEL ) == false ) then
+		MarkSector( 10, SectorY.MAP_ROW_H, FIND, QuestHints.FIND_MIGUEL )	-- the labour camp in the desert
+		MarkSector( 11, SectorY.MAP_ROW_K, FIND, QuestHints.FIND_MIGUEL )	-- the palace of justice in Malino
+		MarkSector( 12, SectorY.MAP_ROW_M, FIND, QuestHints.FIND_MIGUEL )	-- "the stadium": the race track, the only one on the map
+		MarkSector( 5, SectorY.MAP_ROW_M, FIND, QuestHints.FIND_MIGUEL )	-- Burton, says his file on the laptop: the part with the lock-up
+	end
+
+	-- The Chalice of Chance, wanted by Kingpin and by Yanni. It lies in Kingpin's fort (O9), not in a museum.
+	-- Once one of the two has it, the other one's quest leads nowhere.
+	local fForKingpin = QuestOpen( Quests.QUEST_KINGPIN_IDOL ) and not ( gubQuest( Quests.QUEST_CHITZENA_IDOL ) == qStatus.QUESTDONE ) and CheckMercIsDead( Profil.KINGPIN ) == false
+	local fForYanni = QuestOpen( Quests.QUEST_CHITZENA_IDOL ) and not ( gubQuest( Quests.QUEST_KINGPIN_IDOL ) == qStatus.QUESTDONE ) and CheckMercIsDead( Profil.YANNI ) == false
+	if ( fForKingpin or fForYanni ) then
+		if ( CheckFact( Facts.FACT_CHALICE_STOLEN, 0 ) == true ) then
+			if ( fForKingpin ) then
+				MarkCharacter( Profil.KINGPIN, MapSymbols.CHALICE, QuestHints.CHALICE_KINGPIN )
+			end
+			if ( fForYanni ) then
+				MarkCharacter( Profil.YANNI, MapSymbols.CHALICE, QuestHints.CHALICE_YANNI )
+			end
+		else
+			MarkSector( 9, SectorY.MAP_ROW_O, MapSymbols.CHALICE, QuestHints.STEAL_CHALICE )
+		end
+	end
+
+	if ( QuestOpen( Quests.QUEST_KINGPIN_MONEY ) ) then
+		MarkCharacter( Profil.KINGPIN, GOAL, QuestHints.KINGPIN_MONEY )
+	end
+
+	-- The four sectors one of which has MadLab's workshop (Mod_Settings.ini, ADD_MADLAB_SECTOR; GameInit.lua draws it)
+	if ( QuestOpen( Quests.QUEST_FIND_SCIENTIST ) ) then
+		MarkSector( 7, SectorY.MAP_ROW_H, FIND, QuestHints.FIND_SCIENTIST )
+		MarkSector( 16, SectorY.MAP_ROW_H, FIND, QuestHints.FIND_SCIENTIST )
+		MarkSector( 11, SectorY.MAP_ROW_I, FIND, QuestHints.FIND_SCIENTIST )
+		MarkSector( 4, SectorY.MAP_ROW_E, FIND, QuestHints.FIND_SCIENTIST )
+	end
+
+	if ( QuestOpen( Quests.QUEST_DELIVER_VIDEO_CAMERA ) ) then
+		MarkCharacter( Profil.MADLAB, GOAL, QuestHints.ROBOT_PARTS )
+	end
+
+	-- Auntie (I15 in V:R) only says that the lair is "east of my house", so this is as liberal as 1.13 is; it is in I16
+	if ( QuestOpen( Quests.QUEST_BLOODCATS ) ) then
+		if ( CheckFact( Facts.FACT_BLOODCAT_LAIR_CLEANED, 0 ) == true ) then
+			MarkCharacter( Profil.AUNTIE, GOAL, QuestHints.TELL_AUNTIE )
+		else
+			MarkSector( 16, SectorY.MAP_ROW_H, FIND, QuestHints.FIND_LAIR )
+			MarkSector( 16, SectorY.MAP_ROW_I, FIND, QuestHints.FIND_LAIR )
+			MarkSector( 15, SectorY.MAP_ROW_J, FIND, QuestHints.FIND_LAIR )
+		end
+	end
+
+	-- The four sectors one of which has Skyrider (GameInit.lua draws it). There is no escort after it
+	-- (Andrzej, 26 Nov 2026): quest 17 never starts
+	if ( QuestOpen( Quests.QUEST_CHOPPER_PILOT ) ) then
+		MarkSector( 15, SectorY.MAP_ROW_B, FIND, QuestHints.FIND_PILOT )
+		MarkSector( 14, SectorY.MAP_ROW_E, FIND, QuestHints.FIND_PILOT )
+		MarkSector( 12, SectorY.MAP_ROW_D, FIND, QuestHints.FIND_PILOT )
+		MarkSector( 16, SectorY.MAP_ROW_C, FIND, QuestHints.FIND_PILOT )
+	end
+
+	if ( QuestOpen( Quests.QUEST_FREE_DYNAMO ) ) then
+		MarkCharacter( Profil.DYNAMO, MapSymbols.PRISON, QuestHints.FREE_DYNAMO )
+	end
+
+	-- Marked from the first day, as in 1.13. That she is a double is said only once Enrico has told it.
+	if ( not ( gubQuest( Quests.QUEST_KILL_DEIDRANNA ) == qStatus.QUESTDONE ) ) then
+		if ( CheckFact( Facts.VR_FACT_ENRICO_TELLS_PLAYER_TO_KILL_DOUBLE, 0 ) == true ) then
+			MarkCharacter( Profil.QUEEN, MapSymbols.ASSASSINATION_TARGET, QuestHints.KILL_DOUBLE )
+		else
+			MarkCharacter( Profil.QUEEN, MapSymbols.ASSASSINATION_TARGET, QuestHints.KILL_DEIDRANNA )
+		end
+	end
+
+	-- The Conman affair, first act: Dwight goes to the farmer Rajeev in G7
+	if ( QuestOpen( Quests.VR_QUEST_ESCORT_CONMAN ) ) then
+		if ( CheckFact( Facts.VR_FACT_CONMAN_ESCORTED, 0 ) == true ) then
+			MarkCharacter( Profil.VR_RAJEEV, GOAL, QuestHints.ESCORT_DWIGHT )
+		else
+			MarkCharacter( Profil.VR_DWIGHT, GOAL, QuestHints.FETCH_DWIGHT )
+		end
+	end
+
+	-- ... second act: the sample was a fake. Dwight hides in one of three bars (VRConman.cpp); Weekly Leaks may name the
+	-- one. Once he has handed over the money, only the farmer is left.
+	if ( QuestOpen( Quests.VR_QUEST_RETURN_BUYER_MONEY ) ) then
+		if ( CheckMercIsDead( Profil.VR_DWIGHT ) == false and CheckFact( Facts.VR_FACT_CONMAN_GAVE_MONEY_BACK, 0 ) == false ) then
+			if ( CheckFact( Facts.VR_FACT_CONMAN_SPOTTED_1_SENT, 0 ) == true or CheckFact( Facts.VR_FACT_CONMAN_SPOTTED_2_SENT, 0 ) == true or CheckFact( Facts.VR_FACT_CONMAN_SPOTTED_3_SENT, 0 ) == true ) then
+				MarkCharacter( Profil.VR_DWIGHT, GOAL, QuestHints.DWIGHT_SEEN )
+			else
+				MarkSector( 13, SectorY.MAP_ROW_D, FIND, QuestHints.DWIGHT_HIDING )
+				MarkSector( 1, SectorY.MAP_ROW_G, FIND, QuestHints.DWIGHT_HIDING )
+				MarkSector( 4, SectorY.MAP_ROW_O, FIND, QuestHints.DWIGHT_HIDING )
+			end
+		end
+		MarkCharacter( Profil.VR_RAJEEV, GOAL, QuestHints.REPAY_FARMER )
+	end
+
+	-- Larissa's patient; both are in the hospital (F8)
+	if ( QuestOpen( Quests.VR_QUEST_CALM_DOWN_GORDON ) ) then
+		if ( CheckFact( Facts.VR_FACT_GORDON_RECRUITED, 0 ) == true or CheckFact( Facts.VR_FACT_GORDON_DEAD, 0 ) == true ) then
+			MarkCharacter( Profil.VR_LARISSA, GOAL, QuestHints.TELL_LARISSA )
+		else
+			MarkCharacter( Profil.VR_GORDON, GOAL, QuestHints.CALM_GORDON )
+		end
+	end
+
+	-- Hank's neighbours: Hale & Burton's Distribution Centre (1.13: the Hicks clan)
+	if ( QuestOpen( Quests.VR_QUEST_HANKS_NEIGHBOURS ) ) then
+		if ( CheckFact( Facts.VR_FACT_HANK_NEIGHBOURS_KILLED, 0 ) == true ) then
+			MarkCharacter( Profil.VR_HANK, GOAL, QuestHints.TELL_HANK )
+		else
+			MarkSector( 10, SectorY.MAP_ROW_F, GOAL, QuestHints.HANKS_NEIGHBOURS )
+		end
+	end
+
+	-- Manuel's boy (1.13: Joey and Martha). All of San Mona, as Manuel thinks he went after Kingpin's money:
+	-- he is below the mine first, later in C5 (Mod_Settings.ini, JOEY_PRIMARY_SECTOR and JOEY_ALTERNATE_SECTOR)
+	if ( QuestOpen( Quests.VR_QUEST_RUNAWAY_BOY ) and CheckMercIsDead( Profil.VR_PACOS ) == false ) then
+		if ( CheckFact( Facts.VR_FACT_PACOS_ESCORTED, 0 ) == true ) then
+			MarkCharacter( Profil.VR_MANUEL, GOAL, QuestHints.PACOS_HOME )
+		else
+			MarkSector( 5, SectorY.MAP_ROW_C, FIND, QuestHints.FIND_PACOS )
+			MarkSector( 6, SectorY.MAP_ROW_C, FIND, QuestHints.FIND_PACOS )
+			MarkSector( 4, SectorY.MAP_ROW_D, FIND, QuestHints.FIND_PACOS )
+			MarkSector( 5, SectorY.MAP_ROW_D, FIND, QuestHints.FIND_PACOS )
+		end
+	end
+
+	-- Cockeye (1.13: Doreen): he sits in his bar in D13, the children work in C13
+	if ( QuestOpen( Quests.VR_QUEST_FREE_CHILDREN ) ) then
+		MarkCharacter( Profil.VR_COCKEYE, GOAL, QuestHints.COCKEYE )
+		MarkSector( 13, SectorY.MAP_ROW_C, MapSymbols.PRISON, QuestHints.CHILDREN )
+	end
+
 end
