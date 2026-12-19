@@ -4704,6 +4704,8 @@
 		<breachingcharge>10</breachingcharge>
 		<spotter>5</spotter>
 		<druguse>1</druguse>
+		<SAM_cth>25</SAM_cth>
+		<exploration_assignment>100</exploration_assignment>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
@@ -4810,6 +4812,7 @@
 		<betterprices>10</betterprices>
 		<camo>15</camo>
 		<spotter>5</spotter>
+		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 	</BACKGROUND>
