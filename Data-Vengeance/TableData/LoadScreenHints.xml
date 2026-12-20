@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>                                                                                                
 <!--                                                                                                
 uiIndex           number of hint, 0 is a template that will not be selected
-szName            text to appear, 190 chars max
+szName            text to appear, 189 chars max (the program cuts the rest)
+                  No number may be left out and none may go above 255: the program keeps the choice in one byte
 
 A hint can appear according to its flags. So a hint that only has the <food>-tag will only appear if playing with the food system. 
 
@@ -38,7 +39,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>4</uiIndex>
-    <szName>You can toggle between different scopes and sights by pressing [.].</szName>
+    <szName>You can toggle between different scopes and sights by pressing [.] or [Q].</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -59,28 +60,28 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>8</uiIndex>
-    <szName>Press [CTRL]+[Z] to lock/release mouse cursor in windowed mode. Useful when exiting a sector in the tactical screen.</szName>
+    <szName>Press [CTRL]+[Z] to lock/release the mouse cursor in windowed mode. Useful when exiting a sector in the tactical screen.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>9</uiIndex>
-    <szName>Doorway blocked? Press [X] when beside someone to swap places.</szName>
+    <szName>Doorway blocked? Stand next to someone, point at them and press [X] to swap places.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>10</uiIndex>
-    <szName>Need help? Help yourself by pressing [H] in strategic screen. And visit the helpful bears at www.bears-pit.com</szName>
+    <szName>Need help? Help yourself by pressing [H] in strategic screen. And visit the helpful bears at www.bears-pit.com.</szName>
     <keybind>1</keybind>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>11</uiIndex>
-    <szName>Turn the wheel to your fortune. Increase Chance To Hit (CtH) in all fire modes with the [MOUSE-WHEEL]. [ALT]+[MOUSE-WHEEL] sets size of auto-fire volley.</szName>
+    <szName>Turn the wheel to your fortune. After the first click on a target, the [MOUSE-WHEEL] adds aim in all fire modes. [ALT]+[MOUSE-WHEEL] sets the size of auto-fire volleys.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>12</uiIndex>
-    <szName>Some sectors offer facilities like bars or mines that you can assign mercs to in strategic screen. Tool tips hinting at facility's function appear when assigning a merc.</szName>
+    <szName>Some sectors offer facilities like bars or mines that you can assign mercs to in the strategic screen. Tool tips hinting at a facility's function appear when assigning a merc.</szName>
     <keybind>1</keybind>
     <lore>1</lore>
   </LOADSCREENHINT>
@@ -97,7 +98,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>15</uiIndex>
-    <szName>Holding [END] in tactical screen shows currently selected merc's detailed field of vision, ranging from red (cannot spot anyone) to green (spot somebody lying prone).</szName>
+    <szName>Holding [END] in the tactical screen shows the currently selected merc's detailed field of vision, ranging from red (cannot spot anyone) to green (spot somebody lying prone).</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -107,7 +108,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>17</uiIndex>
-    <szName>Break and enter. Breaking window glass by shooting it or throwing an item through it enables you to climb through it by facing the open window and hitting [SHIFT]+[J].</szName>
+    <szName>Break and enter. Face a window and press [SHIFT]+[J] to climb through it. Shoot the glass out first, or throw something through it, or your merc will get cut.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -122,7 +123,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>20</uiIndex>
-    <szName>While in sector inventory, [CTRL]+[LEFT-MOUSE-BUTTON] on merc's empty inventory slots for a categorized list of items in that sector.</szName>
+    <szName>While in sector inventory, [CTRL]+[LEFT-MOUSE-BUTTON] on a merc's empty inventory slots for a categorized list of items in that sector.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -137,12 +138,12 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>23</uiIndex>
-    <szName>Press [CTRL]+[X] to enter turn-based mode while real-time sneaking is active. Only works when you see enemy soldiers.</szName>
+    <szName>Press [CTRL]+[X] to enter turn-based mode while real-time sneaking is active. This only works when you see enemy soldiers.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>24</uiIndex>
-    <szName>Illuminate night time enemies with flares to increase your chance of shooting them.</szName>
+    <szName>Illuminate nighttime enemies with flares to increase your chance of shooting them.</szName>
     <items>1</items>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -162,7 +163,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>28</uiIndex>
-    <szName>Afraid enemy will interrupt you? Shoot their legs and hope they fall.</szName>
+    <szName>Afraid enemies will interrupt you? Shoot their legs and hope they'll fall.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -183,7 +184,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>32</uiIndex>
-    <szName>Merge alcohol with rag to create a Molotov cocktail. Add oil for an even more dangerous one.</szName>
+    <szName>Put a rag on a bottle of alcohol to make a Molotov cocktail. Mix some oil into the alcohol first for an even more dangerous one.</szName>
     <items>1</items>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -203,7 +204,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>36</uiIndex>
-    <szName>If the enemy is alerted, they might call in reinforcements...</szName>
+    <szName>Once the enemy knows where you are, more troops may come looking for you.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -244,7 +245,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>44</uiIndex>
-    <szName>Pressing [SHIFT]+[R] in tactical screen orders your entire team to reload.</szName>
+    <szName>Pressing [SHIFT]+[R] in the tactical screen orders your entire team to reload.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -299,17 +300,17 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>55</uiIndex>
-    <szName>At the start of the combat use [SHIFT]+[B] shortcut to drop all backpacks your mercs carry. At the end of combat use [CTRL]+[SHIFT]+[F] shortcut to pick them all back up.</szName>
+    <szName>At the start of combat use [SHIFT]+[B] to drop all backpacks your mercs carry. At the end of combat use [CTRL]+[SHIFT]+[F] to pick them all back up.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>56</uiIndex>
-    <szName>You can destroy blue flags on mines by throwing grenades on them. Enemy may step on unflagged mine. Then again, you might too.</szName>
+    <szName>You can destroy blue flags on mines by throwing grenades on them. Enemies may step on unflagged mines. Then again, you might too.</szName>
     <items>1</items>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>57</uiIndex>
-    <szName>Press [L] to look at direction. Press [L] again to ready weapon and look through a scope if your gun has any scope or iron sights.</szName>
+    <szName>Press [L] and click to look in a direction, or [W] to look straight at the cursor. Do it again to ready your weapon and look through its scope, if it has one.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -319,7 +320,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>59</uiIndex>
-    <szName>You can spray an area with auto fire. Just select auto fire, chose how many bullets you want to fire, press and hold [LEFT-MOUSE-BUTTON] on first target and drag it around the desired area.</szName>
+    <szName>You can spray an area with auto fire. Select auto fire, choose how many bullets to fire, press and hold [LEFT-MOUSE-BUTTON] on the first target, and drag it around the desired area.</szName>
     <weapons>1</weapons>
     <keybind>1</keybind>
   </LOADSCREENHINT>
@@ -330,7 +331,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>61</uiIndex>
-    <szName>Bipods only give bonuses if you are lying prone or when gun is mounted on something.</szName>
+    <szName>Bipods only give bonuses if you are lying prone or when the gun is mounted onto something.</szName>
     <weapons>1</weapons>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -345,12 +346,12 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>64</uiIndex>
-    <szName>Rebel militia can take some enemy fire away from your mercs. Don't count on them to do all the work, though.</szName>
+    <szName>Militia can take some enemy fire away from your mercs. Don't count on them to do all the work, though.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>65</uiIndex>
-    <szName>Mobile militia can follow mercs while travelling on the map as long as a merc group is one sector from them. Wait for them to arrive at your position.</szName>
+    <szName>With the militia shown on the map, click on their sector to send them elsewhere. A merc has to be awake and with them, in the same town, or reach them by radio.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -360,7 +361,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>67</uiIndex>
-    <szName>Mobile militia can help you when you attack a town if you keep them with you and call them as reinforcements before battle.</szName>
+    <szName>Militia can help you attack a town, but only those in the same sector join the battle. Send them in together with your mercs.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -396,12 +397,12 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>74</uiIndex>
-    <szName>Press [O] opens up the options menu in game.</szName>
+    <szName>Press [O] to open up the options menu in-game.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>75</uiIndex>
-    <szName>Press [ALT]+[S] to quicksave the game in a quicksave slot. [ALT]+[L] will quickload game from quicksave slot.</szName>
+    <szName>Press [ALT]+[S] to quicksave the game in a quicksave slot. [ALT]+[L] will quickload from the quicksave slot.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -411,12 +412,12 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>77</uiIndex>
-    <szName>In the main menu holding [ALT] while clicking 'Continue saved game' option will instantly load the last saved game.</szName>
+    <szName>In the main menu, holding [ALT] while clicking the 'Continue saved game' option will instantly load the last saved game.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>78</uiIndex>
-    <szName>Yellow shirts are admin troops and police that have poor equipment and weapons and get replaced by regulars not long after you arrive in Arulco.</szName>
+    <szName>Yellow shirts are admin troops and police that have poor equipment and weapons, and get replaced by regulars not long after you arrive in Arulco.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -436,7 +437,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>82</uiIndex>
-    <szName>Veteran militia can't be trained. Militia can become veteran after combat if they performed well.</szName>
+    <szName>Regular militia can be trained further to become veterans. Militia who perform well in combat are promoted, too.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -451,22 +452,22 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>85</uiIndex>
-    <szName>Stun grenades can help you render enemy helpless. You can steal equipment from helpless enemies.</szName>
+    <szName>Stun grenades can help you render enemies helpless. You can steal equipment from helpless enemies.</szName>
     <weapons>1</weapons>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>86</uiIndex>
-    <szName>Try to stun or suppress enemies before throwing tear gas grenade at them. That will prevent them from getting out of the gas cloud or using gas masks.</szName>
+    <szName>Try to stun or suppress enemies before throwing a tear gas grenade at them. That will prevent them from getting out of the gas cloud or using gas masks.</szName>
     <weapons>1</weapons>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>87</uiIndex>
-    <szName>Always check if an enemy has a gas mask before using tear gas. Hold [ALT] key while targeting enemy to see his details. The level of details depends on the distance from the selected merc.</szName>
+    <szName>Always check if an enemy has a gas mask before using tear gas. Hold [ALT] while targeting an enemy to see his details. The level of details depends on the distance from the selected merc.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>88</uiIndex>
-    <szName>Make sure you have your gun fully loaded at all times with [ALT]+[R].</szName>
+    <szName>Make sure you keep your gun fully loaded at all times with [ALT]+[R].</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -481,7 +482,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>91</uiIndex>
-    <szName>L.B.E. stands for Load Bearing Equipment.</szName>
+    <szName>L.B.E. stands for Load Bearing Equipment and allows you to customize your inventory slots.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -516,12 +517,12 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>98</uiIndex>
-    <szName>Press [ALT]+[Z] to order all your mercs to stealth mode, and [=] to select them all.</szName>
+    <szName>Press [ALT]+[Z] to order all your mercs into stealth mode, and [=] to select them all.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>99</uiIndex>
-    <szName>Relying on sound is even more important at night. Without the proper equipment, you'll hear more than you can see.</szName>
+    <szName>Relying on sound is even more important at night. Without the proper equipment you'll hear more than you can see.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -531,7 +532,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>101</uiIndex>
-    <szName>Press [G] to toggle on/off the artificial light around the mercs.</szName>
+    <szName>Press [G] to toggle the artificial light around mercs on and off.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -546,7 +547,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>104</uiIndex>
-    <szName>Every move you make, determines how the battle unfolds.</szName>
+    <szName>Every move you make determines how the battle unfolds.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -556,7 +557,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>106</uiIndex>
-    <szName>When moving on a roof top, try to move in straight lines, moving diagonally can slow you down.</szName>
+    <szName>When moving around on a rooftop, try to move in straight lines; moving diagonally can slow you down.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -576,12 +577,12 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>110</uiIndex>
-    <szName>Each mercenary has different approach effectiveness when talking to an NPC. Different backgrounds may have an effect on them too. Don't expect Biff to be effective at threatening people.</szName>
+    <szName>Each mercenary has a different approach and effectiveness when talking to an NPC. Different backgrounds may have an effect on them too. Don't expect Biff to be good at threatening people.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>111</uiIndex>
-    <szName>Each mercenary has different sleeping pattern ranging from 3 to 12 hours to fully restore energy. The "Night Ops" trait reduces this time.</szName>
+    <szName>Each mercenary has a different sleeping pattern, ranging from 3 to 12 hours to fully restore energy. The "Night Ops" trait reduces this time.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -596,7 +597,7 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>114</uiIndex>
-    <szName>Certain mercenaries cannot gain stats at all. You can't teach an old dog new tricks.</szName>
+    <szName>Certain mercenaries are practically incapable of increasing their stats. You can't teach an old dog new tricks, at least not in a useful timeframe.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -606,27 +607,27 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>116</uiIndex>
-    <szName>Game resolution and playing of intro movies can be tweaked in "Ja2.ini".</szName>
+    <szName>Game resolution and the playing of intro movies can be tweaked in "Ja2.ini".</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>117</uiIndex>
-    <szName>Familiarity breeds contempt - Arulco is not so friendly second time around</szName>
+    <szName>Familiarity breeds contempt - Arulco is not so friendly the second time around.</szName>
     <lore>1</lore>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>118</uiIndex>
-    <szName>Press [CTRL]+[ALT]+[G] to toggle mercenary formation move. When ON and you select more then one merc, they will keep their current formation.</szName>
+    <szName>Press [CTRL]+[ALT]+[G] to toggle mercenary formation movement. When ON and you select more than one merc, they will keep their current formation.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>119</uiIndex>
-    <szName>Press [CTRL]+[SHIFT]+[S] to sell all items in current sector inventory at once.</szName>
+    <szName>Press [CTRL]+[SHIFT]+[S] to sell all items in the current sector inventory at once.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>120</uiIndex>
-    <szName>Press [CTRL]+[SHIFT]+[E] to load vehicles with as many items as possible from the current sector. [SHIFT]+[E] will unload all items from vehicle to the current sector.</szName>
+    <szName>Press [CTRL]+[SHIFT]+[E] to load vehicles with as many items as possible from the current sector. [SHIFT]+[E] will unload all items from the vehicle to the current sector.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -641,37 +642,37 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>123</uiIndex>
-    <szName>In tactical screen, pressing and holding [RIGHT-MOUSE-BUTTON] over a merc will open up a menu similar to the one on the strategic screen.</szName>
+    <szName>In the tactical screen, pressing and holding [RIGHT-MOUSE-BUTTON] over a merc will open up a menu similar to the one on the strategic screen.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>124</uiIndex>
-    <szName>Press [CTRL]+[C] to open Cover Display Menu.</szName>
+    <szName>Press [CTRL]+[C] to open the Cover Display Menu.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>125</uiIndex>
-    <szName>Press [CTRL]+[V] to open useful Inventory Manipulations Menu.</szName>
+    <szName>Press [CTRL]+[V] to open the useful Inventory Manipulations Menu.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>126</uiIndex>
-    <szName>Press [D] to enter turn-based mode immediately, if there is an enemy in sector.</szName>
+    <szName>Press [D] to enter turn-based mode immediately if there is an enemy in the sector.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>127</uiIndex>
-    <szName>Press [CTRL]+[D] to end your interrupt, and there will be no interrupts until next turn.</szName>
+    <szName>Press [CTRL]+[D] to end your interrupt and there will be no interrupts until next turn.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>128</uiIndex>
-    <szName>[ALT]+[RIGHTCLICK] opens Skills Menu, where reinforcements or artillery strikes can be called by a radio operator.</szName>
+    <szName>Press [A] or [ALT]+[RIGHTCLICK] to open the Skills Menu. From there a radio operator can call in an artillery strike, among many other useful actions.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>129</uiIndex>
-    <szName>Defensive minefields can be safely placed in captured towns and SAMs as mercs and militia will avoid them.</szName>
+    <szName>Defensive minefields can be safely placed in captured towns and SAMs, as mercs and militia will avoid them.</szName>
     <items>1</items>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -681,12 +682,12 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>131</uiIndex>
-    <szName>Click with the hand cursor on a blue flag, and flag can be removed or trap inspected with the useful Disarm Menu.</szName>
+    <szName>Click with the hand-cursor on a blue flag, and the flag can be removed or the trap inspected with the useful Disarm Menu.</szName>
     <items>1</items>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>132</uiIndex>
-    <szName>Placing mines, concertina wire or sandbags is more convenient while holding [SHIFT] key, relieving the need to manually take new item from merc's inventory.</szName>
+    <szName>Placing mines, concertina wire or sandbags is more convenient while holding [SHIFT], relieving the need to manually take a new item from a merc's inventory.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
@@ -696,22 +697,167 @@ The other tags determine in what category this hint falls, and will be displayed
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>134</uiIndex>
-    <szName>Press [SHIFT]+[T] to quickly transform object in hand.</szName>
+    <szName>Press [SHIFT]+[T] to quickly transform the object in your hand.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>135</uiIndex>
-    <szName>Press [SHIFT]+[O] to quickly transform scope on weapon.</szName>
+    <szName>Turn the [MOUSE-WHEEL] on the battle map to zoom in and out. [CTRL]+[MOUSE-WHEEL] selects the next merc.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>136</uiIndex>
-    <szName>Press [SHIFT]+[Y] to quickly transform laser on weapon.</szName>
+    <szName>Hold the middle mouse button and move the mouse to drag the battle map around. A short middle click makes your merc look.</szName>
     <keybind>1</keybind>
   </LOADSCREENHINT>
   <LOADSCREENHINT>
     <uiIndex>137</uiIndex>
-    <szName>Press [SHIFT]+[L] to quickly transform flashlight in the hand.</szName>
+    <szName>Press [SHIFT]+[L] to switch the flashlight in your hand or on your weapon on and off.</szName>
     <keybind>1</keybind>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>138</uiIndex>
+    <szName>Out of first aid kits? Tear clothes into rags, put two rags together for dirty bandages, and pour alcohol on them. With a knife, a corpse will give you its uniform.</szName>
+    <items>1</items>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>139</uiIndex>
+    <szName>You can block enemy fire by carrying a riot shield in your hand. Better shields block more damage.</szName>
+    <items>1</items>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>140</uiIndex>
+    <szName>If you hover with an empty hand over a map structure, you can sometimes interact with it. Sometimes it's just a sound... sometimes it's something more.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>141</uiIndex>
+    <szName>If a spy talks to unalerted enemies, they can try to secretly recruit them to your cause.</szName>
+    <covertops>1</covertops>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>142</uiIndex>
+    <szName>Check out the Features Screen to toggle 1.13 features on and off! You can access it through the Options Screen.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>143</uiIndex>
+    <szName>Press [\] in front of a window to break the glass with a crowbar or a two-handed gun.</szName>
+    <keybind>1</keybind>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>144</uiIndex>
+    <szName>Press [\] to take hold of a body or an object in front of you and drag it along. [ESC] lets go.</szName>
+    <keybind>1</keybind>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>145</uiIndex>
+    <szName>Press [SHIFT]+[P] to fold or unfold the stock of your weapon, if it has a folding one.</szName>
+    <keybind>1</keybind>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>146</uiIndex>
+    <szName>Press [CTRL]+[Q] to switch between a low and a high launching angle when using a grenade launcher.</szName>
+    <keybind>1</keybind>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>147</uiIndex>
+    <szName>Press [ALT]+[A] to start auto bandaging mercs.</szName>
+    <keybind>1</keybind>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>148</uiIndex>
+    <szName>Press [Q] on the strategic map to see where your current tasks may take you. Click on a marked sector to read what to do there.</szName>
+    <keybind>1</keybind>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>149</uiIndex>
+    <szName>Press [ESC] to: close the Skills Menu, stop moving, stop dragging, unready weapon.</szName>
+    <keybind>1</keybind>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>150</uiIndex>
+    <szName>A captured mine or oil rig needs workers. Assign a merc in the same town to "Train workers" to bring in new ones. The map shows their number beneath the mine.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>151</uiIndex>
+    <szName>Suppress the enemy. Unloading on full auto in their general direction uses up a lot of ammunition, but it can drain the enemy's APs and make them less capable of shooting back.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>152</uiIndex>
+    <szName>Fire and maneuver! Split your mercs into two or more groups: while one group moves forward or falls back, the others support them with aimed and suppressive fire.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>153</uiIndex>
+    <szName>Single shots from long range are often less effective in the New Chance to Hit (NCTH) system. More liberal use of automatic and burst fire can compensate for lower hit probabilities.</szName>
+    <ncth>1</ncth>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>154</uiIndex>
+    <szName>Closing in with the enemy can be dangerous, but it's also often the fastest way to eliminate them.</szName>
+    <ncth>1</ncth>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>155</uiIndex>
+    <szName>In the New Chance to Hit system, the fewer aim levels a weapon has, the fewer APs it needs to reach its maximum aimed accuracy.</szName>
+    <ncth>1</ncth>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>156</uiIndex>
+    <szName>Stick to cover! It saves lives.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>157</uiIndex>
+    <szName>Artillery is the king of battle. Just a few well-placed mortar shells or rocket-propelled grenades can turn the tide of an engagement.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>158</uiIndex>
+    <szName>A spotter will increase the accuracy of all nearby mercs who are using sniper rifles. Use the Skills Menu [A] to assign a merc with binoculars in their hands to spotting duty.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>159</uiIndex>
+    <szName>Militia have to volunteer before you can train them. Volunteers come from the towns you hold: the larger a town and the more loyal its people, the more of them.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>160</uiIndex>
+    <szName>Some of the places you capture can produce ammunition, clothing or fuel for you. Start their production lines on the page "Factories" of your laptop.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>161</uiIndex>
+    <szName>Take up the search for Miguel and win ground in a town other than Omerta, and the Arulco War Office opens on your laptop: directives, missions and policies for your towns.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>162</uiIndex>
+    <szName>Enemy helicopters can drop troops on you. Bring one down with a SAM site you hold, or have a merc carry a loaded Strela-2 in its sector or the next one.</szName>
+    <items>1</items>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>163</uiIndex>
+    <szName>A camera can be worth more than a gun. Photograph important people and places, send the pictures to R.I.S. from your laptop, and get paid in intel.</szName>
+    <items>1</items>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>164</uiIndex>
+    <szName>Intel buys what money cannot: reconnaissance from R.I.S. on your laptop, and classified equipment from a dealer in San Mona.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>165</uiIndex>
+    <szName>What you see is what they carry. Guns, helmets and vests are drawn on the soldiers who have them, so take a good look before you pick a fight.</szName>
+    <lore>1</lore>
+  </LOADSCREENHINT>
+  <LOADSCREENHINT>
+    <uiIndex>166</uiIndex>
+    <szName>A merc can lead the militia for you. Open "Militia" in the assignment menu and pick how the merc should command them: defensive, balanced or aggressive.</szName>
+    <lore>1</lore>
   </LOADSCREENHINT>
 </LOADSCREENHINTS>
