@@ -11,11 +11,8 @@
 		<!-- <AND> -->
 		<OR>
 			<WEAPON_TYPE>GUN_PISTOL</WEAPON_TYPE>
-			<HANDPOS op="in">681, 1352, 2006, 2080</HANDPOS><!-- VR: Jati-Matic, Hand Mortar, KRISS, flare launcher; 1.13's two shotguns are two-handed in V:R -->
+			<HANDPOS op="in">681, 2006, 2080</HANDPOS><!-- VR: Jati-Matic, KRISS, flare launcher; 1.13's two shotguns are two-handed in V:R -->
 		</OR>
-		<AND><!-- VR: two-handed in V:R -->
-			<HANDPOS not="" op="in">764, 765</HANDPOS>
-		</AND>
 			<!--<LEFT_WEAPON_TYPE>NOT_GUN</LEFT_WEAPON_TYPE>-->
 		<!-- </AND> -->
 	</Filter>
@@ -36,13 +33,13 @@
 		<AND>
 			<LEFT_WEAPON_TYPE not="">GUN_PISTOL</LEFT_WEAPON_TYPE>
 			<LEFT_WEAPON_TYPE not="">GUN_M_PISTOL</LEFT_WEAPON_TYPE>
-			<SECONDHANDPOS not="" op="in">681, 1352, 2006, 2080</SECONDHANDPOS>
+			<SECONDHANDPOS not="" op="in">681, 2006, 2080</SECONDHANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPistolInLeftHand">
 		<OR>
 			<LEFT_WEAPON_TYPE>GUN_PISTOL</LEFT_WEAPON_TYPE>
-			<SECONDHANDPOS op="in">681, 1352, 2006, 2080</SECONDHANDPOS>
+			<SECONDHANDPOS op="in">681, 2006, 2080</SECONDHANDPOS>
 		</OR>
 	</Filter>
 	<Filter name="HasMPistolInLeftHand">
@@ -77,7 +74,6 @@
 			<WEAPON_IN_HAND>1</WEAPON_IN_HAND>
 		</AND> -->
 		<OR>
-			<HANDPOS op="in">764, 765</HANDPOS>
 			<WEAPON_CLASS>SMGCLASS</WEAPON_CLASS>
 			<WEAPON_CLASS>RIFLECLASS</WEAPON_CLASS>
 			<WEAPON_CLASS>MGCLASS</WEAPON_CLASS>
@@ -1106,7 +1102,7 @@
 	</Filter>
 	<Filter name="HasHandMortarInHand">
 		<AND>
-			<HANDPOS op="in">711</HANDPOS>
+			<HANDPOS op="in">1352, 711</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSaiga12kInHand">
@@ -1336,7 +1332,7 @@
 	</Filter>
 	<Filter name="HasColtCommandoInHand">
 		<AND>
-			<HANDPOS op="in">12, 763, 2030, 2052, 2054, 764, 765</HANDPOS>
+			<HANDPOS op="in">12, 763, 2030, 2052, 2054</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAR5716InHand">
@@ -2612,16 +2608,14 @@
 			<FILTER>HasPistolOrMPistolInLeftHand</FILTER>
 		</AND>
 	</Filter>
-	<Filter name="HasCMMGInHand"><!-- VR: no gun in V:R is held this way -->
+	<Filter name="HasCMMGInHand">
 		<AND>
-			<HANDPOS op="in">0</HANDPOS>
-			<HANDPOS not="" op="in">0</HANDPOS>
+			<HANDPOS op="in">764</HANDPOS>
 		</AND>
 	</Filter>
-	<Filter name="HasCMMGInLeftHand"><!-- VR: no gun in V:R is held this way -->
+	<Filter name="HasCMMGInLeftHand">
 		<AND>
-			<SECONDHANDPOS op="in">0</SECONDHANDPOS>
-			<SECONDHANDPOS not="" op="in">0</SECONDHANDPOS>
+			<SECONDHANDPOS op="in">764</SECONDHANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasDualRightCMMG">
@@ -2630,16 +2624,14 @@
 			<FILTER>HasPistolOrMPistolInLeftHand</FILTER>
 		</AND>
 	</Filter>
-	<Filter name="HasOA93InHand"><!-- VR: no gun in V:R is held this way -->
+	<Filter name="HasOA93InHand">
 		<AND>
-			<HANDPOS op="in">0</HANDPOS>
-			<HANDPOS not="" op="in">0</HANDPOS>
+			<HANDPOS op="in">765</HANDPOS>
 		</AND>
 	</Filter>
-	<Filter name="HasOA93InLeftHand"><!-- VR: no gun in V:R is held this way -->
+	<Filter name="HasOA93InLeftHand">
 		<AND>
-			<SECONDHANDPOS op="in">0</SECONDHANDPOS>
-			<SECONDHANDPOS not="" op="in">0</SECONDHANDPOS>
+			<SECONDHANDPOS op="in">765</SECONDHANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasDualRightOA93">
@@ -3034,14 +3026,16 @@
 			<FILTER>HasPistolOrMPistolInLeftHand</FILTER>
 		</AND>
 	</Filter>
-	<Filter name="HasSawnOffInHand">
+	<Filter name="HasSawnOffInHand"><!-- VR: no gun in V:R is held this way -->
 		<AND>
-			<HANDPOS op="in">1352</HANDPOS>
+			<HANDPOS op="in">0</HANDPOS>
+			<HANDPOS not="" op="in">0</HANDPOS>
 		</AND>
 	</Filter>
-	<Filter name="HasSawnOffInLeftHand">
+	<Filter name="HasSawnOffInLeftHand"><!-- VR: no gun in V:R is held this way -->
 		<AND>
-			<SECONDHANDPOS op="in">1352</SECONDHANDPOS>
+			<SECONDHANDPOS op="in">0</SECONDHANDPOS>
+			<SECONDHANDPOS not="" op="in">0</SECONDHANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasDualRightSawnOff">
