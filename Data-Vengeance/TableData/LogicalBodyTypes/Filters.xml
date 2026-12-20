@@ -3697,7 +3697,7 @@
 	</Filter>
 	<Filter name="TwaronVest">
 		<OR>
-			<VESTPOS op="in">812, 824, 836, 2519</VESTPOS>
+			<VESTPOS op="in">812, 824, 836</VESTPOS>
 		</OR>
 	</Filter>
 	<Filter name="TwaronVestAndPistolLeft">
@@ -3726,7 +3726,7 @@
 	</Filter>
 	<Filter name="DyneemaVest">
 		<OR>
-			<VESTPOS op="in">803, 815, 827, 2501, 2504, 2523</VESTPOS>
+			<VESTPOS op="in">803, 815, 827, 2501, 2504, 2519, 2523</VESTPOS>
 		</OR>
 	</Filter>
 	<Filter name="DyneemaVestAndPistolLeft">
