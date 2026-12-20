@@ -1145,8 +1145,8 @@ QuestHints = {
 	TELL_AUNTIE			= "Tell Auntie the bloodcats are dead",
 	FIND_PILOT			= "Find the chopper pilot",
 	FREE_DYNAMO			= "Free Dynamo",
-	KILL_DEIDRANNA		= "Kill Deidranna",
-	KILL_DOUBLE			= "Kill Deidranna's double",
+	KILL_DEIDRANNA		= "Kill Deidranna in her palace",
+	KILL_DOUBLE			= "Kill the double at the airfield",
 	ESCORT_DWIGHT		= "Bring Dwight to his buyer",
 	FETCH_DWIGHT		= "Take Dwight along again",
 	DWIGHT_HIDING		= "Find Dwight and the farmer's money",
@@ -1268,12 +1268,14 @@ function GetIntelAndQuestMapData( aLevel )
 		MarkCharacter( Profil.DYNAMO, MapSymbols.PRISON, QuestHints.FREE_DYNAMO )
 	end
 
-	-- Marked from the first day, as in 1.13. That she is a double is said only once Enrico has told it.
+	-- Marked from the first day, as in 1.13. Until Enrico has told that she is a double (record 7 of his script sets the
+	-- fact), the marker believes the official story: the palace in Burton, P3. From then on it shows where she really is,
+	-- Tracona's airfield in N16 (Andrzej, 20 December 2026: "Open questions: as recommended.").
 	if ( not ( gubQuest( Quests.QUEST_KILL_DEIDRANNA ) == qStatus.QUESTDONE ) ) then
 		if ( CheckFact( Facts.VR_FACT_ENRICO_TELLS_PLAYER_TO_KILL_DOUBLE, 0 ) == true ) then
 			MarkCharacter( Profil.QUEEN, MapSymbols.ASSASSINATION_TARGET, QuestHints.KILL_DOUBLE )
-		else
-			MarkCharacter( Profil.QUEEN, MapSymbols.ASSASSINATION_TARGET, QuestHints.KILL_DEIDRANNA )
+		elseif ( CheckMercIsDead( Profil.QUEEN ) == false ) then
+			MarkSector( 3, SectorY.MAP_ROW_P, MapSymbols.ASSASSINATION_TARGET, QuestHints.KILL_DEIDRANNA )
 		end
 	end
 
