@@ -1403,14 +1403,14 @@
 	<ARMOUR>	<!--  -->
 		<uiIndex>200</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
-		<ubProtection>10</ubProtection>
+		<ubProtection>2</ubProtection>
 		<ubCoverage>95</ubCoverage>
 		<ubDegradePercent>4</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>	<!--  -->
 		<uiIndex>201</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
-		<ubProtection>10</ubProtection>
+		<ubProtection>2</ubProtection>
 		<ubCoverage>90</ubCoverage>
 		<ubDegradePercent>10</ubDegradePercent>
 	</ARMOUR>
@@ -1424,14 +1424,14 @@
 	<ARMOUR>	<!-- Urban Camo Pants -->
 		<uiIndex>203</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
-		<ubProtection>10</ubProtection>
+		<ubProtection>2</ubProtection>
 		<ubCoverage>95</ubCoverage>
 		<ubDegradePercent>4</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>	<!--  -->
 		<uiIndex>204</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
-		<ubProtection>10</ubProtection>
+		<ubProtection>2</ubProtection>
 		<ubCoverage>90</ubCoverage>
 		<ubDegradePercent>10</ubDegradePercent>
 	</ARMOUR>
@@ -1445,14 +1445,14 @@
 	<ARMOUR>	<!--  -->
 		<uiIndex>206</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
-		<ubProtection>10</ubProtection>
+		<ubProtection>2</ubProtection>
 		<ubCoverage>95</ubCoverage>
 		<ubDegradePercent>4</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>	<!--  -->
 		<uiIndex>207</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
-		<ubProtection>10</ubProtection>
+		<ubProtection>2</ubProtection>
 		<ubCoverage>90</ubCoverage>
 		<ubDegradePercent>10</ubDegradePercent>
 	</ARMOUR>
@@ -1466,14 +1466,14 @@
 	<ARMOUR>	<!--  -->
 		<uiIndex>209</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
-		<ubProtection>10</ubProtection>
+		<ubProtection>2</ubProtection>
 		<ubCoverage>95</ubCoverage>
 		<ubDegradePercent>4</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>	<!--  -->
 		<uiIndex>210</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
-		<ubProtection>10</ubProtection>
+		<ubProtection>2</ubProtection>
 		<ubCoverage>90</ubCoverage>
 		<ubDegradePercent>10</ubDegradePercent>
 	</ARMOUR>
@@ -1501,14 +1501,14 @@
 	<ARMOUR>	<!--  -->
 		<uiIndex>214</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
-		<ubProtection>6</ubProtection>
+		<ubProtection>2</ubProtection>
 		<ubCoverage>95</ubCoverage>
 		<ubDegradePercent>10</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>	<!--  -->
 		<uiIndex>215</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
-		<ubProtection>6</ubProtection>
+		<ubProtection>2</ubProtection>
 		<ubCoverage>95</ubCoverage>
 		<ubDegradePercent>15</ubDegradePercent>
 	</ARMOUR>
@@ -1599,16 +1599,16 @@
 	<ARMOUR>	<!--  -->
 		<uiIndex>228</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
-		<ubProtection>31</ubProtection>
+		<ubProtection>33</ubProtection>
 		<ubCoverage>90</ubCoverage>
-		<ubDegradePercent>10</ubDegradePercent>
+		<ubDegradePercent>13</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>	<!--  -->
 		<uiIndex>229</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
-		<ubProtection>42</ubProtection>
+		<ubProtection>44</ubProtection>
 		<ubCoverage>95</ubCoverage>
-		<ubDegradePercent>10</ubDegradePercent>
+		<ubDegradePercent>13</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>	<!--  -->
 		<uiIndex>230</uiIndex>
@@ -1620,16 +1620,16 @@
 	<ARMOUR>	<!--  -->
 		<uiIndex>231</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
-		<ubProtection>43</ubProtection>
+		<ubProtection>42</ubProtection>
 		<ubCoverage>95</ubCoverage>
-		<ubDegradePercent>7</ubDegradePercent>
+		<ubDegradePercent>13</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>	<!--  -->
 		<uiIndex>232</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
-		<ubProtection>35</ubProtection>
+		<ubProtection>31</ubProtection>
 		<ubCoverage>90</ubCoverage>
-		<ubDegradePercent>7</ubDegradePercent>
+		<ubDegradePercent>13</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>	<!--  -->
 		<uiIndex>233</uiIndex>
@@ -1648,9 +1648,9 @@
 	<ARMOUR>	<!-- Pilot Kevlar Jacket -->
 		<uiIndex>235</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
-		<ubProtection>20</ubProtection>
-		<ubCoverage>85</ubCoverage>
-		<ubDegradePercent>20</ubDegradePercent>
+		<ubProtection>17</ubProtection>
+		<ubCoverage>90</ubCoverage>
+		<ubDegradePercent>25</ubDegradePercent>
 	</ARMOUR>
 	<ARMOUR>	<!-- Straight Jacket -->
 		<uiIndex>236</uiIndex>
@@ -1676,29 +1676,29 @@
 		<ARMOUR>	<!-- Treated Zylon Pants -->
 		<uiIndex>239</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
-		<ubProtection>25</ubProtection>
-		<ubCoverage>90</ubCoverage>
-		<ubDegradePercent>22</ubDegradePercent>
+		<ubProtection>27</ubProtection>
+		<ubCoverage>75</ubCoverage>
+		<ubDegradePercent>44</ubDegradePercent>
 	</ARMOUR>
 		<ARMOUR>	<!-- Coated Zylon Pants -->
 		<uiIndex>240</uiIndex>
 		<ubArmourClass>2</ubArmourClass>
-		<ubProtection>27</ubProtection>
-		<ubCoverage>90</ubCoverage>
-		<ubDegradePercent>19</ubDegradePercent>
+		<ubProtection>25</ubProtection>
+		<ubCoverage>75</ubCoverage>
+		<ubDegradePercent>38</ubDegradePercent>
 	</ARMOUR>
 		<ARMOUR>	<!-- Treated Zylon Vest -->
 		<uiIndex>241</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
-		<ubProtection>27</ubProtection>
-		<ubCoverage>85</ubCoverage>
-		<ubDegradePercent>22</ubDegradePercent>
+		<ubProtection>29</ubProtection>
+		<ubCoverage>75</ubCoverage>
+		<ubDegradePercent>44</ubDegradePercent>
 	</ARMOUR>	
 		<ARMOUR>	<!-- Coated Zylon Vest -->
 		<uiIndex>242</uiIndex>
 		<ubArmourClass>1</ubArmourClass>
-		<ubProtection>29</ubProtection>
-		<ubCoverage>85</ubCoverage>
-		<ubDegradePercent>19</ubDegradePercent>
+		<ubProtection>27</ubProtection>
+		<ubCoverage>75</ubCoverage>
+		<ubDegradePercent>38</ubDegradePercent>
 	</ARMOUR>
 </ARMOURLIST>
