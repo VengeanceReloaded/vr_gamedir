@@ -75,6 +75,7 @@ Quests =
 	-- VR: V:R's own quests (Vengeance/VRStoryNumbers.h)
 	VR_QUEST_ESCORT_CONMAN = 130,
 	VR_QUEST_RETURN_BUYER_MONEY = 131,
+	VR_QUEST_SELL_FAKE_SAMPLE = 132,
 	VR_QUEST_CALM_DOWN_GORDON = 133,
 	VR_QUEST_HANKS_NEIGHBOURS = 140,
 	VR_QUEST_RUNAWAY_BOY = 141,
@@ -212,6 +213,8 @@ Profil =
 	VR_HANK = 647,	-- VR: Keith's slot (147) before
 	VR_DWIGHT = 702,
 	VR_RAJEEV = 703,
+	VR_STANLEY = 704,
+	VR_DRAGON = 705,
 	DIMITRI = 60,
 	ROBOT = 62,
 	DYNAMO = 66,
@@ -1149,6 +1152,8 @@ QuestHints = {
 	DWIGHT_HIDING		= "Find Dwight and the farmer's money",
 	DWIGHT_SEEN			= "Dwight was seen here",
 	REPAY_FARMER		= "Give the farmer his money back",
+	SELL_STANLEY		= "Sell the fake sample to Stanley",
+	SELL_DRAGON			= "Sell the fake sample to Dragon",
 	CALM_GORDON			= "Calm down Gordon",
 	TELL_LARISSA		= "Tell Larissa about Gordon",
 	HANKS_NEIGHBOURS	= "Deal with Hank's neighbours",
@@ -1294,6 +1299,12 @@ function GetIntelAndQuestMapData( aLevel )
 			end
 		end
 		MarkCharacter( Profil.VR_RAJEEV, GOAL, QuestHints.REPAY_FARMER )
+	end
+
+	-- ... third act: the fake the farmer gave back can be sold once more, to the CIA's Stanley or Tracona's Dragon
+	if ( QuestOpen( Quests.VR_QUEST_SELL_FAKE_SAMPLE ) ) then
+		MarkCharacter( Profil.VR_STANLEY, GOAL, QuestHints.SELL_STANLEY )
+		MarkCharacter( Profil.VR_DRAGON, GOAL, QuestHints.SELL_DRAGON )
 	end
 
 	-- Larissa's patient; both are in the hospital (F8)
