@@ -932,7 +932,7 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 		-- info on weapon tests
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_ORTA_BASEMENT_HALLWAY_SERVER ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Weapon test results are stored on this server.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Weapon test results are stored on this computer.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "In later stages of the project, the weapon was tested on live inmates.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The tests were filmed... the cruel demonstrations are gruesome.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "If these videos were to be published, this might cause serious headache for the companies involved.")
@@ -985,11 +985,12 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 		-- hint on secret weapons stash
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_ORTA_BASEMENT_CONTROL_CONSOLE_2 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
+				-- VR: V:R's basement: electronic doors with three keys, and a barred storeroom
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "This base seems to have different levels of clearance.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Some of the storage rooms are heavily fortified.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Explosives likely won't be enough, these doors require a key code.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "It is likely the lead scientists or guards might have the key codes.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The files don't say what exactly is stored here though.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The labs are shut off by electronic doors, each section with a key of its own.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "It is likely the lead scientists or guards might have the keys.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The storeroom behind the test lab seems to be the best kept secret of all.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The files don't say what exactly is stored there though.")
 				
 				SetModderLUAFact(sLuaactionid, ActionState.STATE_GAVEREWARD_OK)
 			elseif ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_GAVEREWARD_OK ) then
@@ -1000,7 +1001,7 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "A log lists recent arrivals and departures to this base.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "For a long time, this base only received supplies.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "But recently, quite a few shipments were sent from here to Meduna.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "But recently, quite a few shipments were sent from here to Burton.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The logs don't say what was shipped, but the destination was the royal guard HQ.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "You have a bad feeling about this.")
 				
@@ -1011,13 +1012,13 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 		-- warning on poison gas trap
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_ORTA_BASEMENT_ENTRANCE_CONSOLE_2 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
+				-- VR: V:R's own basement; it has no gas trap
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "You find a schematic of the bunker.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "In the next room is a small lab with toilet next to it.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Then there's the centrall hallway.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "It seems there is some sort of gas trap installed in the hallway.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "On the left and right of it are two huge manufacturing halls.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The main hallway is then flanked by the security offices. They seem to be heavily staffed.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Behind another security door are the main labs, but you have no camera access.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "First come the guards' rooms: this hall, the security office and the canteen.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "To the east lies a manufacturing hall, with a second staircase behind it.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The main labs are in the south, behind electronic doors.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "A switch in the main lab opens the barred storeroom behind the test lab.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "You have no camera access there.")
 				
 				SetModderLUAFact(sLuaactionid, ActionState.STATE_GAVEREWARD_OK)
 			elseif ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_GAVEREWARD_OK ) then
@@ -1049,23 +1050,25 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 		-- BALIME: the museum security consoles tell us a bit about the museum
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_BALIME_L12_MUSEUM_CONSOLE_1 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The museum security system hasn't been upgraded for a few years.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "All cameras are in the same network, with one simple on/off switch.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "It is likely the switch will be in this room.")
+				-- VR: V:R has no museum: the consoles and the Chalice are in Kingpin's fort (O9)
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The fort's security system hasn't been upgraded for a few years.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "It hangs on two switches on a wall of the great hall: one sets off an alarm, the other tear gas.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "There are mines in the grounds as well, but the plan doesn't show where.")
 				
 				SetModderLUAFact(sLuaactionid, ActionState.STATE_GAVEREWARD_OK)
 			elseif ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_GAVEREWARD_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The cameras give you a view of the museum, but that's it.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The cameras give you a view of the fort, but that's it.")
 			end			
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_BALIME_L12_MUSEUM_CONSOLE_2 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "There is a list of all exhibits on the computer.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Most of it are old sculptures and bronze works.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "But the most prized item is definetely the Chalice of Chance.")
+				-- VR: the Chalice lies in the fort's master bedroom
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "There is a list of all valuables in the fort on the computer.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Most of it is furniture, paintings and old suits of armour.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "But the most prized item is definitely the Chalice of Chance. It is kept in the master bedroom.")
 				
 				SetModderLUAFact(sLuaactionid, ActionState.STATE_GAVEREWARD_OK)
 			elseif ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_GAVEREWARD_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Apart from the chalice, the museum doesn't seem to have anything of interest.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Apart from the chalice, nothing on the list catches your eye.")
 			end
 		-- Drassen SAM: get info from the pc and use the command console
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_DRASSENSAM_PC_1 ) then
@@ -1447,14 +1450,15 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 		-- ALMA storage
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_ALMASTORAGE_PC_1 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The contents of the storage builings are listed in here.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- 1x M14")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- 1x FAMAS")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- several sets of armour")
+				-- VR: what V:R's H14 holds
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The contents of the storage buildings are listed in here.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- 1x G41A2")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- 1x MC51")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- 1x LAW")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- ammunition and grenades")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- experimental rocket ammo")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- gas masks and field gear")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- several containers of fuel")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- 9x ballistic missile")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "- ballistic missiles")
 				
 				SetModderLUAFact(sLuaactionid, ActionState.STATE_GAVEREWARD_OK)
 			elseif ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_GAVEREWARD_OK ) then
@@ -1532,7 +1536,7 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 			end
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_ALMABASE_PC_FILEROOM ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Quite a bit of pay was moved via this desktop.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Quite a bit of pay was moved via this terminal.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "You attempt to divert some funds.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "... Accessing Arulcan Army Financial Services")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "... Identification: Gen. Humphey, T.")				
@@ -1551,15 +1555,15 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 		-- info on town layout
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_ALMABASE_CONSOLE_1 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "You find a detailed of all military installations in Alma.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "You find a detailed map of all military installations in Alma.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "This base serves as a joint command/training facility.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "In the east there seems to be some sort of storage facility.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The army maintains it's own prison for high-value inmates in the south.")				
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The army maintains its own prison for high-value inmates in the south.")				
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The population houses in the southeast, near the mine.")	
 				
 				SetModderLUAFact(sLuaactionid, ActionState.STATE_GAVEREWARD_OK)
 			elseif ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_GAVEREWARD_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "If you could hold this base, this would be an excellent tra.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "If you could hold this base, this would be an excellent training ground.")
 			end
 		-- warning that parts of the base blow up if you press the red switch
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_ALMABASE_CONSOLE_2 ) then
@@ -1586,10 +1590,10 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 			elseif ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_GAVEREWARD_OK ) then
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Apart from Conrad, Iggy and Mike, no other foreign mercenaries stand out.")
 			end
-		-- info on suspected rebels
+		-- info on suspected rebels (VR: on the government)
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_ALMABASE_CONSOLE_4 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "You find old intelligence reports. This is intel on key rebel personnel.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "You find old intelligence reports. This is intel on key government personnel.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Cordona, M. - Kill on sight")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Dasouza, C. - Kill on sight")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Marquez, S. - Neutralised")
@@ -1602,11 +1606,11 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Portela, N. - Neutralised")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Casilla, A. - Neutralised")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Smythe, I. - Kill on sight")
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "It seems the army has already eliminated most of the rebels. Only a handful remain.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "It seems the army has already eliminated most of the government. Only a handful remain.")
 				
 				SetModderLUAFact(sLuaactionid, ActionState.STATE_GAVEREWARD_OK)
 			elseif ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_GAVEREWARD_OK ) then
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The list of rebel losses makes for a grim read.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The list of government losses makes for a grim read.")
 			end
 		-- info on enemy troop movement
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_ALMABASE_CONSOLE_5 ) then
@@ -1637,7 +1641,7 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_ALMABASE_CONSOLE_6 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Intelligence reports lists possible malcontents in Alma.")
-				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "While most of the populationis loyal to the queen, severe friction with the Duncan family remains.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "While most of the population is loyal to the queen, severe friction with the Duncan family remains.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "M. Duncan is the head of the Alma mine and as such irreplacable in the mid-term.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "His brother, G. Duncan, serves a term in Tixa for life for civil commotion and instigation.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Steps have been taken to replace Mr. Duncan as head miner for greater stability.")
