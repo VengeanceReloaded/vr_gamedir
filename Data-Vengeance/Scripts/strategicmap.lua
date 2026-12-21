@@ -780,7 +780,7 @@ function HandleSectorTacticalEntry( sSectorX, sSectorY, bSectorZ, fHasEverBeenPl
 			-- Tixa
 			elseif ( sSectorX == 9 and sSectorY == SectorY.MAP_ROW_J ) then
 				-- VR: switched off: V:R's J9 map places its own 16 wardens, and four of these five tiles
-				-- VR: switched off: are outdoors there (D1, 2026-11-26)
+				-- VR: switched off: are outdoors there
 				--[[
 				CreateCivilian(9058, CivGroup.ADMINISTRATIVE_STAFF_GROUP, -1, Bodytype.MINICIV, Vest.PURPLESHIRT, Pants.BLUEPANTS, -1, -1, -1, -1, -1, -1)
 				CreateCivilian(9992, CivGroup.WARDEN_CIV_GROUP, -1, Bodytype.REGFEMALE, Vest.BROWNVEST, Pants.BLACKPANTS, -1, -1, 213, 298, 1625, -1)
@@ -799,7 +799,7 @@ function HandleSectorTacticalEntry( sSectorX, sSectorY, bSectorZ, fHasEverBeenPl
 			-- Alma warehouse
 			elseif ( sSectorX == 14 and sSectorY == SectorY.MAP_ROW_H ) then
 				-- VR: switched off: V:R's H14 is a shooting range, not a warehouse; all six tiles are
-				-- VR: switched off: outdoors there (D1, 2026-11-26)
+				-- VR: switched off: outdoors there
 				--[[
 				CreateCivilian(20235, CivGroup.FACTORY_GROUP, -1, Bodytype.REGMALE, Vest.YELLOWVEST, Pants.TANPANTS, -1, -1, -1, -1, -1, -1)
 				CreateCivilian(10612, CivGroup.FACTORY_GROUP, -1, Bodytype.REGFEMALE, Vest.YELLOWVEST, Pants.TANPANTS, -1, -1, -1, -1, -1, -1)
@@ -946,7 +946,7 @@ function HandleSectorTacticalEntry( sSectorX, sSectorY, bSectorZ, fHasEverBeenPl
 		elseif ( sSectorX == 10 and sSectorY == SectorY.MAP_ROW_L) then
 		
 			-- VR: switched off: no shop on V:R's L10 (Hale and Burton's people are there), and the tile
-			-- VR: switched off: is outdoors (D1, 2026-11-26)
+			-- VR: switched off: is outdoors
 			--[[
 			if ( currenthour > 7 and currenthour < 19 ) then
 			
@@ -977,7 +977,7 @@ function HandleSectorTacticalEntry( sSectorX, sSectorY, bSectorZ, fHasEverBeenPl
 			end
 			
 			-- VR: switched off: later 1.13 addition: San Mona's black market by Arulco geography. On V:R's C6 it would unlock
-			-- VR: switched off: whatever door is at 12834, and guard tile 13312 is a wall there (B-S8, 2026-11-25)
+			-- VR: switched off: whatever door is at 12834, and guard tile 13312 is a wall there
 			--[[
 			-- if we haven't pissed of the black market, spawn dealer
 			if ( CheckCivGroupHostile(CivGroup.BLACKMARKET_GROUP) == false ) then
@@ -1127,8 +1127,8 @@ MapSymbols = {
 }
 
 -- VR: V:R's own markers for the quests that can run in V:R, as open as 1.13's: the right sector, or a handful of possible
--- VR: ones for somebody who has to be found first (Andrzej, 19 December 2026: "As 1.13."). 1.13's version of this part
--- VR: named Arulco's places and quests. The list to read, with the reasons: vr\Vengeance\docs\quest-markers.md.
+-- VR: ones for somebody who has to be found first. 1.13's version of this part
+-- VR: named Arulco's places and quests.
 
 -- VR: The hint texts. They show in the box of a sector that is clicked on the map; keep them under about 40 letters.
 QuestHints = {
@@ -1256,7 +1256,7 @@ function GetIntelAndQuestMapData( aLevel )
 	end
 
 	-- The four sectors one of which has Skyrider (GameInit.lua draws it). There is no escort after it
-	-- (Andrzej, 26 Nov 2026): quest 17 never starts
+	-- Quest 17 never starts
 	if ( QuestOpen( Quests.QUEST_CHOPPER_PILOT ) ) then
 		MarkSector( 15, SectorY.MAP_ROW_B, FIND, QuestHints.FIND_PILOT )
 		MarkSector( 14, SectorY.MAP_ROW_E, FIND, QuestHints.FIND_PILOT )
@@ -1270,7 +1270,8 @@ function GetIntelAndQuestMapData( aLevel )
 
 	-- Marked from the first day, as in 1.13. Until Enrico has told that she is a double (record 7 of his script sets the
 	-- fact), the marker believes the official story: the palace in Burton, P3. From then on it shows where she really is,
-	-- Tracona's airfield in N16 (Andrzej, 20 December 2026: "Open questions: as recommended.").
+	-- Tracona's airfield in N16.
+
 	if ( not ( gubQuest( Quests.QUEST_KILL_DEIDRANNA ) == qStatus.QUESTDONE ) ) then
 		if ( CheckFact( Facts.VR_FACT_ENRICO_TELLS_PLAYER_TO_KILL_DOUBLE, 0 ) == true ) then
 			MarkCharacter( Profil.QUEEN, MapSymbols.ASSASSINATION_TARGET, QuestHints.KILL_DOUBLE )

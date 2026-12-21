@@ -42,7 +42,7 @@ Others not.
 -->
 <SAM_INFO>
 	<SAMLIST>
-		<!-- VR: D2: V:R's terminal stands at 13052 (graphic 3), 1.13's tiles are bare ground on V:R's map (2026-11-28) -->
+		<!-- VR: D2: V:R's terminal stands at 13052 (graphic 3), 1.13's tiles are bare ground on V:R's map -->
 		<SAM>
 			<samIndex>1</samIndex>
 			<samSector>
@@ -65,7 +65,7 @@ Others not.
 			<samGridNoA>11295</samGridNoA>
 			<samGridNoB>11135</samGridNoB>
 		</SAM>
-		<!-- VR: I8: V:R's map has the terminal one row north of 1.13's, at 15920 (2026-11-28) -->
+		<!-- VR: I8: V:R's map has the terminal one row north of 1.13's, at 15920 -->
 		<SAM>
 			<samIndex>3</samIndex>
 			<samSector>
@@ -77,7 +77,7 @@ Others not.
 			<samGridNoA>15920</samGridNoA>
 			<samGridNoB>15760</samGridNoB>
 		</SAM>
-		<!-- VR: N4: V:R's map draws the terminal with graphic 4, as 1.13's does (2026-11-28) -->
+		<!-- VR: N4: V:R's map draws the terminal with graphic 4, as 1.13's does -->
 		<SAM>
 			<samIndex>4</samIndex>
 			<samSector>

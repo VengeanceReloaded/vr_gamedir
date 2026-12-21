@@ -501,7 +501,7 @@ function HandleAtNewGridNo( ProfileId )
 			end	
 		end
 	
-		-- VR: Skyrider's arrival lines at his chopper are said by the V:R executable (Vengeance/VRPilot), 27 Nov 2026.
+		-- VR: Skyrider's arrival lines at his chopper are said by the V:R executable (Vengeance/VRPilot).
 		-- Once he is hired the game reads NPCData\000.npc for him instead of his own script, so his record 15 cannot be
 		-- reached from here; the block that triggered it from this function is gone.
 	
@@ -522,7 +522,6 @@ function HandleAtNewGridNo( ProfileId )
 					
 			-- VR: Maria lives in Angel's shop from the start and is never escorted there; 1.13's rescue quest
 			-- (QUEST_RESCUE_MARIA) is switched off, and with it this branch that began the reunion (Angel's record 12)
-			-- (Andrzej, 27 Nov 2026)
 
 			-- Joey
 			elseif ( ProfileId == Profil.JOEY and CheckNPCSectorBool( Profil.JOEY, 8, SectorY.MAP_ROW_G, 0) == true and CheckFact(Facts.FACT_JOEY_NEAR_MARTHA,0) == true ) then
@@ -549,7 +548,7 @@ function HandleAtNewGridNo( ProfileId )
 	-- VR: the hitmen, at team level as in 1.13's C++ (Tactical/Overhead.cpp: else if bTeam == CIV_TEAM && IsAssassin()
 	-- && bNeutral); 1.13's script had this inside the player's branch, where it could never run, and used ClosestPC
 	-- as if it returned anything. V:R's hitmen Iggy and Morris join 1.13's six: the bosses keep what their old slots
-	-- gave them (Andrzej, 27 Nov 2026)
+	-- gave them
 	elseif ( TeamSoldier == Team.CIV_TEAM and ProfileId ~= NO_PROFILE and CheckSoldierNeutral( ProfileId ) == true ) then
 	
 		if ( ProfileId == Profil.JIM or ProfileId == Profil.JACK or ProfileId == Profil.OLAF or ProfileId == Profil.RAY or ProfileId == Profil.OLGA or ProfileId == Profil.TYRONE
@@ -739,7 +738,7 @@ ModSpecificActions =
 	PHOTO_FLAGS_SAM_CENTRAL = 96,
 	PHOTO_FLAGS_SAM_MEDUNA = 97,
 	
-	-- VR: V:R's own targets (2026-11-27), in modder facts 101-111: free (strategicmap.lua's ModSpecificFacts start
+	-- VR: V:R's own targets, in modder facts 101-111: free (strategicmap.lua's ModSpecificFacts start
 	-- VR: at 123), and the laptop keeps texts for photo numbers below 256. PHOTO_FLAGS_END was 100
 	PHOTO_FLAGS_VR_MENDAX = 101,
 	PHOTO_FLAGS_VR_DENTIST = 102,
@@ -1258,7 +1257,7 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 		-- hacking this pc lowers hacking difficulty in other places
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_CENTRALSAM_PC_3 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
-				-- VR: V:R calls Meduna Burton (N3 Burton Airport, N4 Burton SAM Site), 2026-11-26
+				-- VR: V:R calls Meduna Burton (N3 Burton Airport, N4 Burton SAM Site)
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "It seems all of the SAM sites are connected to the Burton SAM.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Perhaps you can hack it remotely?")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "... Establishing connection to Burton air control")
@@ -1351,7 +1350,7 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 			end	
 		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_MEDUNASAM_COMPUTERBANK_1 ) then
 			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
-				-- VR: V:R calls Meduna Burton (N3 Burton Airport, N4 Burton SAM Site), 2026-11-26
+				-- VR: V:R calls Meduna Burton (N3 Burton Airport, N4 Burton SAM Site)
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "This station keeps track of all aircraft arriving in Burton Airport.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Cargo planes from foreign countries seem to arrive frequently.")
 				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "It seems the army is significantly employing foreign mercenaries.")
@@ -1804,7 +1803,7 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 			end
 			
 		-- VR: switched off: later 1.13 addition: gives item 1761, which is 'Nada' in V:R, and replaces wall tiles on
-		-- VR: switched off: V:R's maps with build_29.sti pieces chosen for 1.13's tilesets (B-O, 2026-11-25)
+		-- VR: switched off: V:R's maps with build_29.sti pieces chosen for 1.13's tilesets
 		--[[
 		elseif ( sLuaactionid == InteractiveAction.TAKE_FIRE_EXTINGUISHER_1 ) then
 		
@@ -1850,7 +1849,7 @@ PhotoFlag =
 -- sOptimalNumber: how many items the trader should have at maximum
 function AddArmsDealerAdditionalIntelData()
 	-- VR: switched off: later 1.13 addition: stock for 1.13's black-market dealer 68 in San Mona; V:R has no dealer 68
-	-- VR: switched off: and items 1735-1738 and 1744 are 'Nada' in V:R (B-O, 2026-11-25)
+	-- VR: switched off: and items 1735-1738 and 1744 are 'Nada' in V:R
 	--[[
 	
 	-- price is affected by player progress - on higher progress items get cheaper (as they are less useful at that point)
@@ -2043,7 +2042,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_CARMEN, PhotoFlag.TAKEN )
 			end
 		
-		-- VR: V:R's own people (2026-11-27); the message names them as the player meets them
+		-- VR: V:R's own people; the message names them as the player meets them
 		elseif ( usTargetProfile == Profil.VR_MENDAX ) then
 		
 			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MENDAX) < PhotoFlag.TAKEN ) then
@@ -2171,7 +2170,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 		
 		-- Tixa
 		elseif ( (sSectorY == SectorY.MAP_ROW_J) and (sSectorX == 9) ) then
-		-- VR: switched off: later 1.13 addition: photo of Tixa's torture room; V:R's J9 is a desert sector (B-O, 2026-11-25)
+		-- VR: switched off: later 1.13 addition: photo of Tixa's torture room; V:R's J9 is a desert sector
 		--[[
 		
 			if ((room == 19) or (room == 20) or (room == 21)) then
@@ -2189,7 +2188,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 		
 		-- Balime
 		elseif ( (sSectorY == SectorY.MAP_ROW_L) and (sSectorX == 12) ) then
-		-- VR: switched off: later 1.13 addition: photo of Balime's museum; V:R's L12 is Malino (B-O, 2026-11-25)
+		-- VR: switched off: later 1.13 addition: photo of Balime's museum; V:R's L12 is Malino
 		--[[
 		
 			if ((room == 37) ) then
@@ -2207,7 +2206,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 		
 		-- Grumm
 		elseif ( (sSectorY == SectorY.MAP_ROW_G) and (sSectorX == 2) ) then
-		-- VR: switched off: later 1.13 addition: photo of Grumm's radioactive works; V:R's G2 is Doran (B-O, 2026-11-25)
+		-- VR: switched off: later 1.13 addition: photo of Grumm's radioactive works; V:R's G2 is Doran
 		--[[
 		
 			if ((room == 1) or (room == 7) or (room == 8)) then
@@ -2225,7 +2224,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 		
 		-- Meduna
 		elseif ( (sSectorY == SectorY.MAP_ROW_N) and (sSectorX == 5) ) then
-		-- VR: switched off: later 1.13 addition: photo of Meduna arena's royal lodge; V:R's N5 is Burton (B-O, 2026-11-25)
+		-- VR: switched off: later 1.13 addition: photo of Meduna arena's royal lodge; V:R's N5 is Burton
 		--[[
 		
 			if ((room == 17) ) then
@@ -2338,7 +2337,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 		-- Tixa
 		if ( (sSectorY == SectorY.MAP_ROW_J) and (sSectorX == 9) ) then
 		-- VR: switched off: later 1.13 addition: photo of Tixa's basement torture rooms; V:R's J9 is not Tixa, and the rooms
-		-- VR: switched off: exist on V:R's map, so it would fire (B-O, 2026-11-25)
+		-- VR: switched off: exist on V:R's map, so it would fire
 		--[[
 		
 			if ((room == 3) or (room == 9) or (room == 10) or (room == 12)) then
@@ -2392,7 +2391,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 		-- Meduna
 		elseif ( (sSectorY == SectorY.MAP_ROW_P) and (sSectorX == 3) ) then
 		-- VR: switched off: later 1.13 addition: photo of Meduna's bunker control room; V:R's P3 is Burton, and room 24
-		-- VR: switched off: exists on V:R's map, so it would fire (B-O, 2026-11-25)
+		-- VR: switched off: exists on V:R's map, so it would fire
 		--[[
 		
 			if ((room == 24) ) then
@@ -3463,7 +3462,7 @@ function HandleAdditionalDialogue(sSectorX, sSectorY, bSectorZ, ubProfile, iFace
 				-- Alma base
 				if ( (sSectorX == 13) and (sSectorY == SectorY.MAP_ROW_H) ) then		SetAdditionalDialogue(ubProfile, iFaceIndex, "Speech//Additional//Buns_chaotic//almabase.mp3", "This must be where the savant has set up shop. Very impressive.")
 				
-				-- VR: switched off: later 1.13 addition: Buns' comment on 1.13's Hicks farm; V:R's F10 is a distribution centre (B-O, 2026-11-25)
+				-- VR: switched off: later 1.13 addition: Buns' comment on 1.13's Hicks farm; V:R's F10 is a distribution centre
 				--[[
 				-- Hicks farm
 				elseif ( (sSectorX == 10) and (sSectorY == SectorY.MAP_ROW_F) ) then	SetAdditionalDialogue(ubProfile, iFaceIndex, "Speech//Additional//Buns_chaotic//hicksfarm.ogg", "Nothing but crude brutes. The savant would not ally with them... at least... I hope not.")

@@ -466,7 +466,7 @@ function InitNPCs()
 	PlayerTeamSawJoey(false)
 
 	-- VR: Bob (84), 1.13's frightened miner, is not placed for now. He waits with the NPCs and quests to be
-	-- reintroduced (Andrzej, 19 December 2026); this block is kept for that. V:R's maps have no placement for him yet.
+	-- reintroduced; this block is kept for that. V:R's maps have no placement for him yet.
 --[[
 	-- Add Bob
 	if 	(newGAME_STYLE == 1 and iniENABLE_CREPITUS == 1) then
@@ -509,7 +509,7 @@ function InitNPCs()
 	SetNPCData1 ( Profil.VR_TNT, 3 )
 
 	-- VR: Maria lives with her brother Angel in his leather shop in San Mona (C6) from the start, as if her rescue
-	-- were long over; 1.13's quest to rescue her (QUEST_RESCUE_MARIA) is switched off (Andrzej, 27 Nov 2026).
+	-- were long over; 1.13's quest to rescue her (QUEST_RESCUE_MARIA) is switched off.
 	-- She stands in front of the counter at its west end; behind it, a single row, she would block Angel's only way
 	-- to his place there.
 	AddNPCtoSector( Profil.Maria, 6, SectorY.MAP_ROW_C, 0 )

@@ -34,9 +34,9 @@
 								
 	In this file we always define in general with what we can interact, and then set specific interactions.
 	
-	VR: V:R's own copy of 1.13's file, 20 December 2026. The rows marked VR put 1.13's special computers and books on objects that V:R's
-	maps have; 1.13's difficulties and script actions are kept (Vengeance/docs/special-computers.md in the code says what is where).
-	The control consoles of the SAM sites in D2, I8 and N16 get V:R's tiles in the conversion (fix_pool), not here.
+	VR: V:R's own copy of 1.13's file. The rows marked VR put 1.13's special computers and books on objects that V:R's
+	maps have; 1.13's difficulties and script actions are kept.
+	The control consoles of the SAM sites in D2, I8 and N16 get V:R's tiles.
 -->
 <INTERACTIVEACTIONS>
 	<!-- |||||||||||||||||||| HACKING |||||||||||||||||||| -->

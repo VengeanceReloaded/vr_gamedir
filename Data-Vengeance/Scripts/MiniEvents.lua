@@ -1,7 +1,7 @@
 --[[
-Vengeance: Reloaded's own copy of 1.13's mini events (Andrzej, 19 December 2026: "All of them."). Made from
+Vengeance: Reloaded's own copy of 1.13's mini events. Made from
 1.13's script and gone through event by event for V:R's world: the player's side is Arulco's government, the enemy are
-invaders and Queen loyalists. What each event does and what was changed: Vengeance/docs/mini-events.md of the source.
+invaders and Queen loyalists.
 Off unless MINI_EVENTS_ENABLED is TRUE in Ja2_Options.INI.
 
 V:R's rules for this file:
@@ -2821,7 +2821,7 @@ For example:
 You probably won't need to change this.
 ]]
 function BeginSpecificEvent(eventId, mercTable)
-	-- V:R: 1000 + n is number n of the Events table, for the test script (stock-test/vrtest/mini_events.txt)
+	-- V:R: 1000 + n is number n of the Events table, for the test script
 	if eventId > 1000 then
 		ShowMsgBox(Events[eventId - 1000].INIT(GetAvailableMercs(mercTable)))
 		return

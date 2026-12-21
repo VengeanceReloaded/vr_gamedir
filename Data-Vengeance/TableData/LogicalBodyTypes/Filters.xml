@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Filters>
-	<!-- VR: 1.13's filters with V:R's own items beside the nearest picture. Made by vr\Vengeance\tools\visible_gear.py from 1.13's file: change the tables there, not this file. -->
+	<!-- VR: 1.13's filters with V:R's own items beside the nearest picture. Made by Vengeance\tools\visible_gear.py from 1.13's file: change the tables there, not this file. -->
 	<Filter name="ExcludedObjects">
 		<OR>
 			<!-- Exclude all soldiers without profile -->
