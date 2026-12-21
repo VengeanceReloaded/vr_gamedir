@@ -30,6 +30,7 @@ unins000.msg
 Launch Jagged Alliance 2.lnk
 
 # 1.13
+/Base/
 Data-1.13/
 Data-UB
 Docs
@@ -45,6 +46,9 @@ XML Editor.exe.config
 XMLEditorInit.xml
 XMLEditorSettings.xml
 binkw32.dll
+/ddraw.dll
+/ddraw.ini
+/Shaders/
 vfs_config.JA2113.ini
 vfs_config.JA2Vanilla.ini
 vfs_config.UB113.ini
@@ -76,4 +80,3 @@ Profiles/UserProfile_Vengeance/*.tga
 
 # Executables
 *.exe
-!cnc-ddraw config.exe

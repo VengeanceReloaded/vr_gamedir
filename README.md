@@ -11,8 +11,9 @@ faces and scripts moved with them. For the 2014 version use the `master` branch.
 
 The game also needs the retail Jagged Alliance 2 and 1.13's own data: copy this branch over a 1.13 game folder
 (retail `Data`, 1.13's `Base` and `Data-1.13`) together with the executable built from the code.
-`vfs_config.Vengeance.ini` lists the layers in the order the game reads them. Playable packages will come as
-releases.
+`vfs_config.Vengeance.ini` lists the layers in the order the game reads them. The display wrapper (`ddraw.dll`,
+`ddraw.ini`, `Shaders`) is 1.13's: the game starts as a borderless full-screen window, Alt+Enter switches to a
+window, or set `fullscreen=false` in `ddraw.ini`. Playable packages will come as releases.
 
 | Folder | Holds |
 |---|---|
