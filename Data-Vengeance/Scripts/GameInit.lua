@@ -534,15 +534,7 @@ function InitNewGame()
 		SetBobbyRSiteCanBeAccessed(true)
 	end
 		
-	if ( newDIFFICULTY_LEVEL == DIF_LEVEL_EASY ) then
-		iStartingCash = GetStartingCashNovice()
-	elseif ( newDIFFICULTY_LEVEL == DIF_LEVEL_MEDIUM ) then
-		iStartingCash = GetStartingCashExperienced()
-	elseif ( newDIFFICULTY_LEVEL == DIF_LEVEL_HARD ) then	
-		iStartingCash = GetStartingCashExpert()
-	elseif ( newDIFFICULTY_LEVEL == DIF_LEVEL_INSANE ) then
-		iStartingCash = GetStartingCashInsane()
-	end
-	
-	AddTransactionToPlayersBook( Fincances.ANONYMOUS_DEPOSIT, 0, GetWorldTotalMin(), iStartingCash )
+	-- GetStartingCash*() are not registered by 1.13;
+	-- it books the starting cash per difficulty from TableData/DifficultySettings.xml
+	SetStartingCashDifLevel(newDIFFICULTY_LEVEL)
 end

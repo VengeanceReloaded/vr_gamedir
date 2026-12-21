@@ -873,4 +873,45 @@
 		<ItemCapacityPerSize3>1</ItemCapacityPerSize3>
 		<ItemCapacityPerSize4>1</ItemCapacityPerSize4>
 		</POCKET>
+	<POCKET>
+		<pIndex>68</pIndex>
+		<pName>Bladder</pName>
+		<pSilhouette>21</pSilhouette>
+		<pType>3</pType>
+		<pRestriction>268435456</pRestriction>
+		<pVolume>9</pVolume>
+		<ItemCapacityPerSize23>1</ItemCapacityPerSize23>
+	</POCKET>
+	<POCKET>
+		<pIndex>69</pIndex>
+		<pName>Speedloader</pName>
+		<pSilhouette>23</pSilhouette>
+		<pType>1</pType>
+		<pRestriction>1024</pRestriction>
+		<pVolume>3</pVolume>
+		<ItemCapacityPerSize14>1</ItemCapacityPerSize14>
+	</POCKET>
+	<POCKET>
+		<pIndex>70</pIndex>
+		<pName>Rifle Mag x1</pName>
+		<pSilhouette>18</pSilhouette>
+		<pType>1</pType>
+		<pRestriction>1024</pRestriction>
+		<pVolume>3</pVolume>
+		<ItemCapacityPerSize12>2</ItemCapacityPerSize12>
+		<ItemCapacityPerSize13>1</ItemCapacityPerSize13>
+	</POCKET>
+	<POCKET>
+		<pIndex>71</pIndex>
+		<pName>Tactical Gun Sling</pName>
+		<pSilhouette>5</pSilhouette>
+		<pType>3</pType>
+		<pRestriction>2</pRestriction>
+		<pVolume>25</pVolume>
+		<ItemCapacityPerSize5>1</ItemCapacityPerSize5>
+		<ItemCapacityPerSize6>1</ItemCapacityPerSize6>
+		<ItemCapacityPerSize7>1</ItemCapacityPerSize7>
+		<ItemCapacityPerSize8>1</ItemCapacityPerSize8>
+		<ItemCapacityPerSize9>1</ItemCapacityPerSize9>
+	</POCKET>
 </POCKETLIST>

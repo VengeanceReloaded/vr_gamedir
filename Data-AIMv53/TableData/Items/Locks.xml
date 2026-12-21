@@ -1,0 +1,514 @@
+<LOCKS>
+	<LOCK>
+		<ubLockID>0</ubLockID>
+		<ubEditorName>Crate key</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>10</ubPickDifficulty>
+		<ubSmashDifficulty>25</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>1</ubLockID>
+		<ubEditorName>Tough crate</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>15</ubPickDifficulty>
+		<ubSmashDifficulty>56</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>2</ubLockID>
+		<ubEditorName>Queen's basement metal</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>75</ubPickDifficulty>
+		<ubSmashDifficulty>100</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>3</ubLockID>
+		<ubEditorName>Cheap house</ubEditorName>
+		<usKeyItem>2</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>17</ubPickDifficulty>
+		<ubSmashDifficulty>45</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>4</ubLockID>
+		<ubEditorName>house</ubEditorName>
+		<usKeyItem>3</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>24</ubPickDifficulty>
+		<ubSmashDifficulty>58</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>5</ubLockID>
+		<ubEditorName>Metal door</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>50</ubPickDifficulty>
+		<ubSmashDifficulty>80</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>6</ubLockID>
+		<ubEditorName>padlock</ubEditorName>
+		<usKeyItem>5</usKeyItem>
+		<ubLockType>1</ubLockType>
+		<ubPickDifficulty>30</ubPickDifficulty>
+		<ubSmashDifficulty>75</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>7</ubLockID>
+		<ubEditorName>Avg Electronic</ubEditorName>
+		<usKeyItem>6</usKeyItem>
+		<ubLockType>2</ubLockType>
+		<ubPickDifficulty>40</ubPickDifficulty>
+		<ubSmashDifficulty>70</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>8</ubLockID>
+		<ubEditorName>Queen's basement</ubEditorName>
+		<usKeyItem>6</usKeyItem>
+		<ubLockType>2</ubLockType>
+		<ubPickDifficulty>80</ubPickDifficulty>
+		<ubSmashDifficulty>80</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>9</ubLockID>
+		<ubEditorName>pass Normal</ubEditorName>
+		<usKeyItem>7</usKeyItem>
+		<ubLockType>3</ubLockType>
+		<ubPickDifficulty>50</ubPickDifficulty>
+		<ubSmashDifficulty>74</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>10</ubLockID>
+		<ubEditorName>pass tough</ubEditorName>
+		<usKeyItem>7</usKeyItem>
+		<ubLockType>3</ubLockType>
+		<ubPickDifficulty>75</ubPickDifficulty>
+		<ubSmashDifficulty>80</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>11</ubLockID>
+		<ubEditorName>Passcard Orta K4</ubEditorName>
+		<usKeyItem>7</usKeyItem>
+		<ubLockType>3</ubLockType>
+		<ubPickDifficulty>254</ubPickDifficulty>
+		<ubSmashDifficulty>254</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>12</ubLockID>
+		<ubEditorName>Brothel Back Door</ubEditorName>
+		<usKeyItem>2</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>65</ubPickDifficulty>
+		<ubSmashDifficulty>65</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>13</ubLockID>
+		<ubEditorName>Tixa Cells</ubEditorName>
+		<usKeyItem>1</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>60</ubPickDifficulty>
+		<ubSmashDifficulty>120</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>14</ubLockID>
+		<ubEditorName>solid house</ubEditorName>
+		<usKeyItem>3</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>36</ubPickDifficulty>
+		<ubSmashDifficulty>75</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>15</ubLockID>
+		<ubEditorName>ACA Cells</ubEditorName>
+		<usKeyItem>1</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>30</ubPickDifficulty>
+		<ubSmashDifficulty>70</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>16</ubLockID>
+		<ubEditorName>San Mona Hotel</ubEditorName>
+		<usKeyItem>3</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>32</ubPickDifficulty>
+		<ubSmashDifficulty>68</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>17</ubLockID>
+		<ubEditorName>Very Tough crate</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>36</ubPickDifficulty>
+		<ubSmashDifficulty>74</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>18</ubLockID>
+		<ubEditorName>Alma cells</ubEditorName>
+		<usKeyItem>1</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>65</ubPickDifficulty>
+		<ubSmashDifficulty>95</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>19</ubLockID>
+		<ubEditorName>Warden's office</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>55</ubPickDifficulty>
+		<ubSmashDifficulty>80</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>20</ubLockID>
+		<ubEditorName>Alma metal door</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>75</ubPickDifficulty>
+		<ubSmashDifficulty>95</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>21</ubLockID>
+		<ubEditorName>Alma garage door</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>40</ubPickDifficulty>
+		<ubSmashDifficulty>76</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>22</ubLockID>
+		<ubEditorName>Arena entrance</ubEditorName>
+		<usKeyItem>3</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>85</ubPickDifficulty>
+		<ubSmashDifficulty>95</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>23</ubLockID>
+		<ubEditorName>Arena guardrooms</ubEditorName>
+		<usKeyItem>3</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>20</ubPickDifficulty>
+		<ubSmashDifficulty>50</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>24</ubLockID>
+		<ubEditorName>Tixa Metal door</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>38</ubPickDifficulty>
+		<ubSmashDifficulty>80</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>25</ubLockID>
+		<ubEditorName>Orta basement</ubEditorName>
+		<usKeyItem>6</usKeyItem>
+		<ubLockType>2</ubLockType>
+		<ubPickDifficulty>254</ubPickDifficulty>
+		<ubSmashDifficulty>254</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>26</ubLockID>
+		<ubEditorName>Orta control door</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>75</ubPickDifficulty>
+		<ubSmashDifficulty>120</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>27</ubLockID>
+		<ubEditorName>Orta pass Ernest</ubEditorName>
+		<usKeyItem>7</usKeyItem>
+		<ubLockType>3</ubLockType>
+		<ubPickDifficulty>75</ubPickDifficulty>
+		<ubSmashDifficulty>80</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>28</ubLockID>
+		<ubEditorName>San Mona Desk</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>55</ubPickDifficulty>
+		<ubSmashDifficulty>110</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>29</ubLockID>
+		<ubEditorName>Medical warehouse</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>60</ubPickDifficulty>
+		<ubSmashDifficulty>120</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>30</ubLockID>
+		<ubEditorName>Delivery warehouse</ubEditorName>
+		<usKeyItem>3</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>50</ubPickDifficulty>
+		<ubSmashDifficulty>120</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>31</ubLockID>
+		<ubEditorName>Shooting range</ubEditorName>
+		<usKeyItem>7</usKeyItem>
+		<ubLockType>3</ubLockType>
+		<ubPickDifficulty>60</ubPickDifficulty>
+		<ubSmashDifficulty>120</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>32</ubLockID>
+		<ubEditorName>Doreens Stash</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>50</ubPickDifficulty>
+		<ubSmashDifficulty>120</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>33</ubLockID>
+		<ubEditorName>Grumm Nmap warehouse</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>90</ubPickDifficulty>
+		<ubSmashDifficulty>120</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>34</ubLockID>
+		<ubEditorName>Grumm Smap ACAstash</ubEditorName>
+		<usKeyItem>5</usKeyItem>
+		<ubLockType>1</ubLockType>
+		<ubPickDifficulty>80</ubPickDifficulty>
+		<ubSmashDifficulty>120</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>35</ubLockID>
+		<ubEditorName>Meduna Air barracks</ubEditorName>
+		<usKeyItem>6</usKeyItem>
+		<ubLockType>2</ubLockType>
+		<ubPickDifficulty>90</ubPickDifficulty>
+		<ubSmashDifficulty>120</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>36</ubLockID>
+		<ubEditorName>Meduna Sam lockers</ubEditorName>
+		<usKeyItem>5</usKeyItem>
+		<ubLockType>1</ubLockType>
+		<ubPickDifficulty>80</ubPickDifficulty>
+		<ubSmashDifficulty>89</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>37</ubLockID>
+		<ubEditorName>Palace Door</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>85</ubPickDifficulty>
+		<ubSmashDifficulty>120</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>38</ubLockID>
+		<ubEditorName>Hicks crate</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>25</ubPickDifficulty>
+		<ubSmashDifficulty>56</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>39</ubLockID>
+		<ubEditorName>Alma Metal door</ubEditorName>
+		<usKeyItem>4</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>55</ubPickDifficulty>
+		<ubSmashDifficulty>90</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>40</ubLockID>
+		<ubEditorName>Unused 40</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>41</ubLockID>
+		<ubEditorName>Unused 41</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>42</ubLockID>
+		<ubEditorName>Unused 42</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>43</ubLockID>
+		<ubEditorName>Unused 43</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>44</ubLockID>
+		<ubEditorName>Unused 44</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>45</ubLockID>
+		<ubEditorName>Unused 45</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>46</ubLockID>
+		<ubEditorName>Unused 46</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>47</ubLockID>
+		<ubEditorName>Unused 47</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>48</ubLockID>
+		<ubEditorName>Unused 48</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>49</ubLockID>
+		<ubEditorName>Unused 49</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>50</ubLockID>
+		<ubEditorName>Unused 50</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>51</ubLockID>
+		<ubEditorName>Unused 51</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>52</ubLockID>
+		<ubEditorName>Unused 52</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>53</ubLockID>
+		<ubEditorName>Unused 53</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>54</ubLockID>
+		<ubEditorName>Unused 54</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>55</ubLockID>
+		<ubEditorName>Unused 55</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>56</ubLockID>
+		<ubEditorName>Unused 56</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>57</ubLockID>
+		<ubEditorName>Unused 57</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>58</ubLockID>
+		<ubEditorName>Unused 58</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>59</ubLockID>
+		<ubEditorName>Unused 59</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>60</ubLockID>
+		<ubEditorName>Unused 60</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>61</ubLockID>
+		<ubEditorName>Unused 61</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>62</ubLockID>
+		<ubEditorName>Unused 62</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+	<LOCK>
+		<ubLockID>63</ubLockID>
+		<ubEditorName>Unused 63</ubEditorName>
+		<usKeyItem>0</usKeyItem>
+		<ubLockType>0</ubLockType>
+		<ubPickDifficulty>0</ubPickDifficulty>
+		<ubSmashDifficulty>0</ubSmashDifficulty>
+	</LOCK>
+</LOCKS>

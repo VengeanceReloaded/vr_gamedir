@@ -9,6 +9,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
     <usCivilianPopulation>2</usCivilianPopulation>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A2</SectorGrid>
@@ -20,6 +23,9 @@
     <usNaturalDirt>250</usNaturalDirt>
     <wealth>4</wealth>
     <usCivilianPopulation>70</usCivilianPopulation>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A3</SectorGrid>
@@ -34,6 +40,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A4</SectorGrid>
@@ -43,6 +52,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A5</SectorGrid>
@@ -52,6 +64,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A6</SectorGrid>
@@ -61,6 +76,9 @@
     <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>50</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A7</SectorGrid>
@@ -70,6 +88,9 @@
     <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>50</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A8</SectorGrid>
@@ -79,6 +100,9 @@
     <szDetailedExploredName>Army Outpost</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>50</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A9</SectorGrid>
@@ -91,6 +115,9 @@
     <usCurfewValue>2</usCurfewValue>
     <wealth>1</wealth>
     <usCivilianPopulation>4</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>50</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A10</SectorGrid>
@@ -103,6 +130,9 @@
     <usCurfewValue>2</usCurfewValue>
     <wealth>1</wealth>
     <usCivilianPopulation>30</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A11</SectorGrid>
@@ -113,6 +143,9 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
     <usCivilianPopulation>4</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A12</SectorGrid>
@@ -122,6 +155,9 @@
     <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A13</SectorGrid>
@@ -131,6 +167,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A14</SectorGrid>
@@ -140,6 +179,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A15</SectorGrid>
@@ -149,6 +191,9 @@
     <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>A16</SectorGrid>
@@ -158,6 +203,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B1</SectorGrid>
@@ -170,6 +218,9 @@
     <wealth>6</wealth>
     <usCivilianPopulation>60</usCivilianPopulation>
     <maxworkers>50</maxworkers>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B2</SectorGrid>
@@ -186,6 +237,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>60</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B3</SectorGrid>
@@ -195,6 +249,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B4</SectorGrid>
@@ -204,6 +261,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B5</SectorGrid>
@@ -215,6 +275,9 @@
     <usNaturalDirt>160</usNaturalDirt>
     <wealth>1</wealth>
     <usCivilianPopulation>10</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B6</SectorGrid>
@@ -226,6 +289,9 @@
     <usNaturalDirt>160</usNaturalDirt>
     <wealth>1</wealth>
     <usCivilianPopulation>10</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B7</SectorGrid>
@@ -235,6 +301,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B8</SectorGrid>
@@ -246,6 +315,9 @@
     <usNaturalDirt>160</usNaturalDirt>
     <wealth>1</wealth>
     <usCivilianPopulation>10</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B9</SectorGrid>
@@ -253,6 +325,9 @@
     <szDetailedUnexploredName>Training Camp</szDetailedUnexploredName>
     <szExploredName>Training Camp</szExploredName>
     <szDetailedExploredName>Training Camp</szDetailedExploredName>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B10</SectorGrid>
@@ -265,6 +340,9 @@
     <usCurfewValue>2</usCurfewValue>
     <wealth>1</wealth>
     <usCivilianPopulation>4</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B11</SectorGrid>
@@ -274,6 +352,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B12</SectorGrid>
@@ -285,6 +366,9 @@
     <usNaturalDirt>210</usNaturalDirt>
     <wealth>1</wealth>
     <usCivilianPopulation>10</usCivilianPopulation>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B13</SectorGrid>
@@ -300,6 +384,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B14</SectorGrid>
@@ -314,6 +401,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>55</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B15</SectorGrid>
@@ -323,6 +413,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
   </SECTOR>
   <SECTOR>
     <SectorGrid>B16</SectorGrid>
@@ -332,6 +427,9 @@
     <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C1</SectorGrid>
@@ -346,6 +444,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C2</SectorGrid>
@@ -356,6 +457,9 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C3</SectorGrid>
@@ -366,6 +470,9 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C4</SectorGrid>
@@ -375,6 +482,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C5</SectorGrid>
@@ -386,6 +496,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>8</wealth>
     <usCivilianPopulation>200</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C6</SectorGrid>
@@ -397,6 +510,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>4</wealth>
     <usCivilianPopulation>150</usCivilianPopulation>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C7</SectorGrid>
@@ -406,6 +522,9 @@
     <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C8</SectorGrid>
@@ -415,6 +534,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C9</SectorGrid>
@@ -424,6 +546,9 @@
     <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
   </SECTOR>
   <SECTOR>
     <SectorGrid>C10</SectorGrid>
@@ -433,6 +558,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>C11</SectorGrid>
@@ -442,6 +570,9 @@
     <szDetailedExploredName>Rebel Outpost</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>C12</SectorGrid>
@@ -451,6 +582,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>C13</SectorGrid>
@@ -465,6 +599,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>55</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>C14</SectorGrid>
@@ -474,6 +611,9 @@
     <szDetailedExploredName>Water</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>120</usNaturalDirt>
+    <rainchance>60</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>	
    <SECTOR>
     <SectorGrid>C15</SectorGrid>
@@ -483,6 +623,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>	
    <SECTOR>
     <SectorGrid>C16</SectorGrid>
@@ -492,6 +637,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D1</SectorGrid>
@@ -501,6 +651,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D2</SectorGrid>
@@ -515,6 +668,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>65</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D3</SectorGrid>
@@ -524,6 +680,9 @@
     <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D4</SectorGrid>
@@ -533,6 +692,9 @@
     <szDetailedExploredName>San Mona Mine</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>120</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>50</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D5</SectorGrid>
@@ -547,6 +709,9 @@
     <usPrisonRoomNumber>10</usPrisonRoomNumber>
     <wealth>12</wealth>
     <usCivilianPopulation>200</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>35</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D6</SectorGrid>
@@ -558,6 +723,9 @@
     <usNaturalDirt>160</usNaturalDirt>
     <wealth>1</wealth>
     <usCivilianPopulation>10</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D7</SectorGrid>
@@ -567,6 +735,9 @@
     <szDetailedExploredName>Forest, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D8</SectorGrid>
@@ -576,6 +747,9 @@
     <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>60</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D9</SectorGrid>
@@ -585,6 +759,9 @@
     <szDetailedExploredName>Field Hospital</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D10</SectorGrid>
@@ -594,6 +771,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D11</SectorGrid>
@@ -603,6 +783,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D12</SectorGrid>
@@ -612,6 +795,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D13</SectorGrid>
@@ -627,6 +815,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>65</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D14</SectorGrid>
@@ -641,6 +832,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>65</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>D15</SectorGrid>
@@ -655,6 +849,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>55</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>  
    <SECTOR>
     <SectorGrid>D16</SectorGrid>
@@ -664,6 +861,9 @@
     <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E1</SectorGrid>
@@ -673,6 +873,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E2</SectorGrid>
@@ -682,6 +885,9 @@
     <szDetailedExploredName>Tropical</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E3</SectorGrid>
@@ -691,6 +897,9 @@
     <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E4</SectorGrid>
@@ -700,6 +909,9 @@
     <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>50</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E5</SectorGrid>
@@ -709,6 +921,9 @@
     <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>50</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E6</SectorGrid>
@@ -718,6 +933,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR> 	  	 	
    <SECTOR>
     <SectorGrid>E7</SectorGrid>
@@ -729,6 +947,9 @@
     <usNaturalDirt>210</usNaturalDirt>
     <wealth>1</wealth>
     <usCivilianPopulation>10</usCivilianPopulation>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E8</SectorGrid>
@@ -738,6 +959,9 @@
     <szDetailedExploredName>Farmland</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>160</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E9</SectorGrid>
@@ -749,6 +973,9 @@
     <usNaturalDirt>210</usNaturalDirt>
     <wealth>1</wealth>
     <usCivilianPopulation>10</usCivilianPopulation>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E10</SectorGrid>
@@ -758,6 +985,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E11</SectorGrid>
@@ -767,6 +999,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E12</SectorGrid>
@@ -776,6 +1011,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E13</SectorGrid>
@@ -785,6 +1023,9 @@
     <szDetailedExploredName>Water</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>120</usNaturalDirt>
+    <rainchance>60</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E14</SectorGrid>
@@ -794,6 +1035,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR> 
    <SECTOR>
     <SectorGrid>E15</SectorGrid>
@@ -803,6 +1049,9 @@
     <szDetailedExploredName>Forest, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>E16</SectorGrid>
@@ -812,6 +1061,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F1</SectorGrid>
@@ -821,6 +1073,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>75</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F2</SectorGrid>
@@ -830,6 +1085,9 @@
     <szDetailedExploredName>Coastline</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>75</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F3</SectorGrid>
@@ -839,6 +1097,9 @@
     <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F4</SectorGrid>
@@ -848,6 +1109,9 @@
     <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>50</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F5</SectorGrid>
@@ -857,6 +1121,9 @@
     <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>50</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F6</SectorGrid>
@@ -866,6 +1133,9 @@
     <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>50</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F7</SectorGrid>
@@ -880,6 +1150,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>25</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F8</SectorGrid>
@@ -894,6 +1167,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F9</SectorGrid>
@@ -907,6 +1183,9 @@
     <usCivilianPopulation>100</usCivilianPopulation>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F10</SectorGrid>
@@ -916,6 +1195,9 @@
     <szDetailedExploredName>Distribution Centre</szDetailedExploredName>
     <wealth>1</wealth>
     <usCivilianPopulation>50</usCivilianPopulation>
+    <rainchance>55</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F11</SectorGrid>
@@ -925,6 +1207,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F12</SectorGrid>
@@ -934,6 +1219,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F13</SectorGrid>
@@ -943,6 +1231,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F14</SectorGrid>
@@ -952,6 +1243,9 @@
     <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F15</SectorGrid>
@@ -961,6 +1255,9 @@
     <szDetailedExploredName>Checkpoint</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>F16</SectorGrid>
@@ -970,6 +1267,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G1</SectorGrid>
@@ -981,6 +1281,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>7</wealth>
     <usCivilianPopulation>200</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G2</SectorGrid>
@@ -992,6 +1295,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>8</wealth>
     <usCivilianPopulation>150</usCivilianPopulation>
+    <rainchance>75</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G3</SectorGrid>
@@ -1003,6 +1309,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>7</wealth>
     <usCivilianPopulation>50</usCivilianPopulation>
+    <rainchance>35</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>10</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G4</SectorGrid>
@@ -1012,6 +1321,9 @@
     <szDetailedExploredName>Mountain, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
+    <rainchance>30</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>20</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G5</SectorGrid>
@@ -1021,6 +1333,9 @@
     <szDetailedExploredName>Mountain, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
+    <rainchance>30</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>20</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G6</SectorGrid>
@@ -1030,6 +1345,9 @@
     <szDetailedExploredName>Mountain, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
+    <rainchance>30</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>20</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G7</SectorGrid>
@@ -1044,6 +1362,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>35</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>10</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G8</SectorGrid>
@@ -1055,6 +1376,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>10</wealth>
     <usCivilianPopulation>200</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G9</SectorGrid>
@@ -1072,6 +1396,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G10</SectorGrid>
@@ -1081,6 +1408,9 @@
     <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>5</rainchance>
+    <sandstormchance>70</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G11</SectorGrid>
@@ -1090,6 +1420,9 @@
     <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
+    <rainchance>5</rainchance>
+    <sandstormchance>70</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G12</SectorGrid>
@@ -1099,6 +1432,9 @@
     <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G13</SectorGrid>
@@ -1108,6 +1444,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G14</SectorGrid>
@@ -1123,6 +1462,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G15</SectorGrid>
@@ -1132,6 +1474,9 @@
     <szDetailedExploredName>Power Station</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>G16</SectorGrid>
@@ -1141,6 +1486,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H1</SectorGrid>
@@ -1152,6 +1502,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>11</wealth>
     <usCivilianPopulation>200</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H2</SectorGrid>
@@ -1163,6 +1516,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>10</wealth>
     <usCivilianPopulation>200</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H3</SectorGrid>
@@ -1174,6 +1530,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>10</wealth>
     <usCivilianPopulation>200</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H4</SectorGrid>
@@ -1188,6 +1547,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>25</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H5</SectorGrid>
@@ -1197,6 +1559,9 @@
     <szDetailedExploredName>Hills</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>225</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>50</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H6</SectorGrid>
@@ -1206,6 +1571,9 @@
     <szDetailedExploredName>Mountain, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
+    <rainchance>30</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>20</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H7</SectorGrid>
@@ -1215,6 +1583,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>  
    <SECTOR>
     <SectorGrid>H8</SectorGrid>
@@ -1229,6 +1600,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H9</SectorGrid>
@@ -1243,6 +1617,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H10</SectorGrid>
@@ -1253,6 +1630,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
     <usCivilianPopulation>50</usCivilianPopulation>
+    <rainchance>0</rainchance>
+    <sandstormchance>90</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H11</SectorGrid>
@@ -1262,6 +1642,9 @@
     <szDetailedExploredName>Desert</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>1000</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>90</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H12</SectorGrid>
@@ -1271,6 +1654,9 @@
     <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H13</SectorGrid>
@@ -1285,6 +1671,9 @@
     <usCivilianPopulation>200</usCivilianPopulation>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H14</SectorGrid>
@@ -1300,6 +1689,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H15</SectorGrid>
@@ -1309,6 +1701,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>H16</SectorGrid>
@@ -1318,6 +1715,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I1</SectorGrid>
@@ -1327,6 +1727,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I2</SectorGrid>
@@ -1336,6 +1739,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I3</SectorGrid>
@@ -1348,6 +1754,9 @@
     <wealth>10</wealth>
     <usCivilianPopulation>60</usCivilianPopulation>
     <maxworkers>200</maxworkers>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I4</SectorGrid>
@@ -1357,6 +1766,9 @@
     <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I5</SectorGrid>
@@ -1366,6 +1778,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I6</SectorGrid>
@@ -1377,6 +1792,9 @@
     <usNaturalDirt>135</usNaturalDirt>
     <wealth>1</wealth>
     <usCivilianPopulation>10</usCivilianPopulation>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>5</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I7</SectorGrid>
@@ -1388,6 +1806,9 @@
     <usNaturalDirt>200</usNaturalDirt>
     <wealth>1</wealth>
     <usCivilianPopulation>10</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I8</SectorGrid>
@@ -1401,6 +1822,9 @@
     <sRadioScanModifier>2</sRadioScanModifier>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>30</rainchance>
+    <sandstormchance>35</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I9</SectorGrid>
@@ -1412,6 +1836,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>10</wealth>
     <usCivilianPopulation>50</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I10</SectorGrid>
@@ -1421,6 +1848,9 @@
     <szDetailedExploredName>Death Camp</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>20</rainchance>
+    <sandstormchance>35</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I11</SectorGrid>
@@ -1430,6 +1860,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I12</SectorGrid>
@@ -1439,6 +1872,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I13</SectorGrid>
@@ -1466,6 +1902,9 @@
     <wealth>7</wealth>
     <usCivilianPopulation>200</usCivilianPopulation>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
     <SECTOR>
     <SectorGrid>I14</SectorGrid>
@@ -1482,6 +1921,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I15</SectorGrid>
@@ -1497,6 +1939,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>55</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>I16</SectorGrid>
@@ -1506,6 +1951,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J1</SectorGrid>
@@ -1515,6 +1963,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J2</SectorGrid>
@@ -1525,6 +1976,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
     <sRadioScanModifier>1</sRadioScanModifier>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J3</SectorGrid>
@@ -1539,6 +1993,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>75</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J4</SectorGrid>
@@ -1548,6 +2005,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J5</SectorGrid>
@@ -1557,6 +2019,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J6</SectorGrid>
@@ -1566,6 +2033,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J7</SectorGrid>
@@ -1575,6 +2045,9 @@
     <szDetailedExploredName>Drug Lab</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>1000</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J8</SectorGrid>
@@ -1584,6 +2057,9 @@
     <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>1000</usNaturalDirt>
+    <rainchance>5</rainchance>
+    <sandstormchance>70</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J9</SectorGrid>
@@ -1599,6 +2075,9 @@
     <usPrisonRoomNumber>55</usPrisonRoomNumber>
     <usPrisonRoomNumber>124</usPrisonRoomNumber>
     <usCivilianPopulation>100</usCivilianPopulation>
+    <rainchance>5</rainchance>
+    <sandstormchance>70</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J10</SectorGrid>
@@ -1608,6 +2087,9 @@
     <szDetailedExploredName>Desert</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
+    <rainchance>5</rainchance>
+    <sandstormchance>70</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J11</SectorGrid>
@@ -1617,6 +2099,9 @@
     <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J12</SectorGrid>
@@ -1626,6 +2111,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J13</SectorGrid>
@@ -1635,6 +2123,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J14</SectorGrid>
@@ -1644,6 +2135,9 @@
     <szDetailedExploredName>Testing Site</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J15</SectorGrid>
@@ -1653,6 +2147,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>J16</SectorGrid>
@@ -1662,6 +2159,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K1</SectorGrid>
@@ -1671,6 +2171,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K2</SectorGrid>
@@ -1681,6 +2184,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
     <sRadioScanModifier>1</sRadioScanModifier>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K3</SectorGrid>
@@ -1691,6 +2197,11 @@
     <sWaterType>3</sWaterType>
     <usNaturalDirt>450</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
+    <rainchance>90</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K4</SectorGrid>
@@ -1698,6 +2209,11 @@
     <szDetailedUnexploredName>Swamp</szDetailedUnexploredName>
     <szExploredName>Orta</szExploredName>
     <szDetailedExploredName>Orta Military Base</szDetailedExploredName>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K5</SectorGrid>
@@ -1708,6 +2224,11 @@
     <sWaterType>3</sWaterType>
     <usNaturalDirt>450</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
+    <rainchance>90</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K6</SectorGrid>
@@ -1717,6 +2238,9 @@
     <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K7</SectorGrid>
@@ -1726,6 +2250,9 @@
     <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
+    <rainchance>5</rainchance>
+    <sandstormchance>70</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K8</SectorGrid>
@@ -1735,6 +2262,9 @@
     <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
+    <rainchance>5</rainchance>
+    <sandstormchance>70</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K9</SectorGrid>
@@ -1744,6 +2274,9 @@
     <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
+    <rainchance>5</rainchance>
+    <sandstormchance>70</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K10</SectorGrid>
@@ -1753,6 +2286,9 @@
     <szDetailedExploredName>Desert, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>900</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K11</SectorGrid>
@@ -1767,6 +2303,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K12</SectorGrid>
@@ -1781,6 +2320,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K13</SectorGrid>
@@ -1790,6 +2332,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K14</SectorGrid>
@@ -1799,6 +2344,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>45</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K15</SectorGrid>
@@ -1808,6 +2356,9 @@
     <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>K16</SectorGrid>
@@ -1817,6 +2368,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR> 
    <SECTOR>
     <SectorGrid>L1</SectorGrid>
@@ -1826,6 +2380,9 @@
     <szDetailedExploredName>Coastline</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>75</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L2</SectorGrid>
@@ -1836,6 +2393,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
     <sRadioScanModifier>1</sRadioScanModifier>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L3</SectorGrid>
@@ -1845,6 +2405,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L4</SectorGrid>
@@ -1854,6 +2419,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L5</SectorGrid>
@@ -1863,6 +2433,9 @@
     <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L6</SectorGrid>
@@ -1872,6 +2445,9 @@
     <szDetailedExploredName>Plains, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L7</SectorGrid>
@@ -1881,6 +2457,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
     <SECTOR>
     <SectorGrid>L8</SectorGrid>
@@ -1890,6 +2469,9 @@
     <szDetailedExploredName>Desert</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>1000</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>90</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L9</SectorGrid>
@@ -1899,6 +2481,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L10</SectorGrid>
@@ -1913,6 +2498,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L11</SectorGrid>
@@ -1924,6 +2512,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>30</wealth>
     <usCivilianPopulation>150</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L12</SectorGrid>
@@ -1938,6 +2529,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>75</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L13</SectorGrid>
@@ -1947,6 +2541,9 @@
     <szDetailedExploredName>Coastline</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>180</usNaturalDirt>
+    <rainchance>75</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L14</SectorGrid>
@@ -1956,6 +2553,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L15</SectorGrid>
@@ -1965,6 +2567,9 @@
     <szDetailedExploredName>Forest</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>210</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>L16</SectorGrid>
@@ -1974,6 +2579,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M1</SectorGrid>
@@ -1983,6 +2591,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M2</SectorGrid>
@@ -1993,6 +2604,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
     <sRadioScanModifier>1</sRadioScanModifier>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR> 
    <SECTOR>
     <SectorGrid>M3</SectorGrid>
@@ -2006,6 +2620,9 @@
     <usCivilianPopulation>100</usCivilianPopulation>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M4</SectorGrid>
@@ -2019,6 +2636,9 @@
     <usCivilianPopulation>100</usCivilianPopulation>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M5</SectorGrid>
@@ -2032,6 +2652,9 @@
     <usCivilianPopulation>100</usCivilianPopulation>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M6</SectorGrid>
@@ -2041,6 +2664,9 @@
     <szDetailedExploredName>Forest, road</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>170</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M7</SectorGrid>
@@ -2050,6 +2676,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M8</SectorGrid>
@@ -2059,6 +2688,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M9</SectorGrid>
@@ -2068,6 +2700,9 @@
     <szDetailedExploredName>Plains</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>40</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M10</SectorGrid>
@@ -2080,6 +2715,9 @@
     <wealth>10</wealth>
     <usCivilianPopulation>60</usCivilianPopulation>
     <maxworkers>160</maxworkers>
+    <rainchance>55</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M11</SectorGrid>
@@ -2091,6 +2729,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>15</wealth>
     <usCivilianPopulation>30</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M12</SectorGrid>
@@ -2105,6 +2746,9 @@
     <bloodcatraidpossible>1</bloodcatraidpossible>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M13</SectorGrid>
@@ -2114,6 +2758,9 @@
     <szDetailedExploredName>Elite Barracks</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M14</SectorGrid>
@@ -2123,6 +2770,11 @@
     <szDetailedExploredName>Swamp</szDetailedExploredName>
     <sWaterType>3</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
+    <snakechance>50</snakechance>
+    <numsnakes>7</numsnakes>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M15</SectorGrid>
@@ -2132,6 +2784,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>M16</SectorGrid>
@@ -2141,6 +2796,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N1</SectorGrid>
@@ -2150,6 +2808,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N2</SectorGrid>
@@ -2159,6 +2820,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N3</SectorGrid>
@@ -2171,6 +2835,9 @@
     <sRadioScanModifier>2</sRadioScanModifier>
     <wealth>20</wealth>
     <usCivilianPopulation>100</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N4</SectorGrid>
@@ -2184,6 +2851,9 @@
     <sRadioScanModifier>2</sRadioScanModifier>
     <wealth>12</wealth>
     <usCivilianPopulation>50</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N5</SectorGrid>
@@ -2195,6 +2865,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>15</wealth>
     <usCivilianPopulation>100</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N6</SectorGrid>
@@ -2208,6 +2881,9 @@
     <usCivilianPopulation>100</usCivilianPopulation>
     <zombieraidpossible>1</zombieraidpossible>
     <banditraidpossible>1</banditraidpossible>
+    <rainchance>60</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N7</SectorGrid>
@@ -2219,6 +2895,9 @@
     <usNaturalDirt>140</usNaturalDirt>
     <sRadioScanModifier>1</sRadioScanModifier>
     <usPrisonRoomNumber>3</usPrisonRoomNumber>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N8</SectorGrid>
@@ -2229,6 +2908,9 @@
     <sWaterType>1</sWaterType>
     <usNaturalDirt>140</usNaturalDirt>
     <sRadioScanModifier>1</sRadioScanModifier>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N9</SectorGrid>
@@ -2239,6 +2921,9 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N10</SectorGrid>
@@ -2249,6 +2934,9 @@
     <sWaterType>0</sWaterType>
     <usNaturalDirt>250</usNaturalDirt>
     <usCurfewValue>2</usCurfewValue>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N11</SectorGrid>
@@ -2258,6 +2946,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N12</SectorGrid>
@@ -2267,6 +2958,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N13</SectorGrid>
@@ -2276,6 +2970,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N14</SectorGrid>
@@ -2285,6 +2982,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR> 
    <SECTOR>
     <SectorGrid>N15</SectorGrid>
@@ -2294,6 +2994,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>70</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>N16</SectorGrid>
@@ -2303,6 +3006,9 @@
     <szDetailedExploredName>Airfield</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O1</SectorGrid>
@@ -2312,6 +3018,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O2</SectorGrid>
@@ -2323,6 +3032,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>12</wealth>
     <usCivilianPopulation>10</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O3</SectorGrid>
@@ -2334,6 +3046,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>2</wealth>
     <usCivilianPopulation>100</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O4</SectorGrid>
@@ -2345,6 +3060,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>25</wealth>
     <usCivilianPopulation>300</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O5</SectorGrid>
@@ -2356,6 +3074,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>12</wealth>
     <usCivilianPopulation>50</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O6</SectorGrid>
@@ -2365,6 +3086,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O7</SectorGrid>
@@ -2374,6 +3098,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>75</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O8</SectorGrid>
@@ -2383,6 +3110,9 @@
     <szDetailedExploredName>Tropical</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O9</SectorGrid>
@@ -2392,6 +3122,9 @@
     <szDetailedExploredName>Kingpin's Fort</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O10</SectorGrid>
@@ -2401,6 +3134,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>75</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O11</SectorGrid>
@@ -2410,6 +3146,9 @@
     <szDetailedExploredName>Coastline</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>75</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O12</SectorGrid>
@@ -2421,6 +3160,9 @@
     <usNaturalDirt>200</usNaturalDirt>
     <wealth>30</wealth>
     <usCivilianPopulation>50</usCivilianPopulation>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O13</SectorGrid>
@@ -2430,6 +3172,9 @@
     <szDetailedExploredName>Tropical</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O14</SectorGrid>
@@ -2439,6 +3184,9 @@
     <szDetailedExploredName>Offshore Dropoff</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O15</SectorGrid>
@@ -2448,6 +3196,9 @@
     <szDetailedExploredName>Woods</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>O16</SectorGrid>
@@ -2457,6 +3208,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>200</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P1</SectorGrid>
@@ -2466,6 +3220,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P2</SectorGrid>
@@ -2475,6 +3232,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P3</SectorGrid>
@@ -2486,6 +3246,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>50</wealth>
     <usCivilianPopulation>50</usCivilianPopulation>
+    <rainchance>50</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P4</SectorGrid>
@@ -2495,6 +3258,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P5</SectorGrid>
@@ -2504,6 +3270,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P6</SectorGrid>
@@ -2513,6 +3282,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P7</SectorGrid>
@@ -2522,6 +3294,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P8</SectorGrid>
@@ -2531,6 +3306,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P9</SectorGrid>
@@ -2540,6 +3318,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P10</SectorGrid>
@@ -2549,6 +3330,9 @@
     <szDetailedExploredName>Impassable</szDetailedExploredName>
     <sWaterType>2</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P11</SectorGrid>
@@ -2558,6 +3342,9 @@
     <szDetailedExploredName>Tropical</szDetailedExploredName>
     <sWaterType>1</sWaterType>
     <usNaturalDirt>300</usNaturalDirt>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P12</SectorGrid>
@@ -2569,6 +3356,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>30</wealth>
     <usCivilianPopulation>150</usCivilianPopulation>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P13</SectorGrid>
@@ -2580,6 +3370,9 @@
     <usNaturalDirt>100</usNaturalDirt>
     <wealth>30</wealth>
     <usCivilianPopulation>50</usCivilianPopulation>
+    <rainchance>80</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P14</SectorGrid>
@@ -2589,6 +3382,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P15</SectorGrid>
@@ -2598,6 +3394,9 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
    <SECTOR>
     <SectorGrid>P16</SectorGrid>
@@ -2607,5 +3406,8 @@
     <szDetailedExploredName>Unknown</szDetailedExploredName>
     <sWaterType>0</sWaterType>
     <usNaturalDirt>100</usNaturalDirt>
+    <rainchance>0</rainchance>
+    <sandstormchance>0</sandstormchance>
+    <snowchance>0</snowchance>
    </SECTOR>
 </SECTOR_NAMES>

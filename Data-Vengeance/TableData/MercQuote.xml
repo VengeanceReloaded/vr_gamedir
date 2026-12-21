@@ -550,17 +550,6 @@
 		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
-		<uiIndex>50</uiIndex>
-		<Name>Bubba - UNUSED</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
-		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>1</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
-	</PROFILE>
-	<PROFILE>
 		<uiIndex>51</uiIndex>
 		<Name>PGmale1</Name>
 		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
@@ -639,8 +628,8 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>58</uiIndex>
-		<Name>Sandman</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name>Carlos</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
 		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
@@ -650,8 +639,8 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>59</uiIndex>
-		<Name>Sparky</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name>Ira</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
 		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
@@ -661,23 +650,23 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>60</uiIndex>
-		<Name>Frazzler</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
-		<QuoteExpTeamSpecific>1</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<Name>Dimitri</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
 		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
 		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>61</uiIndex>
-		<Name>TNT</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
-		<QuoteExpTeamSpecific>1</QuoteExpTeamSpecific>
+		<Name>Devin</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>2</QuoteExpPassingDislike>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
 		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
 		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
@@ -694,14 +683,14 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>63</uiIndex>
-		<Name>Cobra</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name>Hamous</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>64</uiIndex>
@@ -716,14 +705,14 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>65</uiIndex>
-		<Name>Eagle</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name>RPC65</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
 		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>66</uiIndex>
@@ -748,24 +737,13 @@
 		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
-		<uiIndex>68</uiIndex>
-		<Name>Ilya</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
-		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
-	</PROFILE>
-	<PROFILE>
 		<uiIndex>69</uiIndex>
-		<Name>Fish</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
-		<QuoteExpTeamSpecific>1</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<Name>Vince</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
 		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
 		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
@@ -782,14 +760,14 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>71</uiIndex>
-		<Name>Joey</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name>Combat jeep</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
 		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>72</uiIndex>
@@ -801,17 +779,6 @@
 		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
 		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
 		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
-	</PROFILE>
-	<PROFILE>
-		<uiIndex>73</uiIndex>
-		<Name>Babyface</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
-		<QuoteExpTeamSpecific>1</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>74</uiIndex>
@@ -925,7 +892,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>84</uiIndex>
-		<Name>Conrad</Name>
+		<Name>Bob</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -981,17 +948,6 @@
 	<PROFILE>
 		<uiIndex>89</uiIndex>
 		<Name>Angel</Name>
-		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
-		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
-	</PROFILE>
-	<PROFILE>
-		<uiIndex>90</uiIndex>
-		<Name>Pacos</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1101,7 +1057,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>100</uiIndex>
-		<Name>Natsuko</Name>
+		<Name>Father</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1112,7 +1068,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>101</uiIndex>
-		<Name>Bubba</Name>
+		<Name>Fatima</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1124,17 +1080,6 @@
 	<PROFILE>
 		<uiIndex>102</uiIndex>
 		<Name>Warden</Name>
-		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
-		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
-	</PROFILE>
-	<PROFILE>
-		<uiIndex>103</uiIndex>
-		<Name>Bullet</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1200,7 +1145,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>109</uiIndex>
-		<Name>Manuel</Name>
+		<Name>Martha</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1245,17 +1190,6 @@
 	<PROFILE>
 		<uiIndex>113</uiIndex>
 		<Name>Jake</Name>
-		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
-		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
-	</PROFILE>
-	<PROFILE>
-		<uiIndex>114</uiIndex>
-		<Name>Kristina</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1354,7 +1288,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>123</uiIndex>
-		<Name>Jaime</Name>
+		<Name>Lora</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1442,7 +1376,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>131</uiIndex>
-		<Name>Guard</Name>
+		<Name>Walter</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1475,7 +1409,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>134</uiIndex>
-		<Name>Big Red</Name>
+		<Name>Brewster</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1530,7 +1464,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>139</uiIndex>
-		<Name>Cockeye</Name>
+		<Name>Doreen</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1541,7 +1475,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>140</uiIndex>
-		<Name>Iggy</Name>
+		<Name>Jim</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1552,7 +1486,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>141</uiIndex>
-		<Name>Morris</Name>
+		<Name>Jack</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1574,7 +1508,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>143</uiIndex>
-		<Name>Colonel</Name>
+		<Name>Ray</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1651,7 +1585,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>150</uiIndex>
-		<Name>Dick</Name>
+		<Name>Daryl</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1794,7 +1728,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>163</uiIndex>
-		<Name></Name>
+		<Name>Heli</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1805,7 +1739,7 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>164</uiIndex>
-		<Name></Name>
+		<Name>Tank</Name>
 		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
@@ -1959,14 +1893,14 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>178</uiIndex>
-		<Name></Name>
-		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<Name>Spooky</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
 		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>179</uiIndex>
@@ -2267,157 +2201,157 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>206</uiIndex>
-		<Name>Wildcat</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>207</uiIndex>
-		<Name>Grandee</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>1</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
 		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>208</uiIndex>
-		<Name>Arsenal</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>209</uiIndex>
-		<Name>Ash</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>210</uiIndex>
-		<Name>Exec Sober</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>211</uiIndex>
-		<Name>Exec</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>212</uiIndex>
-		<Name>Cowboy</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>213</uiIndex>
-		<Name>Jack</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>214</uiIndex>
-		<Name>Sioux</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>215</uiIndex>
-		<Name>Jerry</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
-		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<Name>Buns</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>1</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>2</QuoteExpGenderCode>
 		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpPassingDislike>3</QuoteExpPassingDislike>
 		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
 		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>216</uiIndex>
-		<Name>Calavera</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>217</uiIndex>
-		<Name>Disco</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>218</uiIndex>
-		<Name>Eskimo</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
-		<QuoteExpGenderCode>2</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>219</uiIndex>
-		<Name>Hustler</Name>
-		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
 		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
 		<QuoteExpGenderCode>0</QuoteExpGenderCode>
-		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
-		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
-		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
-		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>220</uiIndex>
@@ -2803,5 +2737,610 @@
 		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
 		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
 		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>50</uiIndex>
+		<Name>Bubba</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>68</uiIndex>
+		<Name>Iggy</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>73</uiIndex>
+		<Name>Conrad</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>90</uiIndex>
+		<Name>Joey</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>103</uiIndex>
+		<Name>Maddog</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>114</uiIndex>
+		<Name>Pacos</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>550</uiIndex>
+		<Name>Bubba - UNUSED</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>1</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>558</uiIndex>
+		<Name>Sandman</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>2</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>559</uiIndex>
+		<Name>Sparky</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>560</uiIndex>
+		<Name>Frazzler</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>1</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>561</uiIndex>
+		<Name>TNT</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>1</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>2</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>563</uiIndex>
+		<Name>Cobra</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>565</uiIndex>
+		<Name>Eagle</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>568</uiIndex>
+		<Name>Ilya</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>569</uiIndex>
+		<Name>Fish</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>1</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>573</uiIndex>
+		<Name>Babyface</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>1</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>580</uiIndex>
+		<Name>Steve</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>600</uiIndex>
+		<Name>Natsuko</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>603</uiIndex>
+		<Name>Bullet</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>609</uiIndex>
+		<Name>Manuel</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>611</uiIndex>
+		<Name>Jasmin</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>612</uiIndex>
+		<Name>Charlie</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>614</uiIndex>
+		<Name>Kristina</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>623</uiIndex>
+		<Name>Jaime</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>631</uiIndex>
+		<Name>Guard</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>632</uiIndex>
+		<Name>Jenny</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>634</uiIndex>
+		<Name>Big Red</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>639</uiIndex>
+		<Name>Cockeye</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>641</uiIndex>
+		<Name>Morris</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>643</uiIndex>
+		<Name>Colonel</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>647</uiIndex>
+		<Name>Keith</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>650</uiIndex>
+		<Name>Dick</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>660</uiIndex>
+		<Name>Hummer</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>662</uiIndex>
+		<Name>Truck</Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>663</uiIndex>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>664</uiIndex>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>678</uiIndex>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>702</uiIndex>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>703</uiIndex>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>704</uiIndex>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>705</uiIndex>
+		<Name></Name>
+		<QuoteExpHeadShotOnly>0</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>0</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>0</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>0</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>706</uiIndex>
+		<Name>Wildcat</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>707</uiIndex>
+		<Name>Grandee</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>1</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>0</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>708</uiIndex>
+		<Name>Arsenal</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>709</uiIndex>
+		<Name>Ash</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>61</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>710</uiIndex>
+		<Name>Exec Sober</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>711</uiIndex>
+		<Name>Exec</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>712</uiIndex>
+		<Name>Cowboy</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>713</uiIndex>
+		<Name>Jack</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>714</uiIndex>
+		<Name>Sioux</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>715</uiIndex>
+		<Name>Jerry</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>716</uiIndex>
+		<Name>Calavera</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>717</uiIndex>
+		<Name>Disco</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>718</uiIndex>
+		<Name>Eskimo</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>2</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>1</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
+	</PROFILE>
+	<PROFILE>
+		<uiIndex>719</uiIndex>
+		<Name>Hustler</Name>
+		<QuoteExpHeadShotOnly>1</QuoteExpHeadShotOnly>
+		<QuoteExpTeamSpecific>0</QuoteExpTeamSpecific>
+		<QuoteExpGenderCode>0</QuoteExpGenderCode>
+		<QuoteExpGotGunOrUsedGun>62</QuoteExpGotGunOrUsedGun>
+		<QuoteExpPassingDislike>4</QuoteExpPassingDislike>
+		<QuoteExpWitnessQueenBugDeath>1</QuoteExpWitnessQueenBugDeath>
+		<QuoteExpWitnessDeidrannaDeath>1</QuoteExpWitnessDeidrannaDeath>
 	</PROFILE>
 </QARRAY>

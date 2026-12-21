@@ -176,6 +176,14 @@
 		<mergeType>1</mergeType>
 		<APCost>32</APCost>
 	</MERGE>
+		<MERGE>
+		<firstItemIndex>214</firstItemIndex>
+		<secondItemIndex>1570</secondItemIndex>
+		<firstResultingItemIndex>214</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
 	<MERGE>
 		<firstItemIndex>216</firstItemIndex>
 		<secondItemIndex>161</secondItemIndex>
@@ -1064,6 +1072,22 @@
 		<mergeType>2</mergeType>
 		<APCost>32</APCost>
 	</MERGE>
+		<MERGE>
+		<firstItemIndex>216</firstItemIndex>
+		<secondItemIndex>282</secondItemIndex>
+		<firstResultingItemIndex>2537</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>2</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+		<MERGE>
+		<firstItemIndex>216</firstItemIndex>
+		<secondItemIndex>283</secondItemIndex>
+		<firstResultingItemIndex>2539</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>2</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
 	<MERGE>
 		<firstItemIndex>217</firstItemIndex>
 		<secondItemIndex>161</secondItemIndex>
@@ -1936,6 +1960,22 @@
 		<mergeType>2</mergeType>
 		<APCost>32</APCost>
 	</MERGE>
+		<MERGE>
+		<firstItemIndex>217</firstItemIndex>
+		<secondItemIndex>282</secondItemIndex>
+		<firstResultingItemIndex>2538</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>2</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+		<MERGE>
+		<firstItemIndex>217</firstItemIndex>
+		<secondItemIndex>283</secondItemIndex>
+		<firstResultingItemIndex>2540</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>2</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
 	<MERGE>
 		<firstItemIndex>223</firstItemIndex>
 		<secondItemIndex>2419</secondItemIndex>
@@ -1991,6 +2031,14 @@
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>4</mergeType>
 		<APCost>50</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>245</firstItemIndex>                   <!-- Bottle of Alcohol -->
+		<secondItemIndex>1753</secondItemIndex>                <!-- Dirty Bandages -->
+		<firstResultingItemIndex>1754</firstResultingItemIndex><!-- Primitive Bandages -->
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>15</mergeType><!-- lose 10% (status) -->
+		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>
 		<firstItemIndex>255</firstItemIndex>
@@ -2118,6 +2166,14 @@
 		<firstResultingItemIndex>2429</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
 		<mergeType>3</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
+		<firstItemIndex>311</firstItemIndex>
+		<secondItemIndex>1753</secondItemIndex>
+		<firstResultingItemIndex>1540</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>
@@ -3513,6 +3569,14 @@
 		<APCost>32</APCost>
 	</MERGE>
 	<MERGE>
+		<firstItemIndex>1022</firstItemIndex>                  <!-- Rag -->
+		<secondItemIndex>1022</secondItemIndex>                <!-- Rag -->
+		<firstResultingItemIndex>1753</firstResultingItemIndex><!-- Dirty Bandages -->
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
+	<MERGE>
 		<firstItemIndex>1027</firstItemIndex>
 		<secondItemIndex>1027</secondItemIndex>
 		<firstResultingItemIndex>1027</firstResultingItemIndex>
@@ -4192,6 +4256,14 @@
 		<mergeType>1</mergeType>
 		<APCost>32</APCost>
 	</MERGE>
+		<MERGE>
+		<firstItemIndex>1570</firstItemIndex>
+		<secondItemIndex>214</secondItemIndex>
+		<firstResultingItemIndex>1570</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>1</mergeType>
+		<APCost>32</APCost>
+	</MERGE>
 	<MERGE>
 		<firstItemIndex>1571</firstItemIndex>
 		<secondItemIndex>1571</secondItemIndex>
@@ -4626,6 +4698,14 @@
 		<APCost>80</APCost>
 	</MERGE>
 	<MERGE>
+		<firstItemIndex>2857</firstItemIndex>
+		<secondItemIndex>2437</secondItemIndex>
+		<firstResultingItemIndex>2438</firstResultingItemIndex>
+		<secondResultingItemIndex>0</secondResultingItemIndex>
+		<mergeType>4</mergeType>
+		<APCost>50</APCost>
+	</MERGE>
+	<MERGE>
 		<firstItemIndex>2839</firstItemIndex>
 		<secondItemIndex>1189</secondItemIndex>
 		<firstResultingItemIndex>2438</firstResultingItemIndex>
@@ -4635,14 +4715,6 @@
 	</MERGE>
 	<MERGE>
 		<firstItemIndex>2839</firstItemIndex>
-		<secondItemIndex>2437</secondItemIndex>
-		<firstResultingItemIndex>2438</firstResultingItemIndex>
-		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<mergeType>4</mergeType>
-		<APCost>50</APCost>
-	</MERGE>
-	<MERGE>
-		<firstItemIndex>2857</firstItemIndex>
 		<secondItemIndex>2437</secondItemIndex>
 		<firstResultingItemIndex>2438</firstResultingItemIndex>
 		<secondResultingItemIndex>0</secondResultingItemIndex>
@@ -4961,52 +5033,28 @@
 		<mergeType>4</mergeType>
 		<APCost>40</APCost>
 	</MERGE>
-		<MERGE>
-		<firstItemIndex>216</firstItemIndex>
-		<secondItemIndex>282</secondItemIndex>
-		<firstResultingItemIndex>2537</firstResultingItemIndex>
+	<MERGE><!-- * WOODEN PLANKS * -->
+		<firstItemIndex>1724</firstItemIndex>
+		<secondItemIndex>1726</secondItemIndex><!-- Pack of Nails -->
+		<firstResultingItemIndex>1725</firstResultingItemIndex><!-- Wooden Wall, large -->
 		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<mergeType>2</mergeType>
-		<APCost>32</APCost>
+		<mergeType>4</mergeType>
+		<APCost>90</APCost>
 	</MERGE>
-		<MERGE>
-		<firstItemIndex>217</firstItemIndex>
-		<secondItemIndex>282</secondItemIndex>
-		<firstResultingItemIndex>2538</firstResultingItemIndex>
+	<MERGE><!-- * PACK OF NAILS * -->
+		<firstItemIndex>1726</firstItemIndex>
+		<secondItemIndex>1724</secondItemIndex><!-- Wooden Planks -->
+		<firstResultingItemIndex>1725</firstResultingItemIndex><!-- Wooden Wall, large -->
 		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<mergeType>2</mergeType>
-		<APCost>32</APCost>
+		<mergeType>4</mergeType>
+		<APCost>90</APCost>
 	</MERGE>
-		<MERGE>
-		<firstItemIndex>216</firstItemIndex>
-		<secondItemIndex>283</secondItemIndex>
-		<firstResultingItemIndex>2539</firstResultingItemIndex>
+	<MERGE>
+		<firstItemIndex>1726</firstItemIndex>
+		<secondItemIndex>1725</secondItemIndex><!-- Wooden Wall, large -->
+		<firstResultingItemIndex>1742</firstResultingItemIndex><!-- Wooden Shield -->
 		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<mergeType>2</mergeType>
-		<APCost>32</APCost>
-	</MERGE>
-		<MERGE>
-		<firstItemIndex>217</firstItemIndex>
-		<secondItemIndex>283</secondItemIndex>
-		<firstResultingItemIndex>2540</firstResultingItemIndex>
-		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<mergeType>2</mergeType>
-		<APCost>32</APCost>
-	</MERGE>
-		<MERGE>
-		<firstItemIndex>214</firstItemIndex>
-		<secondItemIndex>1570</secondItemIndex>
-		<firstResultingItemIndex>214</firstResultingItemIndex>
-		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<mergeType>1</mergeType>
-		<APCost>32</APCost>
-	</MERGE>
-		<MERGE>
-		<firstItemIndex>1570</firstItemIndex>
-		<secondItemIndex>214</secondItemIndex>
-		<firstResultingItemIndex>1570</firstResultingItemIndex>
-		<secondResultingItemIndex>0</secondResultingItemIndex>
-		<mergeType>1</mergeType>
-		<APCost>32</APCost>
+		<mergeType>4</mergeType>
+		<APCost>90</APCost>
 	</MERGE>
 </MERGELIST>

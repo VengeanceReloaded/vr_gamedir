@@ -203,9 +203,9 @@ Profil =
 	VR_SANDMAN = 558,	-- VR: Carlos's slot (58) before (Vengeance/VRProfiles.h)
 	VR_SPARKY = 559,	-- VR: Ira's slot (59) before
 	VR_FRAZZLER = 560,	-- VR: Dimitri's slot (60) before
-	VR_JOEY = 571,	-- VR: the camp's survivor; the conversion makes it 1.13's number 90 (Vengeance/VRProfiles.h)
-	VR_GORDON = 572,	-- VR: the conversion makes it 1.13's number 103
-	VR_PACOS = 590,	-- VR: Manuel's boy; the conversion makes it 1.13's number 114
+	VR_JOEY = 90,	-- VR: the camp's survivor; the conversion makes it 1.13's number 90 (Vengeance/VRProfiles.h)
+	VR_GORDON = 103,	-- VR: the conversion makes it 1.13's number 103
+	VR_PACOS = 114,	-- VR: Manuel's boy; the conversion makes it 1.13's number 114
 	VR_MANUEL = 609,	-- VR: Martha's slot (109) before
 	VR_AGATHA = 614,	-- VR: 1.13's Pacos's slot (114) before
 	VR_LARISSA = 632,	-- VR: Jenny's slot (132) before
@@ -976,9 +976,9 @@ function HandleSectorTacticalEntry( sSectorX, sSectorY, bSectorZ, fHasEverBeenPl
 				
 			end
 			
-			-- VR: switched off: later 1.13 addition: San Mona's black market by Arulco geography. On V:R's C6 it would unlock
-			-- VR: switched off: whatever door is at 12834, and guard tile 13312 is a wall there
-			--[[
+			-- VR: 1.13's intel-only black-market dealer, back. V:R's C6 is the
+			-- VR: original game's map, which 1.13 uses too: 12834 is the door of the motel room he stands in (room 22), and the
+			-- VR: other tiles are 1.13's but one guard's
 			-- if we haven't pissed of the black market, spawn dealer
 			if ( CheckCivGroupHostile(CivGroup.BLACKMARKET_GROUP) == false ) then
 				
@@ -988,10 +988,9 @@ function HandleSectorTacticalEntry( sSectorX, sSectorY, bSectorZ, fHasEverBeenPl
 				-- black market dealer and bodyguards
 				CreateCivilian(12992, CivGroup.BLACKMARKET_GROUP, 68, Bodytype.MANCIV, Vest.GREYVEST, Pants.JEANPANTS, Hair.WHITEHEAD, Skin.BLACKSKIN, 337, 264, -1, -1)
 				CreateArmedCivilain(CivGroup.BLACKMARKET_GROUP, SoldierClass.SOLDIER_CLASS_ELITE, 12672, 0)
-				CreateArmedCivilain(CivGroup.BLACKMARKET_GROUP, SoldierClass.SOLDIER_CLASS_ELITE, 13312, 0)
+				CreateArmedCivilain(CivGroup.BLACKMARKET_GROUP, SoldierClass.SOLDIER_CLASS_ELITE, 13152, 0)	-- VR: 1.13's 13312 is the room's wall, in 1.13 too
 				CreateArmedCivilain(CivGroup.BLACKMARKET_GROUP, SoldierClass.SOLDIER_CLASS_ELITE, 12995, 0)
 			end
-			]]
 			
 		elseif ( sSectorX == 5 and sSectorY == SectorY.MAP_ROW_C) then
 			-- only add merchants if Kingpin is alive and not hostile towards us

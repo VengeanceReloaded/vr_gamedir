@@ -44,7 +44,6 @@
 		<travel_boat>0</travel_boat>                      <!-- no boats exist in the trunk -->
 
 		<!-- +-% resistances, -20 to 20-->
-		<resistance_poison>0</resistance_poison>
 		<resistance_fear>0</resistance_fear>
 		<resistance_suppression>0</resistance_suppression>
 		<resistance_physical>0</resistance_physical>
@@ -124,6 +123,8 @@
 		<spotter>5</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<snake_defense>40</snake_defense>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Lynx -->
 	<BACKGROUND>
@@ -155,6 +156,10 @@
 		<spotter>5</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_forest>3</ap_forest>
+		<tracker_ability>20</tracker_ability>
+		<ambush_radius>10</ambush_radius>
+		<snake_defense>50</snake_defense>
 	</BACKGROUND>
 	<!-- Grizzly -->
 	<BACKGROUND>
@@ -190,6 +195,8 @@
 		<approach_threaten>5</approach_threaten>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-5</croucheddefense>
 	</BACKGROUND>
 	<!-- Vicky -->
 	<BACKGROUND>
@@ -216,6 +223,7 @@
 		<sleep>-1</sleep>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<administration_assignment>25</administration_assignment>
 	</BACKGROUND>
 	<!-- Trevor -->
 	<BACKGROUND>
@@ -238,6 +246,8 @@
 		<insurance>40</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>2</smoker>
+		<fortify_assignment>20</fortify_assignment>
 	</BACKGROUND>
 	<!-- Grunty -->
 	<BACKGROUND>
@@ -256,6 +266,7 @@
 		<spotter>3</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_plains>2</ap_plains>
 	</BACKGROUND>
 	<!-- Ivan -->
 	<BACKGROUND>
@@ -280,6 +291,10 @@
 		<spotter>5</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_forest>3</ap_forest>
+		<ap_plains>3</ap_plains>
+		<smoker>1</smoker>
+		<croucheddefense>-7</croucheddefense>
 	</BACKGROUND>
 	<!-- Steroid -->
 	<BACKGROUND>
@@ -301,6 +316,7 @@
 		<druguse>1</druguse>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<fortify_assignment>110</fortify_assignment>
 	</BACKGROUND>
 	<!-- Igor -->
 	<BACKGROUND>
@@ -330,6 +346,9 @@
 		<water>-5</water>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_forest>2</ap_forest>
+		<smoker>1</smoker>
+		<croucheddefense>-2</croucheddefense>
 	</BACKGROUND>
 	<!-- Shadow -->
 	<BACKGROUND>
@@ -354,6 +373,11 @@
 		<spotter>5</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_forest>3</ap_forest>
+		<ap_plains>2</ap_plains>
+		<tracker_ability>10</tracker_ability>
+		<ambush_radius>30</ambush_radius>
+		<croucheddefense>-9</croucheddefense>
 	</BACKGROUND>
 	<!-- Red -->
 	<BACKGROUND>
@@ -379,6 +403,8 @@
 		<insurance>50</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<fortify_assignment>80</fortify_assignment>
 	</BACKGROUND>
 	<!-- Reaper -->
 	<BACKGROUND>
@@ -405,6 +431,8 @@
 		<spotter>5</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>2</smoker>
+		<croucheddefense>-7</croucheddefense>
 	</BACKGROUND>
 	<!-- Fidel -->
 	<BACKGROUND>
@@ -422,6 +450,7 @@
 		<spotter>3</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Fox -->
 	<BACKGROUND>
@@ -438,7 +467,6 @@
 		<ap_inventory>-10</ap_inventory>
 		<ap_assault>-2</ap_assault>
 		<resistance_physical>5</resistance_physical>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>15</resistance_fear>
 		<resistance_suppression>15</resistance_suppression>
 		<speed_bandaging>30</speed_bandaging>
@@ -450,6 +478,10 @@
 		<spotter>5</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
+		<disease_diagnose>15</disease_diagnose>
+		<disease_treatment>10</disease_treatment>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Sidney -->
 	<BACKGROUND>
@@ -477,6 +509,8 @@
 		<xenophobic>1</xenophobic>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>2</smoker>
+		<croucheddefense>-3</croucheddefense>
 	</BACKGROUND>
 	<!-- Gus -->
 	<BACKGROUND>
@@ -504,6 +538,8 @@
 		<capitulation>50</capitulation>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-10</croucheddefense>
 	</BACKGROUND>
 	<!-- Buns -->
 	<BACKGROUND>
@@ -517,7 +553,6 @@
 		<marksmanship>3</marksmanship>
 		<medical>7</medical>
 		<ap_inventory>-10</ap_inventory>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>15</resistance_fear>
 		<resistance_suppression>15</resistance_suppression>
 		<resistance_physical>5</resistance_physical>
@@ -529,6 +564,9 @@
 		<prisonguard>10</prisonguard>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
+		<disease_diagnose>10</disease_diagnose>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Ice -->
 	<BACKGROUND>
@@ -550,6 +588,8 @@
 		<xenophobic>1</xenophobic>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-5</croucheddefense>
 	</BACKGROUND>
 	<!-- Spider -->
 	<BACKGROUND>
@@ -568,6 +608,9 @@
 		<speed_bandaging>25</speed_bandaging>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<disease_diagnose>47</disease_diagnose>
+		<disease_treatment>43</disease_treatment>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Cliff -->
 	<BACKGROUND>
@@ -582,7 +625,6 @@
 		<ap_artillery>10</ap_artillery>
 		<ap_inventory>-5</ap_inventory>
 		<ap_assault>-5</ap_assault>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>5</resistance_fear>
 		<resistance_alcohol>10</resistance_alcohol>
 		<speed_bandaging>20</speed_bandaging>
@@ -591,6 +633,9 @@
 		<traplevel>1</traplevel>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
+		<disease_diagnose>20</disease_diagnose>
+		<disease_treatment>20</disease_treatment>
 	</BACKGROUND>
 	<!-- Bull -->
 	<BACKGROUND>
@@ -612,6 +657,7 @@
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 		<dislikebackground>-1</dislikebackground>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Hitman -->
 	<BACKGROUND>
@@ -639,6 +685,8 @@
 		<insurance>-20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-5</croucheddefense>
 	</BACKGROUND>
 	<!-- Buzz -->
 	<BACKGROUND>
@@ -668,6 +716,8 @@
 		<insurance>-20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-3</croucheddefense>
 	</BACKGROUND>
 	<!-- Raider -->
 	<BACKGROUND>
@@ -690,6 +740,7 @@
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 		<dislikebackground>-2</dislikebackground>
+		<administration_assignment>30</administration_assignment>
 	</BACKGROUND>
 	<!-- Raven -->
 	<BACKGROUND>
@@ -713,6 +764,7 @@
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 		<dislikebackground>-2</dislikebackground>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Static -->
 	<BACKGROUND>
@@ -740,6 +792,8 @@
 		<druguse>1</druguse>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-4</croucheddefense>
 	</BACKGROUND>
 	<!-- Len -->
 	<BACKGROUND>
@@ -767,6 +821,8 @@
 		<water>-1</water>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ambush_radius>14</ambush_radius>
+		<croucheddefense>-8</croucheddefense>
 	</BACKGROUND>
 	<!-- Danny -->
 	<BACKGROUND>
@@ -806,6 +862,9 @@
 		<insurance>66</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<disease_diagnose>22</disease_diagnose>
+		<disease_treatment>21</disease_treatment>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Magic -->
 	<BACKGROUND>
@@ -830,6 +889,8 @@
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 		<dislikebackground>-2</dislikebackground>
+		<smoker>1</smoker>
+		<croucheddefense>-8</croucheddefense>
 	</BACKGROUND>
 	<!-- Stephen -->
 	<BACKGROUND>
@@ -850,6 +911,8 @@
                 <betterprices_guns>10</betterprices_guns>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>2</smoker>
+		<croucheddefense>-3</croucheddefense>
 	</BACKGROUND>
 	<!-- Scully -->
 	<BACKGROUND>
@@ -874,6 +937,8 @@
 		<approach_threaten>10</approach_threaten>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>2</smoker>
+		<croucheddefense>-9</croucheddefense>
 	</BACKGROUND>
 	<!-- Malice -->
 	<BACKGROUND>
@@ -892,6 +957,7 @@
 		<spotter>3</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Dr. Q -->
 	<BACKGROUND>
@@ -917,6 +983,9 @@
 		<water>-50</water>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<disease_diagnose>26</disease_diagnose>
+		<disease_treatment>24</disease_treatment>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Nails -->
 	<BACKGROUND>
@@ -949,6 +1018,7 @@
 		<druguse>1</druguse>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Thor -->
 	<BACKGROUND>
@@ -968,6 +1038,9 @@
 		<resistance_alcohol>10</resistance_alcohol>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<disease_diagnose>16</disease_diagnose>
+		<disease_treatment>14</disease_treatment>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Scope -->
 	<BACKGROUND>
@@ -997,6 +1070,9 @@
 		<spotter>5</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_forest>4</ap_forest>
+		<ap_plains>4</ap_plains>
+		<croucheddefense>-8</croucheddefense>
 	</BACKGROUND>
 	<!-- Wolf -->
 	<BACKGROUND>
@@ -1018,6 +1094,7 @@
 		<xenophobic>1</xenophobic> 
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<croucheddefense>-4</croucheddefense>
 	</BACKGROUND>
 	<!-- MD -->
 	<BACKGROUND>
@@ -1040,6 +1117,9 @@
 		<insurance>25</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<disease_diagnose>21</disease_diagnose>
+		<disease_treatment>19</disease_treatment>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Meltdown -->
 	<BACKGROUND>
@@ -1058,6 +1138,8 @@
 		<spotter>3</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-5</croucheddefense>
 	</BACKGROUND>
 	<!-- Biff -->
 	<BACKGROUND>
@@ -1085,6 +1167,9 @@
 		<spotter>-10</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<snake_defense>-30</snake_defense>
+		<smoker>2</smoker>
+		<administration_assignment>50</administration_assignment>
 	</BACKGROUND>
 	<!-- Haywire -->
 	<BACKGROUND>
@@ -1096,7 +1181,6 @@
 		<ap_assault>1</ap_assault>
 		<meleedamage>3</meleedamage>
 		<cth_blades>5</cth_blades>
-		<resistance_poison>5</resistance_poison>
 		<resistance_alcohol>10</resistance_alcohol>
 		<resistance_physical>5</resistance_physical>
 		<resistance_fear>5</resistance_fear>
@@ -1108,6 +1192,8 @@
 		<insurance>15</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Gasket -->
 	<BACKGROUND>
@@ -1139,6 +1225,7 @@
 		<druguse>1</druguse>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>  
 	<!-- Razor -->
 	<BACKGROUND>
@@ -1187,6 +1274,8 @@
 		<hearing_day>1</hearing_day>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<administration_assignment>100</administration_assignment>
 	</BACKGROUND>
 	<!-- Gumpy -->
 	<BACKGROUND>
@@ -1210,6 +1299,7 @@
 		<insurance>50</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<hackerskill>60</hackerskill>
 	</BACKGROUND>
 	<!-- Larry -->
 	<BACKGROUND>
@@ -1230,6 +1320,7 @@
 		<insurance>50</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- stoned Larry -->
 	<BACKGROUND>
@@ -1256,6 +1347,7 @@
 		<insurance>100</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Cougar -->
 	<BACKGROUND>
@@ -1277,6 +1369,8 @@
 		<level_underground>1</level_underground>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ambush_radius>7</ambush_radius>
+		<croucheddefense>-3</croucheddefense>
 	</BACKGROUND>
 	<!-- Numb -->
 	<BACKGROUND>
@@ -1286,7 +1380,6 @@
 		<szDescription>Turning the urban environment into a jungle is a tough job, &#10;but somebody's gotta do it!</szDescription>
 		<leadership>-2</leadership>
 		<ap_urban>8</ap_urban>
-		<resistance_poison>15</resistance_poison>
 		<resistance_physical>10</resistance_physical>
 		<resistance_fear>10</resistance_fear>
 		<resistance_alcohol>10</resistance_alcohol>
@@ -1298,6 +1391,9 @@
 		<druguse>1</druguse>
 		<no_male>1</no_male>
 		<no_female>1</no_female>				
+		<resistance_disease>15</resistance_disease>
+		<smoker>1</smoker>
+		<croucheddefense>-4</croucheddefense>
 	</BACKGROUND>
 	<!-- Empty -->
 	<BACKGROUND>
@@ -1385,6 +1481,9 @@
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 		<loyalitylossondeath>1</loyalitylossondeath>
+		<ap_forest>2</ap_forest>
+		<smoker>1</smoker>
+		<croucheddefense>-5</croucheddefense>
 	</BACKGROUND>
 	<!-- Sandman -->
 	<BACKGROUND>
@@ -1624,6 +1723,7 @@
 		<level_underground>1</level_underground>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Ilya -->
 	<BACKGROUND>
@@ -1667,7 +1767,6 @@
 		<stealth>3</stealth>
 		<resistance_suppression>5</resistance_suppression>
 		<resistance_physical>5</resistance_physical>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>5</resistance_fear>
 		<speed_bandaging>10</speed_bandaging>
 		<approach_friendly>5</approach_friendly>
@@ -1677,6 +1776,7 @@
 		<croucheddefense>-4</croucheddefense>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
 	</BACKGROUND>
 	<!-- Conrad -->
 	<BACKGROUND>
@@ -1698,6 +1798,7 @@
 		<betterprices_guns>10</betterprices_guns>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<croucheddefense>-5</croucheddefense>
 	</BACKGROUND>
 	<!-- Joey -->
 	<BACKGROUND>
@@ -1720,7 +1821,6 @@
 		<travel_foot>5</travel_foot>
 		<resistance_fear>5</resistance_fear>
 		<resistance_suppression>5</resistance_suppression>
-		<resistance_poison>10</resistance_poison>
 		<resistance_alcohol>10</resistance_alcohol>
 		<approach_direct>-10</approach_direct>
 		<approach_threaten>-50</approach_threaten>
@@ -1733,6 +1833,7 @@
 		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>10</resistance_disease>
 	</BACKGROUND> 
 	<!-- Gordon -->
 	<BACKGROUND>
@@ -1857,7 +1958,6 @@
 		<ap_coastal>-5</ap_coastal>
 		<ap_tropical>-10</ap_tropical>
 		<ap_mountain>-10</ap_mountain>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>20</resistance_fear>
 		<resistance_suppression>-20</resistance_suppression>
 		<resistance_physical>-10</resistance_physical>
@@ -1875,6 +1975,7 @@
 		<capitulation>100</capitulation>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
 	</BACKGROUND>
 	<!-- Carmen -->
 	<BACKGROUND>
@@ -1950,7 +2051,6 @@
 		<szName>Turncoat</szName>
 		<szShortName>Turncoat</szShortName>
 		<szDescription>Do you wonder why Rat is a bit on the nervous side?</szDescription>
-		<resistance_poison>15</resistance_poison>
 		<resistance_fear>15</resistance_fear>
 		<carrystrength>2</carrystrength>
 		<speed_run>5</speed_run>
@@ -1959,6 +2059,7 @@
 		<spotter>3</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>15</resistance_disease>
 	</BACKGROUND>
 	<!-- MoM -->
 	<BACKGROUND>
@@ -1973,7 +2074,6 @@
 		<stealth>6</stealth>
 		<breachingcharge>75</breachingcharge>
 		<disarm_trap>40</disarm_trap>
-		<resistance_poison>15</resistance_poison>
 		<resistance_fear>15</resistance_fear>
 		<resistance_suppression>15</resistance_suppression>
 		<resistance_physical>10</resistance_physical>
@@ -1983,6 +2083,7 @@
 		<xenophobic>1</xenophobic>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>15</resistance_disease>
 	</BACKGROUND>
 	<!-- Imposter -->
 	<BACKGROUND>
@@ -2046,7 +2147,6 @@
 		<szDescription>Turning the urban environment into a jungle is a tough job, but &#10; somebody's gotta do it!</szDescription>
 		<leadership>-2</leadership>
 		<ap_urban>8</ap_urban>
-		<resistance_poison>15</resistance_poison>
 		<resistance_physical>5</resistance_physical>
 		<resistance_fear>10</resistance_fear>
 		<resistance_alcohol>10</resistance_alcohol>
@@ -2059,6 +2159,7 @@
 		<druguse>1</druguse>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>15</resistance_disease>
 	</BACKGROUND>
 	<!-- Kingpin -->
 	<BACKGROUND>
@@ -2148,7 +2249,6 @@
 		<ap_fortify>40</ap_fortify>
 		<ap_artillery>10</ap_artillery>
 		<ap_assault>-10</ap_assault>
-		<resistance_poison>-20</resistance_poison>
 		<resistance_fear>-20</resistance_fear>
 		<resistance_suppression>-20</resistance_suppression>
 		<resistance_physical>-20</resistance_physical>
@@ -2159,6 +2259,7 @@
 		<sleep>1</sleep>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>-20</resistance_disease>
 	</BACKGROUND>
 	<!-- Tony -->
 	<BACKGROUND>
@@ -2271,7 +2372,6 @@
 		<ap_tropical>2</ap_tropical>
 		<ap_mountain>1</ap_mountain>
 		<travel_foot>3</travel_foot>
-		<resistance_poison>15</resistance_poison>
 		<resistance_alcohol>20</resistance_alcohol>
 		<carrystrength>5</carrystrength>
 		<stealth>10</stealth>
@@ -2279,6 +2379,8 @@
 		<druguse>1</druguse>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>15</resistance_disease>
+		<ambush_radius>10</ambush_radius>
 	</BACKGROUND>
 	<!-- Skyrider -->
 	<BACKGROUND>
@@ -2298,6 +2400,7 @@
 		<spotter>3</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<SAM_cth>25</SAM_cth>
 	</BACKGROUND>
 	<!-- Pablo -->
 	<BACKGROUND>
@@ -2438,7 +2541,6 @@
 		<szName>Bug Master</szName>
 		<szShortName>Placeholder</szShortName>
 		<szDescription>Not needed!</szDescription>
-		<resistance_poison>20</resistance_poison>
 		<resistance_fear>20</resistance_fear>
 		<carrystrength>2</carrystrength>
 		<speed_run>5</speed_run>
@@ -2448,6 +2550,7 @@
 		<spotter>3</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>20</resistance_disease>
 	</BACKGROUND>
 	<!-- Ernest -->
 	<BACKGROUND>
@@ -2752,7 +2855,6 @@
 		<ap_inventory>-10</ap_inventory>
 		<ap_assault>-5</ap_assault>
 		<resistance_physical>-3</resistance_physical>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>-20</resistance_fear>
 		<resistance_suppression>-20</resistance_suppression>
 		<speed_bandaging>30</speed_bandaging>
@@ -2762,6 +2864,7 @@
 		<hearing_night>2</hearing_night>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
 	</BACKGROUND>
 	<!-- General -->
 	<BACKGROUND>
@@ -2999,6 +3102,7 @@
 		<approach_threaten>-5</approach_threaten>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<hackerskill>50</hackerskill>
 	</BACKGROUND>
 	<!-- Calu -->
 	<BACKGROUND>
@@ -3041,12 +3145,12 @@
 		<ap_artillery>10</ap_artillery>
 		<ap_inventory>-10</ap_inventory>
 		<ap_assault>-5</ap_assault>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>5</resistance_fear>
 		<speed_bandaging>30</speed_bandaging>
 		<approach_friendly>20</approach_friendly>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
 	</BACKGROUND>
 	<!-- Billy -->
 	<BACKGROUND>
@@ -3203,7 +3307,6 @@
 		<szName>Deputy Commander</szName>
 		<szShortName>Deputy Commander</szShortName>
 		<szDescription>You are a warlord, a mastermind, an evil genius, a nemesis who always finds a way to escape death.</szDescription>
-		<resistance_poison>20</resistance_poison>
 		<resistance_fear>20</resistance_fear>
 		<resistance_suppression>20</resistance_suppression>
 		<resistance_physical>10</resistance_physical>
@@ -3220,6 +3323,7 @@
 		<capitulation>100</capitulation>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>20</resistance_disease>
 	</BACKGROUND>
 	<!-- Olaf  -->
 	<BACKGROUND>
@@ -3422,6 +3526,11 @@
 		<insurance>-20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_forest>5</ap_forest>
+		<ap_plains>5</ap_plains>
+		<tracker_ability>10</tracker_ability>
+		<ambush_radius>10</ambush_radius>
+		<croucheddefense>-20</croucheddefense>
 	</BACKGROUND>
 	<!-- Chainlie -->
 	<BACKGROUND>
@@ -3600,6 +3709,8 @@
 		<betterprices>5</betterprices>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<hackerskill>80</hackerskill>
+		<administration_assignment>50</administration_assignment>
 	</BACKGROUND>
 	<!-- Pickup -->
 	<BACKGROUND>
@@ -3675,6 +3786,8 @@
 		<spotter>15</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-6</croucheddefense>
 	</BACKGROUND>
 	<!-- Stogie -->
 	<BACKGROUND>
@@ -3701,6 +3814,11 @@
 		<insurance>-20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_forest>3</ap_forest>
+		<ap_plains>3</ap_plains>
+		<smoker>1</smoker>
+		<croucheddefense>-7</croucheddefense>
+		<fortify_assignment>50</fortify_assignment>
 	</BACKGROUND>
 	<!-- Tex -->
 	<BACKGROUND>
@@ -3730,6 +3848,7 @@
 		<insurance>-20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<croucheddefense>-3</croucheddefense>
 	</BACKGROUND>
 	<!-- Biggins -->
 	<BACKGROUND>
@@ -3761,6 +3880,10 @@
 		<insurance>20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<tracker_ability>20</tracker_ability>
+		<ambush_radius>8</ambush_radius>
+		<smoker>2</smoker>
+		<croucheddefense>-7</croucheddefense>
 	</BACKGROUND>
 	<!-- PGmale 4 -->
 	<BACKGROUND>
@@ -3797,6 +3920,10 @@
 		<capitulation>25</capitulation>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_forest>4</ap_forest>
+		<ap_plains>3</ap_plains>
+		<tracker_ability>15</tracker_ability>
+		<croucheddefense>-7</croucheddefense>
 	</BACKGROUND>
 	<!-- Brain -->
 	<BACKGROUND>
@@ -3823,6 +3950,7 @@
 		<capitulation>25</capitulation>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_plains>2</ap_plains>
 	</BACKGROUND>
 	<!-- Lennart -->
 	<BACKGROUND>
@@ -3850,6 +3978,7 @@
 		<capitulation>25</capitulation>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_plains>2</ap_plains>
 	</BACKGROUND>
 	<!-- Henning -->
 	<BACKGROUND>
@@ -3871,6 +4000,10 @@
                 <betterprices_guns>10</betterprices_guns>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_forest>4</ap_forest>
+		<ap_plains>4</ap_plains>
+		<smoker>1</smoker>
+		<croucheddefense>-8</croucheddefense>
 	</BACKGROUND>
 	<!-- Luc -->
 	<BACKGROUND>
@@ -3893,6 +4026,8 @@
 		<spotter>3</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-3</croucheddefense>
 	</BACKGROUND>
 	<!-- Laura -->
 	<BACKGROUND>
@@ -3922,6 +4057,9 @@
 		<ap_inventory>-5</ap_inventory>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<disease_diagnose>17</disease_diagnose>
+		<disease_treatment>16</disease_treatment>
+		<croucheddefense>-4</croucheddefense>
 	</BACKGROUND>
 	<!-- Grace -->
 	<BACKGROUND>
@@ -3946,6 +4084,8 @@
 		<insurance>10</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>2</smoker>
+		<croucheddefense>-10</croucheddefense>
 	</BACKGROUND>
 	<!-- Rudolf -->
 	<BACKGROUND>
@@ -3971,6 +4111,7 @@
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 		<dislikebackground>-2</dislikebackground>
+		<croucheddefense>-10</croucheddefense>
 	</BACKGROUND>
 	<!-- Empty -->
 	<BACKGROUND>
@@ -4008,6 +4149,7 @@
 		<druguse>1</druguse>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Weasel -->
 	<BACKGROUND>
@@ -4026,6 +4168,7 @@
 		<spotter>10</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- It  -->
 	<BACKGROUND>
@@ -4069,9 +4212,12 @@
 		<speed_run>-10</speed_run>
 		<approach_friendly>-5</approach_friendly>
 		<approach_threaten>10</approach_threaten>
-		<resistance_poison>20</resistance_poison>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>20</resistance_disease>
+		<disease_diagnose>44</disease_diagnose>
+		<disease_treatment>41</disease_treatment>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Pops -->
 	<BACKGROUND>
@@ -4098,6 +4244,9 @@
 		<insurance>100</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-4</croucheddefense>
+		<burial_assignment>600</burial_assignment>
 	</BACKGROUND>
 	<!-- Wally -->
 	<BACKGROUND>
@@ -4136,6 +4285,8 @@
 		<approach_recruit>5</approach_recruit>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<disease_diagnose>14</disease_diagnose>
+		<disease_treatment>12</disease_treatment>
 	</BACKGROUND>
 	<!-- Mitch -->
 	<BACKGROUND>
@@ -4150,12 +4301,15 @@
 		<ap_artillery>10</ap_artillery>
 		<ap_inventory>-5</ap_inventory>
 		<ap_assault>-2</ap_assault>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>5</resistance_fear>
 		<speed_bandaging>20</speed_bandaging>
 		<approach_friendly>10</approach_friendly>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
+		<disease_diagnose>48</disease_diagnose>
+		<disease_treatment>47</disease_treatment>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Carp -->
 	<BACKGROUND>
@@ -4188,6 +4342,8 @@
 		<insurance>20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<administration_assignment>80</administration_assignment>
 	</BACKGROUND>
 	<!-- Lance  -->
 	<BACKGROUND>
@@ -4235,6 +4391,9 @@
 		<xenophobic>1</xenophobic>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<disease_diagnose>-30</disease_diagnose>
+		<disease_treatment>-30</disease_treatment>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Wink -->
 	<BACKGROUND>
@@ -4262,6 +4421,7 @@
 		<carrystrength>3</carrystrength>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Speck -->
 	<BACKGROUND>
@@ -4281,6 +4441,8 @@
 		<ap_fortify>-20</ap_fortify>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<hackerskill>80</hackerskill>
+		<administration_assignment>50</administration_assignment>
 	</BACKGROUND>
 	<!-- PGmale 5 -->
 	<BACKGROUND>
@@ -4353,13 +4515,15 @@
 		<meleedamage>10</meleedamage>
 		<cth_blades>10</cth_blades>
 		<stealth>5</stealth>
-		<resistance_poison>17</resistance_poison>
 		<resistance_physical>3</resistance_physical>
 		<resistance_fear>3</resistance_fear>
 		<drink_energyregen>250</drink_energyregen>
 		<camo>10</camo>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>17</resistance_disease>
+		<ambush_radius>20</ambush_radius>
+		<snake_defense>70</snake_defense>
 	</BACKGROUND>
 	<!-- Juan -->
 	<BACKGROUND>
@@ -4382,13 +4546,13 @@
 		<meleedamage>3</meleedamage>
 		<cth_blades>3</cth_blades>
 		<stealth>5</stealth>
-		<resistance_poison>17</resistance_poison>
 		<resistance_physical>3</resistance_physical>
 		<resistance_fear>3</resistance_fear>
 		<drink_energyregen>250</drink_energyregen>
 		<camo>10</camo>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>17</resistance_disease>
 	</BACKGROUND>
 	<!-- Wahan -->
 	<BACKGROUND>
@@ -4410,7 +4574,6 @@
 		<hearing_night>2</hearing_night>
 		<hearing_day>2</hearing_day>
 		<stealth>7</stealth>
-		<resistance_poison>17</resistance_poison>
 		<resistance_physical>3</resistance_physical>
 		<resistance_fear>10</resistance_fear>
 		<approach_friendly>5</approach_friendly>
@@ -4421,6 +4584,10 @@
 		<camo>10</camo>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>17</resistance_disease>
+		<disease_diagnose>8</disease_diagnose>
+		<disease_treatment>7</disease_treatment>
+		<tracker_ability>20</tracker_ability>
 	</BACKGROUND>
 	<!-- Empty -->
 	<BACKGROUND>
@@ -4502,7 +4669,6 @@
 		<ap_inventory>-10</ap_inventory>
 		<meleedamage>7</meleedamage>
 		<resistance_fear>10</resistance_fear>
-		<resistance_poison>5</resistance_poison>
 		<resistance_physical>8</resistance_physical>
 		<carrystrength>5</carrystrength>
 		<stealth>10</stealth>
@@ -4515,6 +4681,7 @@
 		<spotter>5</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
 	</BACKGROUND>
 	<!-- Dragon -->
 	<BACKGROUND>
@@ -4528,7 +4695,6 @@
 		<ap_urban>4</ap_urban>
 		<meleedamage>8</meleedamage>
 		<resistance_fear>20</resistance_fear>
-		<resistance_poison>10</resistance_poison>
 		<resistance_physical>20</resistance_physical>
 		<carrystrength>8</carrystrength>
 		<approach_friendly>-10</approach_friendly>
@@ -4540,6 +4706,7 @@
 		<spotter>5</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>10</resistance_disease>
 	</BACKGROUND>
 	<!-- Wildcat -->
 	<BACKGROUND>
@@ -4805,7 +4972,6 @@
 		<approach_recruit>15</approach_recruit>
 		<resistance_fear>4</resistance_fear>
 		<resistance_physical>5</resistance_physical>
-		<resistance_poison>12</resistance_poison>
 		<travel_foot>2</travel_foot>
 		<hearing_night>2</hearing_night>
 		<interrogation>-15</interrogation>
@@ -4815,6 +4981,7 @@
 		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>12</resistance_disease>
 	</BACKGROUND>
 	<!-- Postie -->
 	<BACKGROUND>
@@ -4847,6 +5014,8 @@
 		<insurance>-20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>	
+		<smoker>1</smoker>
+		<administration_assignment>-20</administration_assignment>
 	</BACKGROUND>
 	<!-- Reuban -->
 	<BACKGROUND>
@@ -4915,6 +5084,8 @@
 		<insurance>-20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-7</croucheddefense>
 	</BACKGROUND>
 	<!-- Gary -->
 	<BACKGROUND>
@@ -4945,6 +5116,7 @@
 		<insurance>50</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Empty -->
 	<BACKGROUND>
@@ -4967,7 +5139,6 @@
 		<ap_artillery>10</ap_artillery>
 		<ap_inventory>-10</ap_inventory>
 		<ap_assault>-5</ap_assault>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>5</resistance_fear>
 		<speed_bandaging>30</speed_bandaging>
 		<approach_friendly>20</approach_friendly>
@@ -4982,6 +5153,10 @@
 		<spotter>3</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
+		<disease_diagnose>18</disease_diagnose>
+		<disease_treatment>16</disease_treatment>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Sam -->
 	<BACKGROUND>
@@ -5009,6 +5184,7 @@
 		<insurance>-20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<croucheddefense>-7</croucheddefense>
 	</BACKGROUND>
 	<!-- Hurl -->
 	<BACKGROUND>
@@ -5034,11 +5210,14 @@
 		<approach_direct>-12</approach_direct>
 		<approach_threaten>-50</approach_threaten>
 		<approach_recruit>-50</approach_recruit>
-		<resistance_poison>10</resistance_poison>
 		<resistance_fear>-10</resistance_fear>
 		<drink_energyregen>-50</drink_energyregen>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>10</resistance_disease>
+		<disease_diagnose>-5</disease_diagnose>
+		<disease_treatment>-5</disease_treatment>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Empty -->
 	<BACKGROUND>
@@ -5088,6 +5267,8 @@
 		<insurance>-20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<croucheddefense>-4</croucheddefense>
 	</BACKGROUND>
 	<!-- Snake -->
 	<BACKGROUND>
@@ -5116,6 +5297,7 @@
 		<camo>15</camo>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<croucheddefense>-3</croucheddefense>
 	</BACKGROUND>
 	<!-- Spam -->
 	<BACKGROUND>
@@ -5136,6 +5318,9 @@
 		<spotter>4</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<disease_diagnose>10</disease_diagnose>
+		<disease_treatment>10</disease_treatment>
+		<croucheddefense>-5</croucheddefense>
 	</BACKGROUND>
 	<!-- Spike -->
 	<BACKGROUND>
@@ -5162,6 +5347,10 @@
 		<capitulation>25</capitulation>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<tracker_ability>10</tracker_ability>
+		<ambush_radius>15</ambush_radius>
+		<smoker>1</smoker>
+		<croucheddefense>-8</croucheddefense>
 	</BACKGROUND>
 	<!-- Jimmy -->
 	<BACKGROUND>
@@ -5172,7 +5361,6 @@
 		<agility>6</agility>
 		<dexterity>6</dexterity>
 		<approach_threaten>10</approach_threaten>
-		<resistance_poison>5</resistance_poison>
 		<resistance_physical>5</resistance_physical>
 		<resistance_fear>8</resistance_fear>
 		<betterprices>10</betterprices>  
@@ -5195,6 +5383,8 @@
 		<no_male>1</no_male>
 		<no_female>1</no_female>
 		<dislikebackground>-1</dislikebackground>
+		<resistance_disease>5</resistance_disease>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Leech -->
 	<BACKGROUND>
@@ -5212,6 +5402,7 @@
 		<spotter>3</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Bob -->
 	<BACKGROUND>
@@ -5234,6 +5425,7 @@
 		<xenophobic>1</xenophobic>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<SAM_cth>75</SAM_cth>
 	</BACKGROUND>
 	<!-- Kelly -->
 	<BACKGROUND>
@@ -5264,6 +5456,8 @@
 		<insurance>-20</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<ap_forest>3</ap_forest>
+		<croucheddefense>-11</croucheddefense>
 	</BACKGROUND>
 	<!-- Vinny -->
 	<BACKGROUND>
@@ -5296,6 +5490,7 @@
 		<scrounging>1</scrounging> 
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Kaboom -->
 	<BACKGROUND>
@@ -5350,6 +5545,7 @@
 		<capitulation>20</capitulation>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<administration_assignment>40</administration_assignment>
 	</BACKGROUND>
 	<!-- Rusty -->
 	<BACKGROUND>
@@ -5367,6 +5563,7 @@
 		<insurance>50</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Needle -->
 	<BACKGROUND>
@@ -5386,6 +5583,9 @@
 		<approach_recruit>-5</approach_recruit>
 		<no_male>1</no_male>
 		<no_female>1</no_female>		
+		<disease_diagnose>37</disease_diagnose>
+		<disease_treatment>35</disease_treatment>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Screw -->
 	<BACKGROUND>
@@ -5418,7 +5618,6 @@
 		<ap_inventory>-10</ap_inventory>
 		<meleedamage>7</meleedamage>
 		<resistance_fear>5</resistance_fear>
-		<resistance_poison>5</resistance_poison>
 		<resistance_physical>8</resistance_physical>
 		<carrystrength>5</carrystrength>
 		<stealth>10</stealth>
@@ -5432,6 +5631,7 @@
 		<scrounging>1</scrounging>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
 	</BACKGROUND>
 	<!-- Mouse -->
 	<BACKGROUND>
@@ -5453,6 +5653,7 @@
 		<stealth>15</stealth>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Hector -->
 	<BACKGROUND>
@@ -5480,6 +5681,7 @@
 		<spotter>3</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Rev -->
 	<BACKGROUND>
@@ -5506,6 +5708,7 @@
 		<approach_recruit>10</approach_recruit>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>2</smoker>
 	</BACKGROUND>
 	<!-- Stella -->
 	<BACKGROUND>
@@ -5517,7 +5720,6 @@
 		<leadership>5</leadership>
 		<dexterity>5</dexterity>
 		<medical>10</medical>
-		<resistance_poison>5</resistance_poison>
 		<resistance_physical>5</resistance_physical>
 		<resistance_fear>20</resistance_fear>
 		<resistance_suppression>20</resistance_suppression>
@@ -5538,6 +5740,9 @@
 		<spotter>5</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>5</resistance_disease>
+		<disease_diagnose>36</disease_diagnose>
+		<disease_treatment>34</disease_treatment>
 	</BACKGROUND>
 	<!-- Ears -->
 	<BACKGROUND>
@@ -5563,6 +5768,7 @@
 		<spotter>20</spotter>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<hackerskill>50</hackerskill>
 	</BACKGROUND>
 	<!-- Moses -->
 	<BACKGROUND>
@@ -5612,6 +5818,7 @@
 		<insurance>50</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<!-- Dyno -->
 	<BACKGROUND>
@@ -5664,6 +5871,7 @@
 		<food>50</food>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<tracker_ability>10</tracker_ability>
 	</BACKGROUND>
 	<!-- Empty -->
 	<BACKGROUND>
@@ -5694,6 +5902,8 @@
 		<insurance>50</insurance>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<smoker>1</smoker>
+		<hackerskill>10</hackerskill>
 	</BACKGROUND>
 	<!-- Imp Backgrounds -->
 	<BACKGROUND>
@@ -5778,7 +5988,6 @@
 		<szShortName>Convict</szShortName>
 		<szDescription>Anyone surviving in a merciless prison is bound to be more dangerous on &#10;release - if he survives that long.</szDescription>
 		<approach_threaten>10</approach_threaten>
-		<resistance_poison>5</resistance_poison>
 		<resistance_physical>10</resistance_physical>
 		<resistance_fear>5</resistance_fear>
 		<meleedamage>7</meleedamage>
@@ -5789,6 +5998,7 @@
 		<water>-10</water>
 		<sleep>-1</sleep> 
 		<hearing_night>2</hearing_night>
+		<resistance_disease>5</resistance_disease>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>261</uiIndex>
@@ -5854,6 +6064,7 @@
 		<approach_direct>5</approach_direct>
 		<approach_recruit>5</approach_recruit>
 		<spotter>5</spotter>
+		<SAM_cth>25</SAM_cth>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>265</uiIndex>
@@ -5888,10 +6099,12 @@
 		<ap_artillery>10</ap_artillery>
 		<ap_inventory>-10</ap_inventory>
 		<ap_assault>-5</ap_assault>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>5</resistance_fear>
 		<speed_bandaging>30</speed_bandaging>
 		<approach_friendly>20</approach_friendly>
+		<resistance_disease>5</resistance_disease>
+		<disease_diagnose>10</disease_diagnose>
+		<disease_treatment>10</disease_treatment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>267</uiIndex>
@@ -5905,6 +6118,7 @@
 		<resistance_physical>5</resistance_physical>
 		<carrystrength>10</carrystrength>
 		<approach_direct>3</approach_direct>
+		<fortify_assignment>150</fortify_assignment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>268</uiIndex>
@@ -5954,7 +6168,6 @@
 		<approach_threaten>15</approach_threaten>
 		<approach_recruit>-6</approach_recruit>
 		<carrystrength>5</carrystrength>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>15</resistance_fear>
 		<resistance_suppression>15</resistance_suppression>
 		<resistance_physical>15</resistance_physical>
@@ -5967,6 +6180,7 @@
 		<water>-5</water>
 		<speed_run>5</speed_run>
 		<spotter>5</spotter>
+		<resistance_disease>5</resistance_disease>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>270</uiIndex>
@@ -6060,6 +6274,7 @@
 		<prisonguard>150</prisonguard>
 		<breachingcharge>70</breachingcharge>
 		<spotter>5</spotter>
+		<croucheddefense>-3</croucheddefense>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>275</uiIndex>
@@ -6088,6 +6303,7 @@
 		<drink_energyregen>50</drink_energyregen>
 		<approach_direct>5</approach_direct>
 		<approach_recruit>-5</approach_recruit>
+		<fortify_assignment>100</fortify_assignment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>277</uiIndex>
@@ -6123,6 +6339,7 @@
 		<speed_bandaging>10</speed_bandaging>
 		<approach_friendly>10</approach_friendly>
 		<spotter>4</spotter>
+		<fortify_assignment>30</fortify_assignment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>279</uiIndex>
@@ -6150,6 +6367,7 @@
 		<drink_energyregen>50</drink_energyregen>
 		<capitulation>25</capitulation>
 		<spotter>6</spotter>
+		<croucheddefense>-5</croucheddefense>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>280</uiIndex>
@@ -6179,6 +6397,8 @@
 		<drink_energyregen>150</drink_energyregen>
 		<carrystrength>5</carrystrength>
 		<spotter>3</spotter>
+		<ap_forest>4</ap_forest>
+		<tracker_ability>10</tracker_ability>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>281</uiIndex>
@@ -6200,6 +6420,7 @@
 		<carrystrength>10</carrystrength>
 		<prisonguard>10</prisonguard>
 		<spotter>3</spotter>
+		<fortify_assignment>50</fortify_assignment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>282</uiIndex>
@@ -6259,6 +6480,7 @@
 		<drink_energyregen>75</drink_energyregen>
 		<capitulation>25</capitulation>
 		<spotter>5</spotter>
+		<fortify_assignment>35</fortify_assignment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>285</uiIndex>
@@ -6273,6 +6495,8 @@
 		<resistance_suppression>20</resistance_suppression>
 		<approach_friendly>7</approach_friendly>
 		<carrystrength>4</carrystrength>
+		<fortify_assignment>40</fortify_assignment>
+		<burial_assignment>500</burial_assignment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>286</uiIndex>
@@ -6292,6 +6516,8 @@
 		<travel_foot>5</travel_foot>
 		<speed_run>5</speed_run>
 		<capitulation>25</capitulation>
+		<ambush_radius>10</ambush_radius>
+		<croucheddefense>-7</croucheddefense>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>287</uiIndex>
@@ -6308,6 +6534,8 @@
 		<travel_foot>5</travel_foot>
 		<food>-5</food>
 		<water>-20</water>
+		<tracker_ability>20</tracker_ability>
+		<ambush_radius>8</ambush_radius>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>288</uiIndex>
@@ -6412,6 +6640,7 @@
 		<approach_direct>5</approach_direct>
 		<approach_threaten>10</approach_threaten>
 		<approach_recruit>10</approach_recruit>
+		<croucheddefense>-5</croucheddefense>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>294</uiIndex>
@@ -6438,6 +6667,8 @@
 		<approach_recruit>-50</approach_recruit>
 		<spotter>-10</spotter>
 		<capitulation>-50</capitulation>
+		<smoker>1</smoker>
+		<administration_assignment>300</administration_assignment>
  </BACKGROUND>
  <BACKGROUND>
 		<uiIndex>295</uiIndex>
@@ -6473,6 +6704,7 @@
 		<betterprices>5</betterprices>
 		<approach_direct>5</approach_direct>
 		<approach_recruit>8</approach_recruit>
+		<hackerskill>50</hackerskill>
   </BACKGROUND>
 <BACKGROUND>
 		<uiIndex>297</uiIndex>
@@ -6508,6 +6740,7 @@
 		<approach_threaten>10</approach_threaten>
 		<spotter>9</spotter>
 		<scrounging>1</scrounging>
+		<exploration_assignment>100</exploration_assignment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>299</uiIndex>
@@ -6583,6 +6816,7 @@
 		<approach_recruit>10</approach_recruit>
 		<spotter>5</spotter>
 		<traplevel>1</traplevel>
+		<fortify_assignment>100</fortify_assignment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>303</uiIndex>
@@ -6616,6 +6850,7 @@
 		<approach_direct>8</approach_direct>
 		<approach_threaten>5</approach_threaten>
 		<approach_recruit>10</approach_recruit>
+		<croucheddefense>10</croucheddefense>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>304</uiIndex>
@@ -6687,6 +6922,8 @@
 		<approach_recruit>-10</approach_recruit>
 		<speed_run>-5</speed_run>
 		<spotter>-7</spotter>
+		<hackerskill>20</hackerskill>
+		<administration_assignment>200</administration_assignment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>307</uiIndex>
@@ -6739,10 +6976,12 @@
 		<ap_artillery>10</ap_artillery>
 		<ap_inventory>-5</ap_inventory>
 		<ap_assault>-2</ap_assault>
-		<resistance_poison>5</resistance_poison>
 		<resistance_fear>5</resistance_fear>
 		<speed_bandaging>20</speed_bandaging>
 		<approach_friendly>15</approach_friendly>
+		<resistance_disease>5</resistance_disease>
+		<disease_diagnose>30</disease_diagnose>
+		<disease_treatment>30</disease_treatment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>310</uiIndex>
@@ -6758,6 +6997,8 @@
 		<cth_blades>5</cth_blades> 
 		<speed_bandaging>25</speed_bandaging>
 		<approach_direct>5</approach_direct>
+		<disease_diagnose>15</disease_diagnose>
+		<disease_treatment>15</disease_treatment>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>311</uiIndex>
@@ -6777,6 +7018,7 @@
 		<carrystrength>3</carrystrength>
 		<capitulation>25</capitulation>
 		<spotter>5</spotter>
+		<croucheddefense>-8</croucheddefense>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>312</uiIndex>
@@ -6799,6 +7041,7 @@
 		<carrystrength>6</carrystrength>
 		<spotter>10</spotter>
 		<capitulation>25</capitulation>
+		<croucheddefense>-10</croucheddefense>
   </BACKGROUND>
   <BACKGROUND>
 		<uiIndex>313</uiIndex>
@@ -6830,6 +7073,9 @@
 		<meleedamage>2</meleedamage>
 		<cth_blades>2</cth_blades>	
 		<cth_vs_creatures>15</cth_vs_creatures>
+		<ap_forest>3</ap_forest>
+		<tracker_ability>20</tracker_ability>
+		<ambush_radius>10</ambush_radius>
   </BACKGROUND> 
   <BACKGROUND>
 		<uiIndex>314</uiIndex>
@@ -6849,6 +7095,9 @@
 		<hearing_night>2</hearing_night>
 		<hearing_day>2</hearing_day>
 		<spotter>30</spotter>
+		<tracker_ability>30</tracker_ability>
+		<ambush_radius>35</ambush_radius>
+		<croucheddefense>-5</croucheddefense>
   </BACKGROUND>
   <BACKGROUND>
    <uiIndex>315</uiIndex>
@@ -6929,6 +7178,7 @@
 		<dislikebackground>-274</dislikebackground>
 		<scrounging>1</scrounging>
 		<xenophobic>1</xenophobic>
+		<smoker>1</smoker>
 	</BACKGROUND>
 	<BACKGROUND>
 		<uiIndex>319</uiIndex>
@@ -7119,7 +7369,6 @@
 		<szDescription>Turning the urban environment into a jungle is a tough job, but &#10;somebody's gotta do it!</szDescription>
 		<leadership>-2</leadership>
 		<ap_urban>8</ap_urban>
-		<resistance_poison>15</resistance_poison>
 		<resistance_physical>5</resistance_physical>
 		<resistance_fear>10</resistance_fear>
 		<resistance_alcohol>10</resistance_alcohol>
@@ -7131,6 +7380,7 @@
 		<approach_threaten>9</approach_threaten>
 		<approach_recruit>-15</approach_recruit>
 		<druguse>1</druguse>
+		<resistance_disease>15</resistance_disease>
 	</BACKGROUND>
 	<BACKGROUND>
 		<uiIndex>326</uiIndex>
@@ -7419,7 +7669,6 @@
 		<travel_foot>2</travel_foot>
 		<travel_car>8</travel_car>
 		<ap_inventory>10</ap_inventory>
-		<resistance_poison>15</resistance_poison>
 		<resistance_physical>5</resistance_physical>
 		<resistance_fear>10</resistance_fear>
 		<resistance_alcohol>20</resistance_alcohol>
@@ -7432,6 +7681,7 @@
 		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<resistance_disease>15</resistance_disease>
 	</BACKGROUND>
 	<!-- Disco -->
 	<BACKGROUND>
@@ -7479,11 +7729,13 @@
 		<leadership>3</leadership>
 		<capitulation>25</capitulation>
 		<druguse>1</druguse>
-		<drugitem>2801</drugitem>
 		<administration_assignment>100</administration_assignment>
 		<smoker>2</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<drugitems>
+			<drugitem>2801</drugitem>
+		</drugitems>
 	</BACKGROUND>
 	<!-- Exec -->
 	<BACKGROUND>
@@ -7509,12 +7761,14 @@
 		<travel_foot>5</travel_foot>
 		<increased_maxcth>3</increased_maxcth>
 		<druguse>1</druguse>
-		<drugitem>2801</drugitem>
 		<ap_forest>3</ap_forest>
 		<ap_plains>3</ap_plains>
 		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>
+		<drugitems>
+			<drugitem>2801</drugitem>
+		</drugitems>
 	</BACKGROUND>
 	<!-- VV -->
 	<BACKGROUND>
@@ -7605,6 +7859,443 @@
 		<ap_plains>3</ap_plains>
 		<disease_diagnose>5</disease_diagnose>
 		<snake_defense>20</snake_defense>
+		<smoker>1</smoker>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>344</uiIndex>
+		<szName>Rebel Lieutenant</szName>
+		<szShortName>Arulcan Rebel</szShortName>
+		<szDescription>As Miguel's right hand man, Carlos keeps the other men in line.</szDescription>
+		<ap_swamp>2</ap_swamp>
+		<ap_urban>2</ap_urban>
+		<ap_forest>2</ap_forest>
+		<ap_tropical>2</ap_tropical>
+		<ap_mountain>2</ap_mountain>
+		<leadership>2</leadership>
+		<resistance_physical>5</resistance_physical>
+		<resistance_fear>7</resistance_fear>
+		<resistance_suppression>5</resistance_suppression>
+		<resistance_alcohol>6</resistance_alcohol>
+		<travel_foot>5</travel_foot>
+		<approach_threaten>10</approach_threaten>
+		<level_underground>1</level_underground>
+		<smoker>1</smoker>
+		<croucheddefense>-5</croucheddefense>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>345</uiIndex>
+		<szName>Rebel Medic</szName>
+		<szShortName>Arulcan Rebel</szShortName>
+		<szDescription>Aid worker turned rebel, Ira does what she can to keep the rebels alive.</szDescription>
+		<ap_swamp>1</ap_swamp>
+		<ap_urban>1</ap_urban>
+		<ap_forest>1</ap_forest>
+		<ap_tropical>1</ap_tropical>
+		<ap_mountain>1</ap_mountain>
+		<medical>2</medical>
+		<resistance_physical>2</resistance_physical>
+		<resistance_fear>2</resistance_fear>
+		<resistance_suppression>2</resistance_suppression>
+		<travel_foot>5</travel_foot>
+		<speed_bandaging>9</speed_bandaging>
+		<food>-10</food>
+		<approach_friendly>5</approach_friendly>
+		<spotter>9</spotter>
+		<disease_diagnose>25</disease_diagnose>
+		<disease_treatment>20</disease_treatment>
+		<smoker>2</smoker>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>346</uiIndex>
+		<szName>Rebel Soldier</szName>
+		<szShortName>Arulcan Rebel</szShortName>
+		<szDescription>One might mistake him for a simpleton, but being alive after all&#10;these years proves Dimitri is made of sterner stuff.</szDescription>
+		<ap_swamp>2</ap_swamp>
+		<ap_urban>2</ap_urban>
+		<ap_forest>2</ap_forest>
+		<ap_tropical>2</ap_tropical>
+		<ap_mountain>2</ap_mountain>
+		<dexterity>2</dexterity>
+		<resistance_physical>3</resistance_physical>
+		<resistance_fear>6</resistance_fear>
+		<resistance_suppression>3</resistance_suppression>
+		<travel_foot>5</travel_foot>
+		<cth_blades>3</cth_blades>
+		<food>-10</food>
+		<croucheddefense>-3</croucheddefense>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>347</uiIndex>
+		<szName>IRA Bomb Expert</szName>
+		<szShortName>IRA Bomb Expert</szShortName>
+		<szDescription>Once a bomb-maker for the IRA, Devin moved his business abroad after&#10;the Good Friday Agreement ended the hostilities in his homeland.</szDescription>
+		<explosives>5</explosives>
+		<breachingcharge>30</breachingcharge>
+		<traplevel>1</traplevel>
+		<resistance_fear>5</resistance_fear>
+		<resistance_suppression>5</resistance_suppression>
+		<resistance_alcohol>5</resistance_alcohol>
+		<insurance>60</insurance>
+		<stealth>4</stealth>
+		<smoker>1</smoker>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>348</uiIndex>
+		<szName>Metaviran Native</szName>
+		<szShortName>Metaviran Native</szShortName>
+		<szDescription>The indigenous people of Metavira have adjusted to the island's&#10;hostile jungle. After the liberation, some joined the foreigners&#10;and sought their fortunes elsewhere.</szDescription>
+		<ap_polar>-5</ap_polar>
+		<ap_desert>-3</ap_desert>
+		<ap_urban>-3</ap_urban>
+		<ap_river>3</ap_river>
+		<ap_coastal>3</ap_coastal>
+		<ap_swamp>3</ap_swamp>
+		<ap_tropical>3</ap_tropical>
+		<ap_swimming>-10</ap_swimming>
+		<speed_run>6</speed_run>
+		<meleedamage>3</meleedamage>
+		<cth_blades>3</cth_blades>
+		<stealth>5</stealth>
+		<travel_boat>5</travel_boat>
+		<resistance_physical>3</resistance_physical>
+		<resistance_fear>3</resistance_fear>
+		<resistance_disease>17</resistance_disease>
+		<drink_energyregen>25</drink_energyregen>
+		<camo>5</camo>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>349</uiIndex>
+		<szName>Arulcan Doctor</szName>
+		<szShortName>Arulcan Doctor</szShortName>
+		<szDescription>Frustrated by the anguish and misery he saw day after day, Vince decided&#10;that it might be time for a more active resistance against the Queen.</szDescription>
+		<medical>4</medical>
+		<ap_fortify>10</ap_fortify>
+		<ap_artillery>10</ap_artillery>
+		<ap_inventory>-5</ap_inventory>
+		<ap_airdrop>-5</ap_airdrop>
+		<resistance_disease>5</resistance_disease>
+		<resistance_fear>5</resistance_fear>
+		<speed_bandaging>20</speed_bandaging>
+		<betterprices>3</betterprices>
+		<approach_friendly>10</approach_friendly>
+		<smoker>2</smoker>
+		<disease_diagnose>46</disease_diagnose>           
+		<disease_treatment>44</disease_treatment>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>350</uiIndex>
+		<szName>Vice President of Wrecking</szName>
+		<szShortName>Crazy Wrecker</szShortName>
+		<szDescription>Not entirely sane, not entirely crazy, not entirely anything,&#10;Maddog's life is at a crossroads.</szDescription>
+		<stealth>-5</stealth>
+		<ap_fortify>-5</ap_fortify>
+		<travel_car>5</travel_car>
+		<meleedamage>4</meleedamage>
+		<resistance_physical>5</resistance_physical>
+		<resistance_fear>12</resistance_fear>
+		<resistance_suppression>5</resistance_suppression>
+		<resistance_alcohol>8</resistance_alcohol>
+		<capitulation>-15</capitulation>
+		<speed_run>5</speed_run>
+		<carrystrength>5</carrystrength> 
+		<drink_energyregen>20</drink_energyregen>
+		<scrounging>1</scrounging>
+		<cth_vs_creatures>10</cth_vs_creatures>
+		<smoker>1</smoker>
+		<druguse>1</druguse>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>351</uiIndex>
+		<szName>Doctor</szName>
+		<szShortName>Doctor</szShortName>
+		<szDescription>A leader of nurses, aides, and candy-stripers - oh, and healer of mercenaries.</szDescription>
+		<wisdom>2</wisdom>
+		<dexterity>5</dexterity>
+		<medical>10</medical>
+		<ap_fortify>10</ap_fortify>
+		<ap_artillery>10</ap_artillery>
+		<ap_inventory>-5</ap_inventory>
+		<ap_airdrop>-5</ap_airdrop>
+		<ap_assault>-5</ap_assault>
+		<resistance_disease>5</resistance_disease>
+		<resistance_fear>5</resistance_fear>
+		<speed_bandaging>20</speed_bandaging>
+		<approach_friendly>10</approach_friendly>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>352</uiIndex>
+		<szName>Priest</szName>
+		<szShortName>Priest</szShortName>
+		<szDescription>Many devout believers are surprisingly violent and&#10;zealous if pushed into the right (or wrong) direction.</szDescription>
+		<ap_artillery>10</ap_artillery>
+		<ap_airdrop>-5</ap_airdrop>
+		<ap_assault>-5</ap_assault>
+		<resistance_fear>10</resistance_fear>
+		<resistance_suppression>10</resistance_suppression>
+		<resistance_physical>5</resistance_physical>
+		<resistance_alcohol>10</resistance_alcohol>
+		<interrogation>10</interrogation>
+		<capitulation>10</capitulation>
+		<meleedamage>-5</meleedamage>
+		<cth_blades>-5</cth_blades>
+		<betterprices_guns>-5</betterprices_guns>
+		<betterprices>10</betterprices>
+		<scrounging>1</scrounging>
+		<druguse>1</druguse>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>353</uiIndex>
+		<szName>Joey's Mom</szName>
+		<szShortName>Joey's Mom</szShortName>
+		<szDescription>Totally clueless... about her son.</szDescription>
+		<ap_fortify>10</ap_fortify>
+		<ap_artillery>10</ap_artillery>
+		<ap_airdrop>-10</ap_airdrop>
+		<ap_assault>-10</ap_assault>
+		<hearing_night>1</hearing_night> 
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>354</uiIndex>
+		<szName>Terrorist Poisoner</szName>
+		<szShortName>Terrorist Poisoner</szShortName>
+		<szDescription>Wanted by Interpol, terrorists know how to live undercover unnoticed.</szDescription>
+		<stealth>5</stealth>
+		<ap_inventory>-10</ap_inventory>
+		<resistance_disease>10</resistance_disease>
+		<resistance_fear>10</resistance_fear>
+		<resistance_alcohol>10</resistance_alcohol>
+		<scrounging>1</scrounging> 
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>355</uiIndex>
+		<szName>Trophy Wife</szName>
+		<szShortName>Trophy Wife</szShortName>
+		<szDescription>It's okay to be a trophy wife, but it's much less okay to be a rich asshole.</szDescription>
+		<ap_airdrop>-5</ap_airdrop>
+		<ap_assault>-5</ap_assault>
+		<capitulation>5</capitulation>
+		<betterprices>20</betterprices>
+		<xenophobic>1</xenophobic> 
+		<spotter>-15</spotter>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>356</uiIndex>
+		<szName>Scientist</szName>
+		<szShortName>Scientist</szShortName>
+		<szDescription>A single-minded scientist working for the Queen...</szDescription>
+		<ap_fortify>10</ap_fortify>
+		<ap_artillery>10</ap_artillery>
+		<ap_airdrop>-6</ap_airdrop>
+		<ap_assault>-6</ap_assault>
+		<resistance_fear>-5</resistance_fear>
+		<resistance_suppression>-15</resistance_suppression>
+		<speed_run>-5</speed_run>
+		<insurance>25</insurance>
+		<spotter>-10</spotter>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>357</uiIndex>
+		<szName>Twit</szName>
+		<szShortName>Twit</szShortName>
+		<szDescription>Married to The Warden, two-faced, cowardly, unfaithful to the&#10;point of facilitating murder.</szDescription>
+		<ap_fortify>10</ap_fortify>
+		<ap_artillery>10</ap_artillery>
+		<ap_airdrop>-9</ap_airdrop>
+		<ap_assault>-5</ap_assault>
+		<resistance_fear>-10</resistance_fear>
+		<resistance_suppression>-10</resistance_suppression>
+		<resistance_physical>-10</resistance_physical>
+		<capitulation>-10</capitulation>
+		<spotter>-10</spotter>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>358</uiIndex>
+		<szName>Factory Owner</szName>
+		<szShortName>Factory Owner</szShortName>
+		<szDescription>A personal friend of Deidranna and a ruthless exploiter. How did you manage to recruit her?</szDescription>
+		<ap_fortify>10</ap_fortify>
+		<ap_artillery>10</ap_artillery>
+		<ap_airdrop>-6</ap_airdrop>
+		<ap_assault>-5</ap_assault>
+		<resistance_fear>5</resistance_fear>
+		<scrounging>1</scrounging>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>359</uiIndex>
+		<szName>Kingpin's Hitman</szName>
+		<szShortName>Kingpin's Hitman</szShortName>
+		<szDescription>One of the many hitmen on Kingpin's payroll. They're very used to&#10;killing people and dangerous even when pitted against trained soldiers.</szDescription>
+		<marksmanship>3</marksmanship>
+		<stealth>5</stealth>
+		<ap_urban>3</ap_urban>
+		<ap_assault>5</ap_assault>
+		<ap_inventory>-3</ap_inventory>
+		<resistance_fear>10</resistance_fear>
+		<resistance_suppression>5</resistance_suppression>
+		<resistance_physical>5</resistance_physical>
+		<increased_maxcth>3</increased_maxcth>
+		<cth_blades>3</cth_blades>
+		<interrogation>10</interrogation>
+		<capitulation>10</capitulation>
+		<insurance>20</insurance>
+		<spotter>5</spotter>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>360</uiIndex>
+		<szName>Kingpin's Hitman</szName>
+		<szShortName>Kingpin's Hitman</szShortName>
+		<szDescription>One of the many hitmen on Kingpin's payroll. They're very used to&#10;killing people and dangerous even when pitted against trained soldiers.</szDescription>
+		<stealth>5</stealth>
+		<ap_urban>3</ap_urban>
+		<ap_assault>5</ap_assault>
+		<ap_inventory>-3</ap_inventory>
+		<resistance_fear>10</resistance_fear>
+		<resistance_suppression>5</resistance_suppression>
+		<resistance_physical>5</resistance_physical>
+		<increased_maxcth>3</increased_maxcth>
+		<cth_blades>3</cth_blades>
+		<interrogation>10</interrogation>
+		<capitulation>10</capitulation>
+		<insurance>20</insurance>
+		<spotter>5</spotter>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>361</uiIndex>
+		<szName>Kingpin's Hitman</szName>
+		<szShortName>Kingpin's Hitman</szShortName>
+		<szDescription>One of the many hitmen on Kingpin's payroll. They're very used to&#10;killing people and dangerous even when pitted against trained soldiers.</szDescription>
+		<stealth>5</stealth>
+		<ap_urban>3</ap_urban>
+		<ap_assault>5</ap_assault>
+		<ap_inventory>-3</ap_inventory>
+		<resistance_fear>10</resistance_fear>
+		<resistance_suppression>5</resistance_suppression>
+		<resistance_physical>5</resistance_physical>
+		<increased_maxcth>3</increased_maxcth>
+		<cth_blades>3</cth_blades>
+		<interrogation>10</interrogation>
+		<capitulation>10</capitulation>
+		<insurance>20</insurance>
+		<spotter>5</spotter>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>362</uiIndex>
+		<szName>Shopkeeper</szName>
+		<szShortName>Shopkeeper</szShortName>
+		<szDescription>For many people, their trade IS trade.</szDescription>
+		<ap_polar>-2</ap_polar>
+		<ap_desert>-2</ap_desert>
+		<ap_swamp>-2</ap_swamp>
+		<ap_urban>3</ap_urban>
+		<ap_river>-2</ap_river>
+		<ap_tropical>-2</ap_tropical>
+		<ap_mountain>-2</ap_mountain>
+		<ap_fortify>10</ap_fortify>
+		<ap_artillery>10</ap_artillery>
+		<ap_airdrop>-5</ap_airdrop>
+		<ap_assault>-5</ap_assault>
+		<betterprices_guns>5</betterprices_guns>
+		<betterprices>15</betterprices>
+		<approach_recruit>5</approach_recruit>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>363</uiIndex>
+		<szName>Redneck</szName>
+		<szShortName>Redneck</szShortName>
+		<szDescription>When the Confederacy lost the war, these folks moved further south...&#10;and they are still fighting... everybody.</szDescription>
+		<ap_urban>-5</ap_urban>
+		<ap_swamp>5</ap_swamp>
+		<ap_river>5</ap_river>
+		<ap_tropical>5</ap_tropical>
+		<ap_fortify>-3</ap_fortify>
+		<meleedamage>5</meleedamage>
+		<speed_run>5</speed_run>
+		<approach_recruit>-7</approach_recruit>
+		<carrystrength>10</carrystrength>
+		<resistance_fear>7</resistance_fear>
+		<resistance_physical>7</resistance_physical>
+		<resistance_alcohol>10</resistance_alcohol>
+		<drink_energyregen>20</drink_energyregen>
+		<druguse>1</druguse>
+		<scrounging>1</scrounging>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>364</uiIndex>
+		<szName>Studies and Observations Group</szName>
+		<szShortName>SOG</szShortName>
+		<szDescription>The Studies and Observations Group was a classified special&#10;forces unit conducting unconventional warfare in Vietnam.&#10;That Spooky is still in the game after all these years says&#10;a lot about him.</szDescription>
+		<ap_swamp>6</ap_swamp>
+		<ap_tropical>7</ap_tropical>
+		<marksmanship>2</marksmanship>
+		<resistance_physical>5</resistance_physical>
+		<resistance_fear>13</resistance_fear>
+		<resistance_suppression>7</resistance_suppression>
+		<meleedamage>3</meleedamage>
+		<cth_blades>7</cth_blades>		
+		<camo>18</camo>
+		<stealth>12</stealth>
+		<ambush_radius>30</ambush_radius>
+		<traplevel>1</traplevel>
+		<spotter>15</spotter>
+		<smoker>1</smoker>
+		<croucheddefense>-9</croucheddefense>
+		<no_male>1</no_male>
+		<no_female>1</no_female>
+	</BACKGROUND>
+	<BACKGROUND>
+		<uiIndex>365</uiIndex>
+		<szName>Split Personality</szName>
+		<szShortName>Split Personality</szShortName>
+		<szDescription>Since contracting PTSD, Buns involuntarily switches to a second personality&#10;under high stress. Her alternate persona is highly aggressive.</szDescription>
+		<ap_assault>6</ap_assault>
+		<resistance_fear>12</resistance_fear>
+		<resistance_physical>5</resistance_physical>
+		<interrogation>20</interrogation>
+		<cth_blades>10</cth_blades>
+		<stealth>5</stealth>
+		<fortify_assignment>-25</fortify_assignment>
 		<smoker>1</smoker>
 		<no_male>1</no_male>
 		<no_female>1</no_female>

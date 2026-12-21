@@ -167,112 +167,112 @@
 	</INVENTORY>	
 	<INVENTORY>
 		<uiIndex>33</uiIndex>
-		<sItemIndex>1698</sItemIndex>
-		<ubOptimalNumber>1</ubOptimalNumber>
-	</INVENTORY>
-	<INVENTORY>
-		<uiIndex>34</uiIndex>
 		<sItemIndex>1625</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>54</uiIndex>	<!-- VR: was 35, which the Poly Pants (2525) further down also use, so their record replaced this one -->
+		<uiIndex>53</uiIndex>	<!-- VR: was 35, which the Poly Pants (2525) further down also use, so their record replaced this one -->
 		<sItemIndex>2879</sItemIndex>
 		<ubOptimalNumber>3</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>36</uiIndex>
+		<uiIndex>35</uiIndex>
 		<sItemIndex>2881</sItemIndex>
 		<ubOptimalNumber>3</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>35</uiIndex>
+		<uiIndex>34</uiIndex>
 		<sItemIndex>2525</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>37</uiIndex>
+		<uiIndex>36</uiIndex>
 		<sItemIndex>2528</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>38</uiIndex>
+		<uiIndex>37</uiIndex>
 		<sItemIndex>2880</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>39</uiIndex>
+		<uiIndex>38</uiIndex>
 		<sItemIndex>2862</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>40</uiIndex>
+		<uiIndex>39</uiIndex>
 		<sItemIndex>2876</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>41</uiIndex>
+		<uiIndex>40</uiIndex>
 		<sItemIndex>2861</sItemIndex>
 		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>42</uiIndex>
+		<uiIndex>41</uiIndex>
 		<sItemIndex>2825</sItemIndex>
 		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>43</uiIndex>
+		<uiIndex>42</uiIndex>
 		<sItemIndex>2824</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>44</uiIndex>
+		<uiIndex>43</uiIndex>
 		<sItemIndex>2819</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>45</uiIndex>
+		<uiIndex>44</uiIndex>
 		<sItemIndex>3013</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 	<INVENTORY>
-		<uiIndex>46</uiIndex>
+		<uiIndex>45</uiIndex>
 		<sItemIndex>2531</sItemIndex>
 		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 		<INVENTORY>
-		<uiIndex>47</uiIndex>
+		<uiIndex>46</uiIndex>
 		<sItemIndex>199</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 		<INVENTORY>
-		<uiIndex>48</uiIndex>
+		<uiIndex>47</uiIndex>
 		<sItemIndex>949</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 		<INVENTORY>
-		<uiIndex>49</uiIndex>
+		<uiIndex>48</uiIndex>
 		<sItemIndex>2501</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 		<INVENTORY>
-		<uiIndex>50</uiIndex>
+		<uiIndex>49</uiIndex>
 		<sItemIndex>1576</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 		<INVENTORY>
-		<uiIndex>51</uiIndex>
+		<uiIndex>50</uiIndex>
 		<sItemIndex>223</sItemIndex>
 		<ubOptimalNumber>0</ubOptimalNumber>
 	</INVENTORY>
 		<INVENTORY>
-		<uiIndex>52</uiIndex>
+		<uiIndex>51</uiIndex>
 		<sItemIndex>998</sItemIndex>
 		<ubOptimalNumber>1</ubOptimalNumber>
 	</INVENTORY>
 		<INVENTORY>
-		<uiIndex>53</uiIndex>
+		<uiIndex>52</uiIndex>
 		<sItemIndex>1637</sItemIndex>
+		<ubOptimalNumber>2</ubOptimalNumber>
+	</INVENTORY>
+	<INVENTORY>
+		<uiIndex>54</uiIndex>
+		<sItemIndex>1751</sItemIndex>
 		<ubOptimalNumber>2</ubOptimalNumber>
 	</INVENTORY>
 </INVENTORYLIST>

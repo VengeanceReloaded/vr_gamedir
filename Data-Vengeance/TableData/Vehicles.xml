@@ -1086,17 +1086,17 @@ VehicleArmourType:  uiIndex from TableData\Items.xml
 	</VEHICLE>
 	<VEHICLE>
 		<uiIndex>71</uiIndex>
-		<Name>None</Name>
-		<LongName></LongName>
-		<ShortName></ShortName>
-		<MvtTypes>0</MvtTypes>
+		<Name>Combat Jeep</Name>	
+		<LongName>Combat Jeep</LongName>
+		<ShortName>Jeep</ShortName>	
+		<MvtTypes>2</MvtTypes>
 		<StiFaceIcon></StiFaceIcon>
-		<SeatingCapacities>6</SeatingCapacities>
+		<SeatingCapacities>0</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
 		<VehicleArmourType>164</VehicleArmourType>
-		<Neutral>1</Neutral>
 		<VehicleEnabled>0</VehicleEnabled>
+		<Neutral>0</Neutral>
 		<Pilot>-1</Pilot>
 	</VEHICLE>
 	<VEHICLE>
@@ -2422,18 +2422,89 @@ VehicleArmourType:  uiIndex from TableData\Items.xml
 	<!-- Hummer -->
 	<VEHICLE>
 		<uiIndex>160</uiIndex>
-		<Name>Truck</Name>
-		<LongName>Truck</LongName>
-		<ShortName>Truck</ShortName>
-		<MvtTypes>2</MvtTypes>
+		<Name>Hummer</Name>
+		<LongName>Hummer</LongName>
+		<ShortName>Hummer</ShortName>
+		<MvtTypes>1</MvtTypes>
 		<StiFaceIcon>INTERFACE\Hummer.sti</StiFaceIcon>
-		<SeatingCapacities>8</SeatingCapacities>
+		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
 		<VehicleArmourType>167</VehicleArmourType>
 		<VehicleEnabled>1</VehicleEnabled>
 		<Neutral>1</Neutral>
 		<Pilot>-1</Pilot>
+		<SEAT>
+			<SeatIndex>0</SeatIndex>
+			<SeatName>Driver</SeatName>
+			<Driver>1</Driver>
+			<Rotation>0</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>1</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>1</SeatIndex>
+			<SeatName>Riding Shotgun</SeatName>		
+			<Rotation>1</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>1</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>2</SeatIndex>
+			<SeatName>Left Back Seat</SeatName>
+			<Rotation>7</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>3</SeatIndex>
+			<SeatName>Right Back Seat</SeatName>		
+			<Rotation>1</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>4</SeatIndex>
+			<SeatName>Interior #1</SeatName>
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>5</SeatIndex>
+			<SeatName>Interior #2</SeatName>		
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>6</SeatIndex>
+			<SeatName>Interior #3</SeatName>
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>7</SeatIndex>
+			<SeatName>Interior #4</SeatName>		
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>8</SeatIndex>
+			<SeatName>Interior #3</SeatName>
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>9</SeatIndex>
+			<SeatName>Interior #4</SeatName>		
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
 	</VEHICLE>
 	<!-- El Dorado -->
 	<VEHICLE>
@@ -2450,22 +2521,176 @@ VehicleArmourType:  uiIndex from TableData\Items.xml
 		<VehicleEnabled>1</VehicleEnabled>
 		<Neutral>1</Neutral>
 		<Pilot>-1</Pilot>
+		<SEAT>
+			<SeatIndex>0</SeatIndex>
+			<SeatName>Driver</SeatName>
+			<Driver>1</Driver>
+			<Rotation>0</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>1</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>1</SeatIndex>
+			<SeatName>Riding Shotgun</SeatName>
+			<Rotation>1</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>1</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>2</SeatIndex>
+			<SeatName>Left Back Seat</SeatName>
+			<Rotation>7</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>3</SeatIndex>
+			<SeatName>Right Back Seat</SeatName>
+			<Rotation>1</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>4</SeatIndex>
+			<SeatName>Middle Back Seat</SeatName>
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>5</SeatIndex>
+			<SeatName>Trunk</SeatName>
+			<Rotation>0</Rotation>
+			<Hidden>1</Hidden>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+			<Compartment>1</Compartment>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>6</SeatIndex>
+			<SeatName>Trunk #2</SeatName>
+			<Rotation>0</Rotation>
+			<Hidden>1</Hidden>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+			<Compartment>1</Compartment>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>7</SeatIndex>
+			<SeatName>Trunk #3</SeatName>
+			<Rotation>0</Rotation>
+			<Hidden>1</Hidden>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+			<Compartment>1</Compartment>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>8</SeatIndex>
+			<SeatName>Trunk #4</SeatName>
+			<Rotation>0</Rotation>
+			<Hidden>1</Hidden>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+			<Compartment>1</Compartment>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>9</SeatIndex>
+			<SeatName>Trunk #5</SeatName>
+			<Rotation>0</Rotation>
+			<Hidden>1</Hidden>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+			<Compartment>1</Compartment>
+		</SEAT>
 	</VEHICLE>
 	<!-- Ice cream truck -->
 	<VEHICLE>
 		<uiIndex>162</uiIndex>
-		<Name>Jeep</Name>	
-		<LongName>Military Jeep</LongName>
-		<ShortName>Jeep</ShortName>		
-		<MvtTypes>2</MvtTypes>
+		<Name>Truck</Name>	
+		<LongName>Ice cream truck</LongName>
+		<ShortName>Truck</ShortName>		
+		<MvtTypes>1</MvtTypes>
 		<StiFaceIcon>INTERFACE\ice Cream Truck.sti</StiFaceIcon>
-		<SeatingCapacities>4</SeatingCapacities>
+		<SeatingCapacities>6</SeatingCapacities>
 		<EnterVehicleSndID>85</EnterVehicleSndID>
 		<MoveVehicleSndID>82</MoveVehicleSndID>
 		<VehicleArmourType>164</VehicleArmourType>
 		<VehicleEnabled>1</VehicleEnabled>
 		<Neutral>1</Neutral>
 		<Pilot>-1</Pilot>
+		<SEAT>
+			<SeatIndex>0</SeatIndex>
+			<SeatName>Driver</SeatName>
+			<Driver>1</Driver>
+			<Rotation>0</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>1</OffsetY>
+			<Compartment>1</Compartment>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>1</SeatIndex>
+			<SeatName>Riding Shotgun</SeatName>		
+			<Rotation>1</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>1</OffsetY>
+			<Compartment>1</Compartment>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>2</SeatIndex>
+			<SeatName>Serving Hatch #1</SeatName>
+			<Rotation>6</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>3</SeatIndex>
+			<SeatName>Serving Hatch #2</SeatName>
+			<Rotation>6</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>4</SeatIndex>
+			<SeatName>Cargo #1</SeatName>
+			<Hidden>1</Hidden>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>5</SeatIndex>
+			<SeatName>Cargo #2</SeatName>
+			<Hidden>1</Hidden>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>6</SeatIndex>
+			<SeatName>Cargo #3</SeatName>
+			<Hidden>1</Hidden>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>7</SeatIndex>
+			<SeatName>Cargo #4</SeatName>
+			<Hidden>1</Hidden>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>8</SeatIndex>
+			<SeatName>Cargo #5</SeatName>
+			<Hidden>1</Hidden>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>9</SeatIndex>
+			<SeatName>Cargo #6</SeatName>
+			<Hidden>1</Hidden>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
 	</VEHICLE>
 	<!-- Add only one helicopter -->
 	<!-- Helicopter -->
@@ -3025,6 +3250,77 @@ VehicleArmourType:  uiIndex from TableData\Items.xml
 		<Neutral>1</Neutral>
 		<VehicleEnabled>1</VehicleEnabled>
 		<Pilot>-1</Pilot>
+		<SEAT>
+			<SeatIndex>0</SeatIndex>
+			<SeatName>Driver</SeatName>
+			<Driver>1</Driver>
+			<Rotation>0</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>1</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>1</SeatIndex>
+			<SeatName>Riding Shotgun</SeatName>
+			<Rotation>1</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>1</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>2</SeatIndex>
+			<SeatName>Left Back Seat</SeatName>
+			<Rotation>7</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>3</SeatIndex>
+			<SeatName>Right Back Seat</SeatName>
+			<Rotation>1</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>4</SeatIndex>
+			<SeatName>Interior #1</SeatName>
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>5</SeatIndex>
+			<SeatName>Interior #2</SeatName>
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>6</SeatIndex>
+			<SeatName>Interior #3</SeatName>
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>7</SeatIndex>
+			<SeatName>Interior #4</SeatName>
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>8</SeatIndex>
+			<SeatName>Interior #3</SeatName>
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>9</SeatIndex>
+			<SeatName>Interior #4</SeatName>
+			<Rotation>0</Rotation>
+			<BlockedView>1</BlockedView>
+			<BlockedShots>1</BlockedShots>
+		</SEAT>
 	</VEHICLE>
 	<VEHICLE>
 		<uiIndex>200</uiIndex>
@@ -3850,5 +4146,123 @@ VehicleArmourType:  uiIndex from TableData\Items.xml
 		<Neutral>1</Neutral>
 		<VehicleEnabled>0</VehicleEnabled>
 		<Pilot>-1</Pilot>
+	</VEHICLE>
+	<VEHICLE>
+		<uiIndex>660</uiIndex>
+		<Name>Truck</Name>
+		<LongName>Truck</LongName>
+		<ShortName>Truck</ShortName>
+		<MvtTypes>2</MvtTypes>
+		<StiFaceIcon>INTERFACE\Hummer.sti</StiFaceIcon>
+		<SeatingCapacities>8</SeatingCapacities>
+		<EnterVehicleSndID>85</EnterVehicleSndID>
+		<MoveVehicleSndID>82</MoveVehicleSndID>
+		<VehicleArmourType>167</VehicleArmourType>
+		<VehicleEnabled>1</VehicleEnabled>
+		<Neutral>1</Neutral>
+		<Pilot>-1</Pilot>
+		<SEAT>
+			<SeatIndex>0</SeatIndex>
+			<SeatName>Driver</SeatName>
+			<Driver>1</Driver>
+			<Rotation>0</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>1</OffsetY>
+			<Compartment>1</Compartment>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>1</SeatIndex>
+			<SeatName>Riding Shotgun</SeatName>
+			<Rotation>1</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>1</OffsetY>
+			<Compartment>1</Compartment>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>2</SeatIndex>
+			<SeatName>Left Bed Side #1</SeatName>
+			<Rotation>6</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>3</SeatIndex>
+			<SeatName>Left Bed Side #2</SeatName>
+			<Rotation>6</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>4</SeatIndex>
+			<SeatName>Right Bed Side #1</SeatName>
+			<Rotation>2</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>5</SeatIndex>
+			<SeatName>Right Bed Side #2</SeatName>
+			<Rotation>2</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>6</SeatIndex>
+			<SeatName>Tailgate #1</SeatName>
+			<Rotation>4</Rotation>
+			<OffsetX>0</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>7</SeatIndex>
+			<SeatName>Tailgate #2</SeatName>
+			<Rotation>4</Rotation>
+			<OffsetX>0</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+	</VEHICLE>
+	<VEHICLE>
+		<uiIndex>662</uiIndex>
+		<Name>Jeep</Name>	
+		<LongName>Military Jeep</LongName>
+		<ShortName>Jeep</ShortName>		
+		<MvtTypes>2</MvtTypes>
+		<StiFaceIcon>INTERFACE\ice Cream Truck.sti</StiFaceIcon>
+		<SeatingCapacities>4</SeatingCapacities>
+		<EnterVehicleSndID>85</EnterVehicleSndID>
+		<MoveVehicleSndID>82</MoveVehicleSndID>
+		<VehicleArmourType>164</VehicleArmourType>
+		<VehicleEnabled>1</VehicleEnabled>
+		<Neutral>1</Neutral>
+		<Pilot>-1</Pilot>
+		<SEAT>
+			<SeatIndex>0</SeatIndex>
+			<SeatName>Driver</SeatName>
+			<Driver>1</Driver>
+			<Rotation>0</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>1</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>1</SeatIndex>
+			<SeatName>Riding Shotgun</SeatName>
+			<Rotation>1</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>1</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>2</SeatIndex>
+			<SeatName>Left Back Seat</SeatName>
+			<Rotation>7</Rotation>
+			<OffsetX>-1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
+		<SEAT>
+			<SeatIndex>3</SeatIndex>
+			<SeatName>Right Back Seat</SeatName>
+			<Rotation>1</Rotation>
+			<OffsetX>1</OffsetX>
+			<OffsetY>0</OffsetY>
+		</SEAT>
 	</VEHICLE>
 </VEHICLES>

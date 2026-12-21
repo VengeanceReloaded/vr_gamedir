@@ -103,7 +103,7 @@
 	<StartMercsAvailable>1</StartMercsAvailable>
 	<NewMercsAvailable>0</NewMercsAvailable>
 	<MercBioID>51</MercBioID>
-	<ProfilId>212</ProfilId>
+	<ProfilId>712</ProfilId>
 	<usMoneyPaid>0</usMoneyPaid>
 	<usDay>0</usDay>
   </MERC>
@@ -163,7 +163,7 @@
 	<StartMercsAvailable>1</StartMercsAvailable>
 	<NewMercsAvailable>0</NewMercsAvailable>
 	<MercBioID>44</MercBioID>
-	<ProfilId>208</ProfilId>
+	<ProfilId>708</ProfilId>
 	<usMoneyPaid>0</usMoneyPaid>
 	<usDay>0</usDay>
   </MERC>
@@ -391,7 +391,7 @@
 	<StartMercsAvailable>0</StartMercsAvailable>
 	<NewMercsAvailable>0</NewMercsAvailable>
 	<MercBioID>43</MercBioID>
-	<ProfilId>206</ProfilId>
+	<ProfilId>706</ProfilId>
 	<usMoneyPaid>500</usMoneyPaid>
 	<usDay>8</usDay>
   </MERC>
@@ -491,20 +491,6 @@
 	<usMoneyPaid>18000</usMoneyPaid>
 	<usDay>18</usDay>
   </MERC>
-<!--
-  <MERC>
-	<uiIndex>40</uiIndex>
-	<Name>Spooky</Name>
-	<Drunk>0</Drunk>
-	<uiAlternateIndex>-1</uiAlternateIndex>
-	<StartMercsAvailable>0</StartMercsAvailable>
-	<NewMercsAvailable>0</NewMercsAvailable>
-	<MercBioID>18</MercBioID>
-	<ProfilId>178</ProfilId>
-	<usMoneyPaid>20000</usMoneyPaid>
-	<usDay>30</usDay>
-  </MERC>
--->
    <MERC>
 	<uiIndex>41</uiIndex>
 	<Name>John</Name>
@@ -537,7 +523,7 @@
 	<StartMercsAvailable>0</StartMercsAvailable>
 	<NewMercsAvailable>0</NewMercsAvailable>
 	<MercBioID>45</MercBioID>
-	<ProfilId>209</ProfilId>
+	<ProfilId>709</ProfilId>
 	<usMoneyPaid>0</usMoneyPaid>
 	<usDay>0</usDay>
   </MERC>
@@ -549,7 +535,7 @@
 	<StartMercsAvailable>1</StartMercsAvailable>
 	<NewMercsAvailable>0</NewMercsAvailable>
 	<MercBioID>46</MercBioID>
-	<ProfilId>217</ProfilId>
+	<ProfilId>717</ProfilId>
 	<usMoneyPaid>0</usMoneyPaid>
 	<usDay>0</usDay>
   </MERC>
@@ -561,7 +547,7 @@
 	<StartMercsAvailable>1</StartMercsAvailable>
 	<NewMercsAvailable>0</NewMercsAvailable>
 	<MercBioID>47</MercBioID>
-	<ProfilId>218</ProfilId>
+	<ProfilId>718</ProfilId>
 	<usMoneyPaid>0</usMoneyPaid>
 	<usDay>0</usDay>
   </MERC>
@@ -573,7 +559,7 @@
 	<StartMercsAvailable>1</StartMercsAvailable>
 	<NewMercsAvailable>0</NewMercsAvailable>
 	<MercBioID>48</MercBioID>
-	<ProfilId>219</ProfilId>
+	<ProfilId>719</ProfilId>
 	<usMoneyPaid>0</usMoneyPaid>
 	<usDay>0</usDay>
   </MERC>
@@ -585,7 +571,7 @@
 	<StartMercsAvailable>1</StartMercsAvailable>
 	<NewMercsAvailable>0</NewMercsAvailable>
 	<MercBioID>49</MercBioID>
-	<ProfilId>214</ProfilId>
+	<ProfilId>714</ProfilId>
 	<usMoneyPaid>0</usMoneyPaid>
 	<usDay>0</usDay>
   </MERC>
@@ -597,7 +583,7 @@
 	<StartMercsAvailable>0</StartMercsAvailable>
 	<NewMercsAvailable>0</NewMercsAvailable>
 	<MercBioID>19</MercBioID>
-	<ProfilId>59</ProfilId>
+	<ProfilId>559</ProfilId>
 	<usMoneyPaid>-1</usMoneyPaid>
 	<usDay>-1</usDay>
   </MERC>
@@ -609,8 +595,32 @@
 	<StartMercsAvailable>0</StartMercsAvailable>
 	<NewMercsAvailable>0</NewMercsAvailable>
 	<MercBioID>50</MercBioID>
-	<ProfilId>58</ProfilId>
+	<ProfilId>558</ProfilId>
 	<usMoneyPaid>-1</usMoneyPaid>
 	<usDay>-1</usDay>
+  </MERC>
+  <MERC>
+	<uiIndex>50</uiIndex>
+	<Name>Bubba</Name>
+	<Drunk>0</Drunk>
+	<uiAlternateIndex>-1</uiAlternateIndex>
+	<StartMercsAvailable>1</StartMercsAvailable>
+	<NewMercsAvailable>0</NewMercsAvailable>
+	<MercBioID>10</MercBioID>
+	<ProfilId>50</ProfilId>
+	<usMoneyPaid>0</usMoneyPaid>
+	<usDay>0</usDay>
+  </MERC>
+  <MERC>
+	<uiIndex>51</uiIndex>
+	<Name>Spooky</Name>
+	<Drunk>0</Drunk>
+	<uiAlternateIndex>-1</uiAlternateIndex>
+	<StartMercsAvailable>0</StartMercsAvailable>
+	<NewMercsAvailable>0</NewMercsAvailable>
+	<MercBioID>18</MercBioID>
+	<ProfilId>178</ProfilId>
+	<usMoneyPaid>20000</usMoneyPaid>
+	<usDay>30</usDay>
   </MERC>
 </MERC_AVAILABLES>

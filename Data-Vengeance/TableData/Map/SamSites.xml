@@ -31,6 +31,8 @@ Fields index:
 
 There is air control table at the end on this file.
 The numbers indicate what sam site controls air space of sector.
+VR: Since 1.13's overlapping SAM cover (upstream 258e9c24a, 5 October 2016) a cell is the sum of a bit per site: 1, 2, 4, 8, 16 for sites 1 to 5.
+Sectors under two sites hold the sum.
 Zero (0) means neither of sams control this sector.
 
 NOTE: Rows 0 and 17, and also columns 0 and 17 CANNOT BE USED.
@@ -89,6 +91,7 @@ Others not.
 			<samGridNoA>11913</samGridNoA>
 			<samGridNoB>11912</samGridNoB>
 		</SAM>
+		<!-- VR: N16: the terminal is a tile of the tile pool (control.sti, pool type 404) in the north building, graphic 4 (2026-12-12) -->
 		<SAM>
 			<samIndex>5</samIndex>
 			<samSector>
@@ -96,9 +99,9 @@ Others not.
 				<y>14</y>
 			</samSector>
 			<samHidden>1</samHidden>
-			<samOrientation>3</samOrientation>
-			<samGridNoA>11913</samGridNoA>
-			<samGridNoB>11912</samGridNoB>
+			<samOrientation>4</samOrientation>
+			<samGridNoA>5984</samGridNoA>
+			<samGridNoB>5983</samGridNoB>
 		</SAM>
 	</SAMLIST>
 	<SAM_CONTROLLED_SECTORS>
@@ -107,20 +110,20 @@ Others not.
 		<MAP_ROW row="00"> 0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0 </MAP_ROW>
 		<MAP_ROW row="01"> 0  1  1  1  1  1  1  1  1  0  0  2  2  2  2  2  2  0 </MAP_ROW>
 		<MAP_ROW row="02"> 0  1  1  1  1  1  1  1  1  2  2  2  2  2  2  2  2  0 </MAP_ROW>
-		<MAP_ROW row="03"> 0  1  1  1  1  1  1  1  3  2  2  2  2  2  2  2  2  0 </MAP_ROW>
-		<MAP_ROW row="04"> 0  1  1  1  1  1  1  1  3  3  2  2  2  2  2  2  2  0 </MAP_ROW>
-		<MAP_ROW row="05"> 0  1  1  1  1  1  1  3  3  3  3  2  2  2  2  2  2  0 </MAP_ROW>
-		<MAP_ROW row="06"> 0  1  1  1  1  1  3  3  3  3  3  3  2  2  2  2  2  0 </MAP_ROW>
-		<MAP_ROW row="07"> 0  1  1  1  1  3  3  3  3  3  3  3  3  2  2  2  2  0 </MAP_ROW>
-		<MAP_ROW row="08"> 0  1  1  1  3  3  3  3  3  3  3  3  3  3  2  2  2  0 </MAP_ROW>
-		<MAP_ROW row="09"> 0  1  1  3  3  3  3  3  3  3  3  3  3  3  2  2  2  0 </MAP_ROW>
-		<MAP_ROW row="10"> 0  1  4  4  4  3  3  3  3  3  3  3  3  3  2  2  2  0 </MAP_ROW>
-		<MAP_ROW row="11"> 0  4  4  4  4  4  3  3  3  3  3  3  3  3  2  2  2  0 </MAP_ROW>
-		<MAP_ROW row="12"> 0  4  4  4  4  4  4  3  3  3  3  3  3  3  2  5  5  0 </MAP_ROW>
-		<MAP_ROW row="13"> 0  4  4  4  4  4  4  4  3  3  3  3  3  5  5  5  5  0 </MAP_ROW>
-		<MAP_ROW row="14"> 0  4  4  4  4  4  4  4  4  4  4  5  5  5  5  5  5  0 </MAP_ROW>
-		<MAP_ROW row="15"> 0  4  4  4  4  4  4  4  4  4  5  5  5  5  5  5  5  0 </MAP_ROW>
-		<MAP_ROW row="16"> 0  4  4  4  4  4  4  4  4  5  5  5  5  5  5  5  5  0 </MAP_ROW>
+		<MAP_ROW row="03"> 0  1  1  1  1  1  1  1  4  2  2  2  2  2  2  2  2  0 </MAP_ROW>
+		<MAP_ROW row="04"> 0  1  1  1  1  1  1  1  4  4  2  2  2  2  2  2  2  0 </MAP_ROW>
+		<MAP_ROW row="05"> 0  1  1  1  1  1  1  4  4  4  4  2  2  2  2  2  2  0 </MAP_ROW>
+		<MAP_ROW row="06"> 0  1  1  1  1  1  4  4  4  4  4  4  2  2  2  2  2  0 </MAP_ROW>
+		<MAP_ROW row="07"> 0  1  1  1  1  4  4  4  4  4  4  4  4  2  2  2  2  0 </MAP_ROW>
+		<MAP_ROW row="08"> 0  1  1  1  4  4  4  4  4  4  4  4  4  4  2  2  2  0 </MAP_ROW>
+		<MAP_ROW row="09"> 0  1  1  4  4  4  4  4  4  4  4  4  4  4  2  2  2  0 </MAP_ROW>
+		<MAP_ROW row="10"> 0  1  8  8  8  4  4  4  4  4  4  4  4  4  2  2  2  0 </MAP_ROW>
+		<MAP_ROW row="11"> 0  8  8  8  8  8  4  4  4  4  4  4  4  4  2  2  2  0 </MAP_ROW>
+		<MAP_ROW row="12"> 0  8  8  8  8  8  8  4  4  4  4  4  4  4  2  16 16 0 </MAP_ROW>
+		<MAP_ROW row="13"> 0  8  8  8  8  8  8  8  4  4  4  4  4  16 16 16 16 0 </MAP_ROW>
+		<MAP_ROW row="14"> 0  8  8  8  8  8  8  8  8  8  8  16 16 16 16 16 16 0 </MAP_ROW>
+		<MAP_ROW row="15"> 0  8  8  8  8  8  8  8  8  8  16 16 16 16 16 16 16 0 </MAP_ROW>
+		<MAP_ROW row="16"> 0  8  8  8  8  8  8  8  8  16 16 16 16 16 16 16 16 0 </MAP_ROW>
 		<MAP_ROW row="17"> 0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0 </MAP_ROW>
 	</SAM_CONTROLLED_SECTORS>
 </SAM_INFO>

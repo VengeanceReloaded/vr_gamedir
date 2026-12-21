@@ -105,11 +105,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>50</usNumFragments>
+		<usNumFragments>40</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>3</ubFragDamage>
-		<ubFragRange>40</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubFragDamage>5</ubFragDamage>
+		<ubFragRange>50</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
 		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
@@ -126,11 +126,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>100</usNumFragments>
+		<usNumFragments>20</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>4</ubFragDamage>
-		<ubFragRange>60</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubFragDamage>10</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
 		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0.00</bIndoorModifier>
 	</EXPLOSIVE>
@@ -231,9 +231,9 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>200</usNumFragments>
+		<usNumFragments>150</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>6</ubFragDamage>
+		<ubFragDamage>12</ubFragDamage>
 		<ubFragRange>100</ubFragRange>
 		<ubHorizontalDegree>359</ubHorizontalDegree>
 		<ubVerticalDegree>5</ubVerticalDegree>
@@ -252,12 +252,12 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
+		<usNumFragments>20</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubFragDamage>6</ubFragDamage>
+		<ubFragRange>40</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- C4 -->
@@ -290,7 +290,7 @@
 		<ubVolume>0</ubVolume>
 		<ubVolatility>0</ubVolatility>
 		<ubAnimationID>1</ubAnimationID>
-		<ubDuration>35</ubDuration>
+		<ubDuration>10</ubDuration>
 		<ubStartRadius>6</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
@@ -349,7 +349,7 @@
 		<ubType>4</ubType>
 		<ubDamage>0</ubDamage>
 		<ubStunDamage>0</ubStunDamage>
-		<ubRadius>5</ubRadius>
+		<ubRadius>3</ubRadius>
 		<ubVolume>0</ubVolume>
 		<ubVolatility>0</ubVolatility>
 		<ubAnimationID>1</ubAnimationID>
@@ -378,12 +378,12 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
+		<usNumFragments>150</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubFragDamage>7</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- 40mm Tear Gas Grenade -->
@@ -483,12 +483,12 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
+		<usNumFragments>100</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubFragDamage>14</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- Struct Ignite -->
@@ -735,12 +735,12 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>6</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
+		<usNumFragments>100</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubFragDamage>5</ubFragDamage>
+		<ubFragRange>70</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- 20mm Mustard Gas Clip -->
@@ -861,12 +861,12 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>6</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
+		<usNumFragments>125</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubFragDamage>6</ubFragDamage>
+		<ubFragRange>70</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- 25mm Mustard Gas Clip -->
@@ -987,12 +987,12 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>6</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
+		<usNumFragments>150</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubFragDamage>7</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- 40mm Mustard Gas Cylinder -->
@@ -1124,7 +1124,7 @@
 	<EXPLOSIVE>	<!-- 43mm HE Grenades, 4 -->
 		<uiIndex>52</uiIndex>
 		<ubType>0</ubType>
-		<ubDamage>27</ubDamage>
+		<ubDamage>32</ubDamage>
 		<ubStunDamage>54</ubStunDamage>
 		<ubRadius>4</ubRadius>
 		<ubVolume>27</ubVolume>
@@ -1240,8 +1240,7 @@
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
 		<usNumFragments>200</usNumFragments>
-		<ubFragType>13</ubFragType>
-		<ubFragDamage>6</ubFragDamage>
+		<ubFragDamage>10</ubFragDamage>
 		<ubFragRange>100</ubFragRange>
 		<ubHorizontalDegree>359</ubHorizontalDegree>
 		<ubVerticalDegree>5</ubVerticalDegree>
@@ -1323,12 +1322,12 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
+		<usNumFragments>100</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubFragDamage>8</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- VOG-25P 40mm Jumping Grenade -->
@@ -1336,7 +1335,7 @@
 		<ubType>0</ubType>
 		<ubDamage>30</ubDamage>
 		<ubStunDamage>30</ubStunDamage>
-		<ubRadius>8</ubRadius>
+		<ubRadius>4</ubRadius>
 		<ubVolume>25</ubVolume>
 		<ubVolatility>1</ubVolatility>
 		<ubAnimationID>17</ubAnimationID>
@@ -1346,7 +1345,7 @@
 		<fExplodeOnImpact>1</fExplodeOnImpact>
 		<usNumFragments>200</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>6</ubFragDamage>
+		<ubFragDamage>8</ubFragDamage>
 		<ubFragRange>80</ubFragRange>
 		<ubHorizontalDegree>359</ubHorizontalDegree>
 		<ubVerticalDegree>15</ubVerticalDegree>
@@ -1386,12 +1385,12 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>3</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
+		<usNumFragments>150</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubFragDamage>7</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- 40mm Metal Storm Tear Gas -->
@@ -1932,12 +1931,12 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
+		<usNumFragments>40</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubFragDamage>5</ubFragDamage>
+		<ubFragRange>50</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- Tripwire Grenade Mine -->
@@ -1953,12 +1952,12 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>1</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
+		<usNumFragments>20</usNumFragments>
 		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<ubFragDamage>10</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- Tripwire Emergency Flare -->
@@ -2667,12 +2666,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>20</usNumFragments>
+		<ubFragDamage>10</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- Mills Bomb No. 36M -->
@@ -2688,12 +2686,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>20</usNumFragments>
+		<ubFragDamage>10</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- M61 Hand Grenade -->
@@ -2709,12 +2706,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>20</usNumFragments>
+		<ubFragDamage>10</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- RGD-5 Grenade -->
@@ -2730,12 +2726,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>20</usNumFragments>
+		<ubFragDamage>10</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- F1 Fragmentation Grenade -->
@@ -2751,12 +2746,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>20</usNumFragments>
+		<ubFragDamage>10</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- V 40 Mini Grenade -->
@@ -2772,12 +2766,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>40</usNumFragments>
+		<ubFragDamage>5</ubFragDamage>
+		<ubFragRange>50</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- RGN Offensive Grenade -->
@@ -2793,12 +2786,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>40</usNumFragments>
+		<ubFragDamage>5</ubFragDamage>
+		<ubFragRange>50</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- RGO Defensive Grenade -->
@@ -2814,12 +2806,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>20</usNumFragments>
+		<ubFragDamage>10</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- AN/M14 Incendiary Grenade -->
@@ -2877,12 +2868,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>0</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>20</usNumFragments>
+		<ubFragDamage>10</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- MK3A2 Offensive Grenade -->
@@ -3507,12 +3497,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>150</usNumFragments>
+		<ubFragDamage>7</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- 40mm Shell Illumination -->
@@ -3675,12 +3664,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>100</usNumFragments>
+		<ubFragDamage>8</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- 40mm Shell VOG-25P -->
@@ -3696,12 +3684,11 @@
 		<ubStartRadius>0</ubStartRadius>
 		<ubMagSize>0</ubMagSize>
 		<fExplodeOnImpact>1</fExplodeOnImpact>
-		<usNumFragments>0</usNumFragments>
-		<ubFragType>0</ubFragType>
-		<ubFragDamage>0</ubFragDamage>
-		<ubFragRange>0</ubFragRange>
-		<ubHorizontalDegree>0</ubHorizontalDegree>
-		<ubVerticalDegree>0</ubVerticalDegree>
+		<usNumFragments>200</usNumFragments>
+		<ubFragDamage>8</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>15</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
 	</EXPLOSIVE>
 	<EXPLOSIVE>	<!-- 40mm Shell VOG Smoke -->
@@ -4039,5 +4026,145 @@
 		<ubHorizontalDegree>0</ubHorizontalDegree>
 		<ubVerticalDegree>0</ubVerticalDegree>
 		<bIndoorModifier>0</bIndoorModifier>
+	</EXPLOSIVE>
+	<EXPLOSIVE><!-- Strela-2 missile-->
+		<uiIndex>191</uiIndex>
+		<ubType>0</ubType>
+		<ubDamage>25</ubDamage>
+		<ubStunDamage>10</ubStunDamage>
+		<ubRadius>4</ubRadius>
+		<ubVolume>25</ubVolume>
+		<ubVolatility>1</ubVolatility>
+		<ubAnimationID>1</ubAnimationID>
+		<ubDuration>0</ubDuration>
+		<ubStartRadius>0</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>20</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>10</ubFragDamage>
+		<ubFragRange>80</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
+	</EXPLOSIVE>
+	<EXPLOSIVE><!-- roof collapse-->
+		<uiIndex>192</uiIndex>
+		<ubType>11</ubType>
+		<ubDamage>0</ubDamage>
+		<ubStunDamage>0</ubStunDamage>
+		<ubRadius>0</ubRadius>
+		<ubVolume>0</ubVolume>
+		<ubVolatility>0</ubVolatility>
+		<ubAnimationID>12</ubAnimationID>
+		<ubDuration>4</ubDuration>
+		<ubStartRadius>1</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>0</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>0</ubFragDamage>
+		<ubFragRange>0</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>0</ubVerticalDegree>
+	</EXPLOSIVE>
+	<EXPLOSIVE><!-- anti-tank mine-->
+		<uiIndex>193</uiIndex>
+		<ubType>0</ubType>
+		<ubDamage>90</ubDamage>
+		<ubStunDamage>70</ubStunDamage>
+		<ubRadius>4</ubRadius>
+		<ubVolume>30</ubVolume>
+		<ubVolatility>2</ubVolatility>
+		<ubAnimationID>1</ubAnimationID>
+		<ubDuration>0</ubDuration>
+		<ubStartRadius>0</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>10</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>6</ubFragDamage>
+		<ubFragRange>40</ubFragRange>
+		<ubHorizontalDegree>359</ubHorizontalDegree>
+		<ubVerticalDegree>5</ubVerticalDegree>
+	</EXPLOSIVE>
+	<EXPLOSIVE><!-- beartrap -->
+		<uiIndex>194</uiIndex>
+		<ubType>4</ubType>
+		<ubDamage>10</ubDamage>
+		<ubStunDamage>20</ubStunDamage>
+		<ubRadius>1</ubRadius>
+		<ubVolume>0</ubVolume>
+		<ubVolatility>0</ubVolatility>
+		<ubAnimationID>14</ubAnimationID>
+		<ubDuration>1</ubDuration>
+		<ubStartRadius>1</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>0</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>0</ubFragDamage>
+		<ubFragRange>0</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>0</ubVerticalDegree>
+	</EXPLOSIVE>
+	<EXPLOSIVE><!-- fire retardant smoke -->
+		<uiIndex>195</uiIndex>
+		<ubType>12</ubType>
+		<ubDamage>0</ubDamage>
+		<ubStunDamage>0</ubStunDamage>
+		<ubRadius>6</ubRadius>
+		<ubVolume>0</ubVolume>
+		<ubVolatility>0</ubVolatility>
+		<ubAnimationID>15</ubAnimationID>
+		<ubDuration>5</ubDuration>
+		<ubStartRadius>1</ubStartRadius>
+		<ubMagSize>9</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>0</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>0</ubFragDamage>
+		<ubFragRange>0</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>0</ubVerticalDegree>
+	</EXPLOSIVE>
+	<EXPLOSIVE><!-- roof collapse smoke-->
+		<uiIndex>196</uiIndex>
+		<ubType>11</ubType>
+		<ubDamage>0</ubDamage>
+		<ubStunDamage>0</ubStunDamage>
+		<ubRadius>2</ubRadius>
+		<ubVolume>0</ubVolume>
+		<ubVolatility>0</ubVolatility>
+		<ubAnimationID>13</ubAnimationID>
+		<ubDuration>1</ubDuration>
+		<ubStartRadius>2</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>0</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>0</ubFragDamage>
+		<ubFragRange>0</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>0</ubVerticalDegree>
+	</EXPLOSIVE>
+	<EXPLOSIVE><!-- Molotov light Internal -->
+		<uiIndex>197</uiIndex>
+		<ubType>4</ubType>
+		<ubDamage>0</ubDamage>
+		<ubStunDamage>0</ubStunDamage>
+		<ubRadius>3</ubRadius>
+		<ubVolume>0</ubVolume>
+		<ubVolatility>0</ubVolatility>
+		<ubAnimationID>1</ubAnimationID>
+		<ubDuration>8</ubDuration>
+		<ubStartRadius>4</ubStartRadius>
+		<ubMagSize>1</ubMagSize>
+		<fExplodeOnImpact>0</fExplodeOnImpact>
+		<usNumFragments>0</usNumFragments>
+		<ubFragType>0</ubFragType>
+		<ubFragDamage>0</ubFragDamage>
+		<ubFragRange>0</ubFragRange>
+		<ubHorizontalDegree>0</ubHorizontalDegree>
+		<ubVerticalDegree>0</ubVerticalDegree>
 	</EXPLOSIVE>
 </EXPLOSIVELIST>

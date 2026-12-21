@@ -207,10 +207,6 @@ description		Optional and not used in game. Used to easily identify the person h
 		<uiIndex>49</uiIndex>
 		<Hidden>0</Hidden>
 	</NAME>
-	<NAME>
-		<uiIndex>50</uiIndex>
-		<Hidden>0</Hidden>
-	</NAME>
 	<!-- IMP -->
 	<NAME>
 		<uiIndex>51</uiIndex>
@@ -243,18 +239,22 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>58</uiIndex>
+		<description>Carlos</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>59</uiIndex>
+		<description>Ira</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>60</uiIndex>
+		<description>Dimitri</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>61</uiIndex>
+		<description>Devin</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<!-- Robot -->
@@ -264,6 +264,7 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>63</uiIndex>
+		<description>Hamous</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -272,6 +273,7 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>65</uiIndex>
+		<description>RPC65</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -283,11 +285,8 @@ description		Optional and not used in game. Used to easily identify the person h
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
-		<uiIndex>68</uiIndex>
-		<Hidden>1</Hidden>
-	</NAME>
-	<NAME>
 		<uiIndex>69</uiIndex>
+		<description>Vince</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -296,14 +295,12 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>71</uiIndex>
+		<description>Combat jeep</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>72</uiIndex>
-		<Hidden>1</Hidden>
-	</NAME>
-	<NAME>
-		<uiIndex>73</uiIndex>
+		<description>Maddog</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -332,6 +329,7 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>80</uiIndex>
+		<description>Steve</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -348,6 +346,7 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>84</uiIndex>
+		<description>Bob</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -368,10 +367,6 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>89</uiIndex>
-		<Hidden>1</Hidden>
-	</NAME>
-	<NAME>
-		<uiIndex>90</uiIndex>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -412,18 +407,16 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>100</uiIndex>
+		<description>Father</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>101</uiIndex>
+		<description>Fatima</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>102</uiIndex>
-		<Hidden>1</Hidden>
-	</NAME>
-	<NAME>
-		<uiIndex>103</uiIndex>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -448,6 +441,7 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>109</uiIndex>
+		<description>Martha</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -456,18 +450,16 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>111</uiIndex>
+		<description>Jasmin</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>112</uiIndex>
+		<description>Charlie</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>113</uiIndex>
-		<Hidden>1</Hidden>
-	</NAME>
-	<NAME>
-		<uiIndex>114</uiIndex>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -504,6 +496,7 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>123</uiIndex>
+		<description>Lora</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -536,10 +529,12 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>131</uiIndex>
+		<description>Walter</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>132</uiIndex>
+		<description>Jenny</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -548,6 +543,7 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>134</uiIndex>
+		<description>Brewster</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -568,14 +564,17 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>139</uiIndex>
+		<description>Doreen</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>140</uiIndex>
+		<description>Jim</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>141</uiIndex>
+		<description>Jack</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -584,6 +583,7 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>143</uiIndex>
+		<description>Ray</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -600,6 +600,7 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>147</uiIndex>
+		<description>Keith</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -612,6 +613,7 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>150</uiIndex>
+		<description>Daryl</description>
 		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
@@ -652,6 +654,7 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>160</uiIndex>
+		<description>Hummer</description>
 		<Hidden>0</Hidden>
 	</NAME>
 	<NAME>
@@ -660,15 +663,18 @@ description		Optional and not used in game. Used to easily identify the person h
 	</NAME>
 	<NAME>
 		<uiIndex>162</uiIndex>
+		<description>Truck</description>
 		<Hidden>0</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>163</uiIndex>
-		<Hidden>0</Hidden>
+		<description>Heli</description>
+		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<uiIndex>164</uiIndex>
-		<Hidden>0</Hidden>
+		<description>Tank</description>
+		<Hidden>1</Hidden>
 	</NAME>
 	<NAME>
 		<description>Gaston</description>
@@ -735,16 +741,175 @@ description		Optional and not used in game. Used to easily identify the person h
 	<!-- Stanley Reed -->
 	<NAME>
 		<uiIndex>204</uiIndex>
-		<Hidden>1</Hidden>
+		<description></description>
+		<Hidden>0</Hidden>
 	</NAME>
 	<!-- Dragon Komasto -->
 	<NAME>
 		<uiIndex>205</uiIndex>
+		<description></description>
+		<Hidden>0</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>210</uiIndex>
+		<description></description>
+		<Hidden>0</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>50</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>68</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>73</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>90</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>103</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>114</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>550</uiIndex>
+		<Hidden>0</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>558</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>559</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>560</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>561</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>563</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>565</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>568</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>569</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>573</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>580</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>600</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>603</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>609</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>611</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>612</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>614</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>623</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>631</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>632</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>634</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>639</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>641</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>643</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>647</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>650</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>660</uiIndex>
+		<Hidden>0</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>662</uiIndex>
+		<Hidden>0</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>663</uiIndex>
+		<Hidden>0</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>664</uiIndex>
+		<Hidden>0</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>704</uiIndex>
+		<Hidden>1</Hidden>
+	</NAME>
+		<NAME>
+		<uiIndex>705</uiIndex>
 		<Hidden>1</Hidden>
 	</NAME>
 		<NAME>
 		<description>Exec</description>
-		<uiIndex>210</uiIndex>
+		<uiIndex>710</uiIndex>
 		<Hidden>0</Hidden>
 	</NAME>
 </HIDDENNAMES>

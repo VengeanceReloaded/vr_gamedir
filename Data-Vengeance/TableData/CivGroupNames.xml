@@ -164,112 +164,123 @@
 	<Loyalty>0</Loyalty>
   </NAME>
   <NAME>
-	<uiIndex>23</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Empty Slot23</szGroup>
-	<AddToBattle>0</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+		<uiIndex>23</uiIndex>
+		<Enabled>0</Enabled>
+		<szGroup>Empty Slot23</szGroup>
+		<AddToBattle>0</AddToBattle>
+		<Loyalty>0</Loyalty>
+	</NAME>
   <NAME>
-	<uiIndex>24</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Empty Slot24</szGroup>
-	<AddToBattle>0</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+	<!-- Volunteers: civilians the player just recruited to one day be militia -->
+		<uiIndex>24</uiIndex>
+		<Enabled>1</Enabled>
+		<szGroup>Volunteer</szGroup>
+		<AddToBattle>1</AddToBattle>
+		<Loyalty>1</Loyalty>
+		<fCanBeCaptured>0</fCanBeCaptured>
+	</NAME>
   <NAME>
-	<uiIndex>25</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Empty Slot25</szGroup>
-	<AddToBattle>0</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+	<!-- These guys are hostile bounty hunters on the same quest as we are -->
+		<uiIndex>25</uiIndex>
+		<Enabled>1</Enabled>
+		<szGroup>Bounty hunter</szGroup>
+		<AddToBattle>1</AddToBattle>
+		<Loyalty>0</Loyalty>
+		<fCanBeCaptured>1</fCanBeCaptured>
+	</NAME>
   <NAME>
-	<uiIndex>26</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Empty Slot26</szGroup>
-	<AddToBattle>0</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+		<uiIndex>26</uiIndex>
+		<Enabled>1</Enabled>
+		<szGroup>Downed Pilot</szGroup>
+		<AddToBattle>0</AddToBattle>
+		<Loyalty>0</Loyalty>
+		<fCanBeCaptured>1</fCanBeCaptured>
+	</NAME>
   <NAME>
-	<uiIndex>27</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Empty Slot27</szGroup>
-	<AddToBattle>0</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+		<uiIndex>27</uiIndex>
+		<Enabled>1</Enabled>
+		<szGroup>Scientist</szGroup>
+		<AddToBattle>1</AddToBattle>
+		<Loyalty>1</Loyalty>
+		<fCanBeCaptured>0</fCanBeCaptured>
+	</NAME>
   <NAME>
-	<uiIndex>28</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Empty Slot28</szGroup>
-	<AddToBattle>0</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+		<uiIndex>28</uiIndex>
+		<Enabled>1</Enabled>
+		<szGroup>Radar technician</szGroup>
+		<AddToBattle>1</AddToBattle>
+		<Loyalty>1</Loyalty>
+		<fCanBeCaptured>1</fCanBeCaptured>
+	</NAME>
   <NAME>
-	<uiIndex>29</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Empty Slot29</szGroup>
-	<AddToBattle>0</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+		<uiIndex>29</uiIndex>
+		<Enabled>1</Enabled>
+		<szGroup>Airport staff</szGroup>
+		<AddToBattle>1</AddToBattle>
+		<Loyalty>1</Loyalty>
+		<fCanBeCaptured>0</fCanBeCaptured>
+	</NAME>
   <NAME>
-	<uiIndex>30</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Empty Slot30</szGroup>
-	<AddToBattle>0</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+		<uiIndex>30</uiIndex>
+		<Enabled>1</Enabled>
+		<szGroup>Barrack staff</szGroup>
+		<AddToBattle>1</AddToBattle>
+		<Loyalty>1</Loyalty>
+		<fCanBeCaptured>0</fCanBeCaptured>
+	</NAME>
   <NAME>
-	<uiIndex>31</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>CIA Operatives</szGroup>
-	<AddToBattle>1</AddToBattle>
-	<Loyalty>0</Loyalty>
-	<Side>10</Side>
-  </NAME>
+		<uiIndex>31</uiIndex>
+		<Enabled>1</Enabled>
+		<szGroup>Factory worker</szGroup>
+		<AddToBattle>1</AddToBattle>
+		<Loyalty>1</Loyalty>
+		<fCanBeCaptured>0</fCanBeCaptured>
+	</NAME>
   <NAME>
-	<uiIndex>32</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Tracona Operatives</szGroup>
-	<AddToBattle>1</AddToBattle>
-	<Loyalty>0</Loyalty>
-	<Side>11</Side>
-  </NAME>
+		<uiIndex>32</uiIndex>
+		<Enabled>1</Enabled>
+		<szGroup>Secretary</szGroup>
+		<AddToBattle>1</AddToBattle>
+		<Loyalty>1</Loyalty>
+		<fCanBeCaptured>0</fCanBeCaptured>
+	</NAME>
   <NAME>
-	<uiIndex>33</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Cockeye Thugs</szGroup>
-	<AddToBattle>1</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+		<uiIndex>33</uiIndex>
+		<Enabled>1</Enabled>
+		<szGroup>Loyalist</szGroup>
+		<AddToBattle>1</AddToBattle>
+		<Loyalty>1</Loyalty>
+		<fCanBeCaptured>0</fCanBeCaptured>
+	</NAME>
   <NAME>
-	<uiIndex>34</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>CIA Stanley</szGroup>
-	<AddToBattle>0</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+		<uiIndex>34</uiIndex>
+		<Enabled>1</Enabled>
+		<szGroup>Black Market</szGroup>
+		<AddToBattle>1</AddToBattle>
+		<Loyalty>0</Loyalty>
+		<fCanBeCaptured>0</fCanBeCaptured>
+	</NAME>
   <NAME>
-	<uiIndex>35</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>TracOps Dragon</szGroup>
-	<AddToBattle>0</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+		<uiIndex>35</uiIndex>
+		<Enabled>0</Enabled>
+		<szGroup>Empty Slot35</szGroup>
+		<AddToBattle>0</AddToBattle>
+		<Loyalty>0</Loyalty>
+	</NAME>
   <NAME>
-	<uiIndex>36</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Howard Filmore</szGroup>
-	<AddToBattle>0</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+		<uiIndex>36</uiIndex>
+		<Enabled>0</Enabled>
+		<szGroup>Empty Slot36</szGroup>
+		<AddToBattle>0</AddToBattle>
+		<Loyalty>0</Loyalty>
+	</NAME>
   <NAME>
-	<uiIndex>37</uiIndex>
-	<Enabled>1</Enabled>
-    <szGroup>KingPin</szGroup>
-	<AddToBattle>1</AddToBattle>
-	<Loyalty>0</Loyalty>
-  </NAME>
+		<uiIndex>37</uiIndex>
+		<Enabled>0</Enabled>
+		<szGroup>Empty Slot37</szGroup>
+		<AddToBattle>0</AddToBattle>
+		<Loyalty>0</Loyalty>
+	</NAME>
   <NAME>
 	<uiIndex>38</uiIndex>
 	<Enabled>0</Enabled>
@@ -924,50 +935,58 @@
   <NAME>
 	<uiIndex>131</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>Empty Slot131</szGroup>
-	<AddToBattle>0</AddToBattle>
+    <szGroup>CIA Operatives</szGroup>
+	<AddToBattle>1</AddToBattle>
 	<Loyalty>0</Loyalty>
+	<Side>10</Side>
+	<CustomSide>1</CustomSide>
   </NAME>
   <NAME>
 	<uiIndex>132</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>Empty Slot132</szGroup>
-	<AddToBattle>0</AddToBattle>
+    <szGroup>Tracona Operatives</szGroup>
+	<AddToBattle>1</AddToBattle>
 	<Loyalty>0</Loyalty>
+	<Side>11</Side>
+	<CustomSide>1</CustomSide>
   </NAME>
   <NAME>
 	<uiIndex>133</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>Empty Slot133</szGroup>
-	<AddToBattle>0</AddToBattle>
+    <szGroup>Cockeye Thugs</szGroup>
+	<AddToBattle>1</AddToBattle>
 	<Loyalty>0</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>134</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>Empty Slot134</szGroup>
+    <szGroup>CIA Stanley</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>0</Loyalty>
+	<Side>10</Side>
+	<CustomSide>1</CustomSide>
   </NAME>
   <NAME>
 	<uiIndex>135</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>Empty Slot135</szGroup>
+    <szGroup>TracOps Dragon</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>0</Loyalty>
+	<Side>11</Side>
+	<CustomSide>1</CustomSide>
   </NAME>
   <NAME>
 	<uiIndex>136</uiIndex>
 	<Enabled>0</Enabled>
-    <szGroup>Empty Slot136</szGroup>
+    <szGroup>Howard Filmore</szGroup>
 	<AddToBattle>0</AddToBattle>
 	<Loyalty>0</Loyalty>
   </NAME>
   <NAME>
 	<uiIndex>137</uiIndex>
-	<Enabled>0</Enabled>
-    <szGroup>Empty Slot137</szGroup>
-	<AddToBattle>0</AddToBattle>
+	<Enabled>1</Enabled>
+    <szGroup>KingPin</szGroup>
+	<AddToBattle>1</AddToBattle>
 	<Loyalty>0</Loyalty>
   </NAME>
   <NAME>

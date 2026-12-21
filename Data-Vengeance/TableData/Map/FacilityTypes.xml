@@ -344,6 +344,11 @@
 				<usPerformance>80</usPerformance>
 			</CONDITIONS>
 		</ASSIGNMENT>
+		<ASSIGNMENT>
+			<ubAssignmentType>STRATEGIC_MILITIA_MOVEMENT</ubAssignmentType>
+			<szTooltipText>This military installation has a war room. From here your orders reach the militia anywhere on the map, and with a Command setting the merc on duty commands them across the whole map. The better the leader, the better the orders.</szTooltipText>
+			<ubStaffLimit>2</ubStaffLimit>
+		</ASSIGNMENT>
 	</FACILITYTYPE>
 
 	<FACILITYTYPE>
@@ -716,7 +721,6 @@
 		<szFacilityName>Legacy Militia Training Facility</szFacilityName>
 		<szFacilityShortName>Legacy</szFacilityShortName>
 		<ubMilitiaTrainersAllowed>2</ubMilitiaTrainersAllowed>
-		<ubMobileMilitiaTrainersAllowed>2</ubMobileMilitiaTrainersAllowed>
 	</FACILITYTYPE>
 	
 	<FACILITYTYPE> 
@@ -1928,7 +1932,9 @@
 				<ubChance>30</ubChance>
 				<bBaseEffect>0</bBaseEffect>
 				<ubRange>1</ubRange>
-				<sParam>2801</sParam>
+				<drugitems>
+					<drugitem>2801</drugitem>
+				</drugitems>
 			</DRUNK>
 		</ASSIGNMENT>
 	</FACILITYTYPE>
@@ -1944,7 +1950,9 @@
 				<ubChance>30</ubChance>
 				<bBaseEffect>0</bBaseEffect>
 				<ubRange>1</ubRange>
-				<sParam>2801</sParam>
+				<drugitems>
+					<drugitem>2801</drugitem>
+				</drugitems>
 			</DRUNK>
 		</ASSIGNMENT>
 	</FACILITYTYPE>

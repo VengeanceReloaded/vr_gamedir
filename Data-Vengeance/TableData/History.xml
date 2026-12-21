@@ -195,9 +195,9 @@ Strings containing combinations of % characters are special format characters to
     <sHistory>A patient thinks he saw something in the mines.</sHistory>
   </TEXT>
   <TEXT>
-	<!-- HISTORY_DEVIN -->
-	<uiIndex>36</uiIndex>
-    <sHistory>Met someone named TNT - he sells explosives.</sHistory>
+  <!-- HISTORY_DEVIN -->
+  <uiIndex>36</uiIndex>
+    <sHistory>Met someone named Devin - he sells explosives.</sHistory>
   </TEXT>
   <TEXT>
 	<!-- HISTORY_MIKE -->
@@ -230,9 +230,9 @@ Strings containing combinations of % characters are special format characters to
     <sHistory>Gabby can make stealth concoction for bugs.</sHistory>
   </TEXT> 
   <TEXT>
-	<!-- HISTORY_KEITH_OUT_OF_BUSINESS -->
-	<uiIndex>43</uiIndex>
-    <sHistory>Hank is out of business.</sHistory>
+  <!-- HISTORY_KEITH_OUT_OF_BUSINESS -->
+  <uiIndex>43</uiIndex>
+    <sHistory>Keith is out of business.</sHistory>
   </TEXT> 
   <TEXT>
 	<!-- HISTORY_HOWARD_CYANIDE -->
@@ -240,9 +240,9 @@ Strings containing combinations of % characters are special format characters to
     <sHistory>Howard provided cyanide to Queen Deidranna.</sHistory>
   </TEXT> 
   <TEXT>
-	<!-- HISTORY_KEITH -->
-	<uiIndex>45</uiIndex>
-    <sHistory>Met Hank - all purpose dealer in Salinas.</sHistory>
+  <!-- HISTORY_KEITH -->
+  <uiIndex>45</uiIndex>
+    <sHistory>Met Keith - all purpose dealer in Cambria.</sHistory>
   </TEXT> 
   <TEXT>
 	<!-- HISTORY_HOWARD -->
@@ -290,9 +290,9 @@ Strings containing combinations of % characters are special format characters to
     <sHistory>Some bum gave us an electronic keycard.</sHistory>
   </TEXT> 
   <TEXT>
-	<!-- HISTORY_WALTER -->
-	<uiIndex>55</uiIndex>
-    <sHistory>Bribed Guard to unlock the door to the prisoners.</sHistory>
+  <!-- HISTORY_WALTER -->
+  <uiIndex>55</uiIndex>
+    <sHistory>Bribed Walter to unlock the door to the basement.</sHistory>
   </TEXT> 
   <TEXT>
 	<!-- HISTORY_DAVE -->
@@ -415,18 +415,43 @@ Strings containing combinations of % characters are special format characters to
     <sHistory>Helicopter repairs started. Estimated time: %d hour(s).</sHistory>
   </TEXT> 
   <TEXT>
+  <!-- HISTORY_INTERCEPTED_TRANSPORT_GROUP -->
+  <uiIndex>80</uiIndex>
+    <sHistory>Successfully intercepted transport group.</sHistory>
+  </TEXT>
+  <TEXT>
 	<!-- HISTORY_ENRICO -->
-	<uiIndex>80</uiIndex>
+	<uiIndex>200</uiIndex>
     <sHistory>Saved Enrico Chivaldori in Malino Palace.</sHistory>
-  </TEXT> 
+  </TEXT>
   <TEXT>
 	<!-- HISTORY_TRACONA_ACCESS -->
-	<uiIndex>81</uiIndex>
+	<uiIndex>201</uiIndex>
     <sHistory>Gained artillery support for planned Tracona assault.</sHistory>
-  </TEXT> 
-    <TEXT>
+  </TEXT>
+  <TEXT>
 	<!-- HISTORY_SCUD_ACCESS -->
-	<uiIndex>82</uiIndex>
+	<uiIndex>202</uiIndex>
     <sHistory>Gained SCUD support for planned Alma base attack.</sHistory>
-  </TEXT> 
+  </TEXT>
+  <TEXT>
+	<!-- HISTORY_DEVIN -->
+	<uiIndex>203</uiIndex>
+    <sHistory>Met someone named TNT - he sells explosives.</sHistory>
+  </TEXT>
+  <TEXT>
+	<!-- HISTORY_KEITH -->
+	<uiIndex>204</uiIndex>
+    <sHistory>Met Hank - all purpose dealer in Salinas.</sHistory>
+  </TEXT>
+  <TEXT>
+	<!-- HISTORY_KEITH_OUT_OF_BUSINESS -->
+	<uiIndex>205</uiIndex>
+    <sHistory>Hank is out of business.</sHistory>
+  </TEXT>
+  <TEXT>
+	<!-- HISTORY_WALTER -->
+	<uiIndex>206</uiIndex>
+    <sHistory>Bribed Guard to unlock the door to the prisoners.</sHistory>
+  </TEXT>   
 </STRINGS>

@@ -151,8 +151,8 @@ Profil =
 	MARIA = 88,
 	ANGEL = 89,
 	JOEY = 90,
-	VR_PACOS = 590,	-- VR: Joey's slot (90) before (Vengeance/VRProfiles.h)
-	VR_IGGY = 640,	-- VR: Jim's slot (140) before; a hitman as the slot made him (Vengeance/VRSpecialEnemies.h)
+	VR_PACOS = 114,	-- VR: Joey's slot (90) before (Vengeance/VRProfiles.h)
+	VR_IGGY = 68,	-- VR: Jim's slot (140) before; a hitman as the slot made him (Vengeance/VRSpecialEnemies.h)
 	VR_MORRIS = 641,	-- VR: Jack's slot (141) before; a hitman as the slot made him
 	VR_DENTIST = 611,	-- VR: V:R's own; T-Rex's slot (111) before
 	VR_MENDAX = 612,	-- VR: V:R's own; the Drugist's slot (112) before
@@ -547,18 +547,24 @@ function HandleAtNewGridNo( ProfileId )
 
 	-- VR: the hitmen, at team level as in 1.13's C++ (Tactical/Overhead.cpp: else if bTeam == CIV_TEAM && IsAssassin()
 	-- && bNeutral); 1.13's script had this inside the player's branch, where it could never run, and used ClosestPC
-	-- as if it returned anything. V:R's hitmen Iggy and Morris join 1.13's six: the bosses keep what their old slots
-	-- gave them
+	-- as if it returned anything. Iggy joins 1.13's six here for his walk-up; Morris does not: in his scene in
+	-- I10 he fights beside his soldiers, hostile from the start (code)
 	elseif ( TeamSoldier == Team.CIV_TEAM and ProfileId ~= NO_PROFILE and CheckSoldierNeutral( ProfileId ) == true ) then
 	
 		if ( ProfileId == Profil.JIM or ProfileId == Profil.JACK or ProfileId == Profil.OLAF or ProfileId == Profil.RAY or ProfileId == Profil.OLGA or ProfileId == Profil.TYRONE
-			or ProfileId == Profil.VR_IGGY or ProfileId == Profil.VR_MORRIS ) then
+			or ProfileId == Profil.VR_IGGY ) then
 	
 			local sGridNo, sDesiredMercDist = ClosestPC( ProfileId )
 			if ( not TileIsOutOfBounds( sGridNo ) ) then
 				if ( sDesiredMercDist <= NPC_TALK_RADIUS * 2 ) then
 					CancelAIAction ( ProfileId ) 
-					AddToShouldBecomeHostileOrSayQuoteList( GetPlayerMercID(ProfileId) )
+					if ( ProfileId == Profil.VR_IGGY ) then
+						-- VR: Iggy grants one talk instead: fact 626 (VR_FACT_IGGY_WANTS_TO_TALK),
+						-- and the code opens it with the merc nearest him (Vengeance/VRIggy.h)
+						SetFactTrue( 626 )
+					else
+						AddToShouldBecomeHostileOrSayQuoteList( GetPlayerMercID(ProfileId) )
+					end
 				end
 			end
 		end
@@ -686,6 +692,9 @@ ModSpecificActions =
 	COMPUTER_ALMABASE_CONSOLE_4 = 39,
 	COMPUTER_ALMABASE_CONSOLE_5 = 40,
 	COMPUTER_ALMABASE_CONSOLE_6 = 41,	
+	
+	-- VR: Airfield SAM (N16, V:R's fifth SAM): its terminal acts like the other four
+	COMPUTER_VR_AIRFIELDSAM_COMMANDCONSOLE = 42,
 	-- |||||||||||||||||||||||||||||||||| computers |||||||||||||||||||||||||||||||||||||
 	
 	-- |||||||||||||||||||||||||||||||||| books |||||||||||||||||||||||||||||||||||||
@@ -751,6 +760,12 @@ ModSpecificActions =
 	PHOTO_FLAGS_VR_TIFFANY = 109,
 	PHOTO_FLAGS_VR_BURTON_HELIBASE = 110,
 	PHOTO_FLAGS_VR_KINGPIN_FORT = 111,
+	
+	-- VR: V:R's own targets of 29 Nov 2026
+	PHOTO_FLAGS_VR_DEIDRANNA = 112,
+	PHOTO_FLAGS_VR_HB_BUNKER = 113,
+	PHOTO_FLAGS_VR_DEATH_CAMP = 114,
+	PHOTO_FLAGS_VR_SAM_AIRFIELD = 115,
 	
 	PHOTO_FLAGS_END = 120,
 	-- |||||||||||||||||||||||||||||||||| photo data |||||||||||||||||||||||||||||||||||||
@@ -1395,6 +1410,47 @@ function HandleInteractiveActionResult(sSectorX, sSectorY, bSectorZ, sGridNo, bL
 					end
 				end	
 			end
+		-- VR: Airfield SAM (N16, V:R's fifth SAM): a copy of the Drassen SAM console's branch
+		elseif ( sLuaactionid == ModSpecificActions.COMPUTER_VR_AIRFIELDSAM_COMMANDCONSOLE ) then
+			if ( GetModderLUAFact(sLuaactionid) == ActionState.STATE_OK ) then
+			
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "This seems to be the console that controls the SAM.")
+				
+				samhackstatus = GetSamSiteHackStatus(sSectorX, sSectorY)
+				
+				ourhack = 100 - 2 * successpts
+				
+				if ( ourhack < 0 ) then
+					ourhack = 0
+				end
+								
+				-- we can hack the SAM, decreasing its radius, or undo a previous hack
+				-- for simplicity, we will always hack a SAM if enemies are nearby - we are either infiltrating or fighting the enemy in those cases
+				-- otherwise, we obviously control the SAM, so try to unhack it			
+				if ( NumNonPlayerTeamInSector(sSectorX, sSectorY, Teams.ENEMY_TEAM) > 0 ) then
+					if ( ourhack >= samhackstatus ) then
+						SetScreenMsg(FontColour.FONT_MCOLOR_RED, "Someone already hacked this thing - and they broke it better than you could.")
+					else
+						SetSamSiteHackStatus(sSectorX, sSectorY, ourhack)
+						
+						SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "We've messed up the file system - they will need an expert to get this running again.")
+					end
+				else
+					if ( samhackstatus < 100 ) then					
+						SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "You attempt to unhack it.")
+						
+						if ( ourhack <= samhackstatus ) then
+							SetSamSiteHackStatus(sSectorX, sSectorY, 100)
+							
+							SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "We are successful, the targetting software is working again.")
+						else
+							SetScreenMsg(FontColour.FONT_MCOLOR_RED, "Whoever hacked the controls was more capable then we are - we cannot release the controls.")
+						end
+					else
+						SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "The software seems to work just fine, better not mess with it.")
+					end
+				end	
+			end
 		-- MEDUNA PALACE BUNKER
 		-- entrance desktop contains a list of important people allied to the queen
 		-- if you examine the names very closely, and also did so in Alma, you might learn something interesting here :-) (not yet implemented ingame)
@@ -1848,9 +1904,8 @@ PhotoFlag =
 -- sIntelPrice: price of item in intel
 -- sOptimalNumber: how many items the trader should have at maximum
 function AddArmsDealerAdditionalIntelData()
-	-- VR: switched off: later 1.13 addition: stock for 1.13's black-market dealer 68 in San Mona; V:R has no dealer 68
-	-- VR: switched off: and items 1735-1738 and 1744 are 'Nada' in V:R
-	--[[
+	-- VR: 1.13's intel stock for the black-market dealer 68 in San Mona, back with him. V:R numbers these
+	-- VR: items as 1.13 does (1735-1737 and 1744 came with step X20), apart from 1738
 	
 	-- price is affected by player progress - on higher progress items get cheaper (as they are less useful at that point)
 	progress = CurrentPlayerProgressPercentage()
@@ -1882,7 +1937,7 @@ function AddArmsDealerAdditionalIntelData()
 	AddArmsDealerAdditionalIntelDataItem(68, 544, 5 * ratio, 2)		-- 9mm MS 72 SAP
 	AddArmsDealerAdditionalIntelDataItem(68, 1518, 10 * ratio, 2)	-- 6x35 100 AP
 	AddArmsDealerAdditionalIntelDataItem(68, 113, 5 * ratio, 5)		-- Minirocket 5 HEAP
-	AddArmsDealerAdditionalIntelDataItem(68, 1738, 10 * ratio, 2)	-- Minirocket 5 Cryo
+	--AddArmsDealerAdditionalIntelDataItem(68, 1738, 10 * ratio, 2)	-- Minirocket 5 Cryo	-- VR: Minirockets Cryo is 'Nada' in V:R
 	AddArmsDealerAdditionalIntelDataItem(68, 116, 5 * ratio, 4)		-- .50 BMG 10 AP
 	AddArmsDealerAdditionalIntelDataItem(68, 540, 3 * ratio, 4)		-- 7.62x37 10 AP
 	AddArmsDealerAdditionalIntelDataItem(68, 1512, 7 * ratio, 3)	-- 12.7x97 Subsonic 15 AP
@@ -1924,7 +1979,6 @@ function AddArmsDealerAdditionalIntelData()
 	AddArmsDealerAdditionalIntelDataItem(68, 1538, 1 * ratio, 5)	-- Stim
 	AddArmsDealerAdditionalIntelDataItem(68, 1744, 7 * ratio, 2)	-- Ballistic Shield
 	
-	]]
 end
 
 function SetPhotoState( aIndex, aState )
@@ -1939,6 +1993,11 @@ end
 -- VR: how many tiles apart two tiles are, the larger of the column and row distances (V:R's maps are 160 x 160)
 local function VRTilesApart( a, b )
 	return math.max( math.abs( (a % 160) - (b % 160) ), math.abs( math.floor( a / 160 ) - math.floor( b / 160 ) ) )
+end
+
+-- VR: the same on a map of any width (I10 is 320 x 320 since 29 Nov 2026)
+local function VRTilesApartOn( a, b, cols )
+	return math.max( math.abs( (a % cols) - (b % cols) ), math.abs( math.floor( a / cols ) - math.floor( b / cols ) ) )
 end
 
 -- sSectorX, sSectorY, bSectorZ: sector coordinates
@@ -2021,6 +2080,8 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_MIKE, PhotoFlag.TAKEN )
 			end
 		
+		-- VR: switched off: Devin (61) is on no map of V:R's: its old maps read 61 as TNT (now 561)
+		--[[
 		elseif ( usTargetProfile == Profil.DEVIN ) then
 		
 			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_DEVIN) < PhotoFlag.TAKEN ) then
@@ -2028,6 +2089,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_DEVIN, PhotoFlag.TAKEN )
 			end
 		
+		]]
 		elseif ( usTargetProfile == Profil.MICKY ) then
 		
 			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MICKY) < PhotoFlag.TAKEN ) then
@@ -2085,6 +2147,15 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_SLAY, PhotoFlag.TAKEN )
 			end
 		
+		elseif ( usTargetProfile == Profil.DEIDRANNA ) then	-- VR: profile 75 is V:R's Deidranna Double; the player knows her as the queen
+		
+			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DEIDRANNA) < PhotoFlag.TAKEN ) then
+				SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of Deidranna.")
+				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_DEIDRANNA, PhotoFlag.TAKEN )
+			end
+		
+		-- VR: switched off: Annie (82), Chris (83) and Tiffany (110) are out of V:R's world
+		--[[
 		elseif ( usTargetProfile == Profil.ANNIE ) then
 		
 			if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MOM) < PhotoFlag.TAKEN ) then
@@ -2106,6 +2177,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY, PhotoFlag.TAKEN )
 			end
 		
+		]]
 		end
 		
 	elseif ( bSectorZ == 0 ) then
@@ -2128,7 +2200,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 		-- Alma
 		elseif ( (sSectorY == SectorY.MAP_ROW_H) and (sSectorX == 13) ) then
 		
-			if ((room == 12) ) then
+			if ((room == 1) ) then	-- VR: V:R's control room: wall consoles, a large display, a switch panel, an alarm button; 1.13's room 12 is a 20-tile room on V:R's map
 			
 				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM) < PhotoFlag.TAKEN ) then
 				
@@ -2142,7 +2214,7 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 			
 		elseif ( (sSectorY == SectorY.MAP_ROW_H) and (sSectorX == 14) ) then
 		
-			if ((room == 8) ) then
+			if ( VRTilesApart( sGridNo, 20070 ) <= 5 ) then	-- VR: V:R's three missiles on launch carts in the fenced yard in the south-west, (70, 125) and 5 rows either side; 1.13's room 8 is an empty corridor on V:R's map
 			
 				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS) < PhotoFlag.TAKEN ) then
 				
@@ -2170,10 +2242,11 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 		
 		-- Tixa
 		elseif ( (sSectorY == SectorY.MAP_ROW_J) and (sSectorX == 9) ) then
-		-- VR: switched off: later 1.13 addition: photo of Tixa's torture room; V:R's J9 is a desert sector
-		--[[
+		-- VR: V:R's J9 is Tixa: its torture cells are the two
+		-- VR: stone cells in the yard with shackles on the walls, rooms 55 and 124; 1.13's rooms 19 and 20 are small
+		-- VR: passages on V:R's map, 21 does not exist
 		
-			if ((room == 19) or (room == 20) or (room == 21)) then
+			if ((room == 55) or (room == 124)) then
 			
 				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE) < PhotoFlag.TAKEN ) then
 				
@@ -2184,7 +2257,6 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				end
 				
 			end
-		]]
 		
 		-- Balime
 		elseif ( (sSectorY == SectorY.MAP_ROW_L) and (sSectorX == 12) ) then
@@ -2315,6 +2387,39 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				
 			end
 			
+		-- VR: the Death Camp (I10, Morris's camp): the execution wall, any tile within 3 of the middle prisoner's place (column
+		-- VR: 102, row 45 of the 160 map, Vengeance/VRMorris.cpp; tile 40182 of the 320 x 320 map), which takes in the three places
+		-- VR: and the wall
+		elseif ( (sSectorY == SectorY.MAP_ROW_I) and (sSectorX == 10) ) then
+		
+			if ( VRTilesApartOn( sGridNo, 40182, 320 ) <= 3 ) then
+			
+				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DEATH_CAMP) < PhotoFlag.TAKEN ) then
+				
+					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of the execution wall.")
+					
+					SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_DEATH_CAMP, PhotoFlag.TAKEN )
+				
+				end
+				
+			end
+			
+		-- VR: the fifth SAM (N16, the airfield): its control room, room 11 of the north building, where the terminal
+		-- VR: stands since 12 Dec 2026, as for the other four SAMs
+		elseif ( (sSectorY == SectorY.MAP_ROW_N) and (sSectorX == 16) ) then
+		
+			if ( room == 11 ) then
+			
+				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_SAM_AIRFIELD) < PhotoFlag.TAKEN ) then
+				
+					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of the control room.")
+					
+					SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_SAM_AIRFIELD, PhotoFlag.TAKEN )
+				
+				end
+				
+			end
+			
 		-- VR: Kingpin's fort (O9): every room there is the fort (Vengeance/VRKingpinFort.cpp IsOffLimits)
 		elseif ( (sSectorY == SectorY.MAP_ROW_O) and (sSectorX == 9) ) then
 		
@@ -2336,9 +2441,8 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 	
 		-- Tixa
 		if ( (sSectorY == SectorY.MAP_ROW_J) and (sSectorX == 9) ) then
-		-- VR: switched off: later 1.13 addition: photo of Tixa's basement torture rooms; V:R's J9 is not Tixa, and the rooms
-		-- VR: switched off: exist on V:R's map, so it would fire
-		--[[
+		-- VR: V:R's J9 is Tixa, and its basement is the original game's map: rooms 3, 9, 10 and 12 are 1.13's, the same
+		-- VR: rooms
 		
 			if ((room == 3) or (room == 9) or (room == 10) or (room == 12)) then
 			
@@ -2351,32 +2455,14 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				end
 				
 			end
-		]]
 			
 		-- Orta
 		elseif ( (sSectorY == SectorY.MAP_ROW_K) and (sSectorX == 4) ) then
 		
-			if ((room == 13) ) then
-			
-				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE) < PhotoFlag.TAKEN ) then
-				
-					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of the stored and packaged experimental weaponry.")
-					
-					SetPhotoState( ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE, PhotoFlag.TAKEN )
-				
-				end
-				
-			elseif ((room == 11) ) then
-			
-				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING) < PhotoFlag.TAKEN ) then
-				
-					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of the manufacturing process.")
-					
-					SetPhotoState( ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING, PhotoFlag.TAKEN )
-				
-				end
-				
-			elseif ((room == 16) ) then
+			-- VR: V:R's own level 1: the labs are rooms 14, 44 and 45 (dissection tables with bodies),
+			-- VR: the production rooms 18-34 and 47 (assembly lines with robot arms, the ore lines); 1.13's rooms 11, 13
+			-- VR: and 16 are other rooms there
+			if ((room == 14) or (room == 44) or (room == 45)) then
 			
 				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_LABS) < PhotoFlag.TAKEN ) then
 				
@@ -2386,6 +2472,29 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 				
 				end
 				
+			elseif ( ((room >= 18) and (room <= 34)) or (room == 47) ) then
+			
+				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING) < PhotoFlag.TAKEN ) then
+				
+					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of the manufacturing process.")
+					
+					SetPhotoState( ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING, PhotoFlag.TAKEN )
+				
+				end
+				
+			-- VR: switched off: the photo of the stored weapons (1.13's room 13): V:R's Orta level 1 has no storage room
+			--[[
+			elseif ((room == 13) ) then
+			
+				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE) < PhotoFlag.TAKEN ) then
+				
+					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo of the stored and packaged experimental weaponry.")
+					
+					SetPhotoState( ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE, PhotoFlag.TAKEN )
+				
+				end
+				
+			]]
 			end
 			
 		-- Meduna
@@ -2411,6 +2520,8 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 		
 	elseif ( bSectorZ == 3 ) then
 		
+		-- VR: switched off: 1.13's photo of the creatures, on any level-3 tile: V:R has none (ENABLE_CREPITUS FALSE). Its one level-3 sector with any, F13-3, holds Hale & Burton's robots: photographed as PHOTO_FLAGS_VR_HB_BUNKER
+		--[[
 		-- only lvl 3 sectors are creature sectors (apart from a secret sector most players will never know of :-) ). So any location will do.
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3) < PhotoFlag.TAKEN ) then
 			
@@ -2418,6 +2529,25 @@ function AddPhotoData( sSectorX, sSectorY, bSectorZ, sGridNo, bLevel, ubPhotogra
 			
 			SetPhotoState( ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3, PhotoFlag.TAKEN )
 		
+		end
+		]]
+		
+		-- VR: Hale & Burton's bunker (F13-3, "H&B Bunker"), any room: an assembly hall with three large bombs (room 18), labs,
+		-- VR: barracks, a mess hall, offices, and the company's walking combat machines
+		if ( (sSectorY == SectorY.MAP_ROW_F) and (sSectorX == 13) ) then
+		
+			if ( room > 0 ) then
+			
+				if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_HB_BUNKER) < PhotoFlag.TAKEN ) then
+				
+					SetScreenMsg(FontColour.FONT_MCOLOR_DKWHITE, "Took a photo inside the bunker.")
+					
+					SetPhotoState( ModSpecificActions.PHOTO_FLAGS_VR_HB_BUNKER, PhotoFlag.TAKEN )
+				
+				end
+				
+			end
+			
 		end
 		
 	end
@@ -2435,22 +2565,25 @@ function GetPhotoData( aType )
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_KINGPIN) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_KINGPIN, "We've identified the unofficial leader of San Mona - some kind of crime syndicate leader?")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_DARREN) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_DARREN, "A photo of the possible second in command of the 'Kingpin' crime syndicate.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TONY) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TONY, "Contact with an arms dealer in San Mona has been established.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_JOE) == PhotoFlag.TAKEN ) then		SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_JOE, "Visual identification of the queen's personal head of security.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_JOE) == PhotoFlag.TAKEN ) then		SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_JOE, "Visual identification of the queen's head of security.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MADLAB) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MADLAB, "We managed to contact the former head researcher of the Orta research lab.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MIKE) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MIKE, "Visual identification of a high-ranking mercenary in the queen's payroll.")	end		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_DEVIN) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_DEVIN, "We took a photo of an arms dealer specialising in explosives.")	end
+		-- VR: switched off: Devin (61) is on no map of V:R's: its old maps read 61 as TNT (now 561)
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_DEVIN) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_DEVIN, "We took a photo of an arms dealer specialising in explosives.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MICKY) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MICKY, "A shady character in a bar mentioned an interest in animal parts.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CARMEN) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CARMEN, "We made the acquaintance of a head hunter.")	end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CAMBRIA_HOSPITAL_MORGUE) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CAMBRIA_HOSPITAL_MORGUE, "Photos of a filled morgue.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM) == PhotoFlag.TAKEN ) then		SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM, "Visuals detailing the control room of the Alma command center.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS, "Images taken in a storage facility show a number of artillery missiles.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS, "Images taken at a missile depot show a number of artillery missiles.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_PRISON_TORTURE) == PhotoFlag.TAKEN ) then		SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_PRISON_TORTURE, "Images show a secret torture room in a military prison.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE) == PhotoFlag.TAKEN ) then			SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE, "We've documented a dedicated interrogation room in Tixa.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE_DOWNSTAIRS) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE_DOWNSTAIRS, "Pictures seem to indicate systematic torture and killings in Tixa.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3) == PhotoFlag.TAKEN ) then			SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3, "We've come across some sort of... unknown animals.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_LABS) == PhotoFlag.TAKEN ) then				SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_LABS, "Horrific experiments are undertaken in a secret government facility.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE) == PhotoFlag.TAKEN ) then			SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE, "Images show a storage room full of experimental weaponry.")	end
+		-- VR: switched off: 1.13's photo of the creatures, on any level-3 tile: V:R has none (ENABLE_CREPITUS FALSE). Its one level-3 sector with any, F13-3, holds Hale & Burton's robots: photographed as PHOTO_FLAGS_VR_HB_BUNKER
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3) == PhotoFlag.TAKEN ) then			SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3, "We've come across some sort of... unknown animals.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_LABS) == PhotoFlag.TAKEN ) then				SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_LABS, "Horrific experiments are undertaken in a secret facility held by the invasion forces.")	end
+		-- VR: switched off: V:R's Orta level 1 has no storage room
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE) == PhotoFlag.TAKEN ) then			SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE, "Images show a storage room full of experimental weaponry.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING) == PhotoFlag.TAKEN ) then		SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING, "A remote facility is involved in the manufacturing of prototype weaponry.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_BALIME_MUSEUM) == PhotoFlag.TAKEN ) then			SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_BALIME_MUSEUM, "A museum showcases an important artifact.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_GRUMM_RADIOACTIVE) == PhotoFlag.TAKEN ) then		SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_GRUMM_RADIOACTIVE, "We have documented drastically unsafe working conditions in Grumm.")	end
@@ -2463,108 +2596,116 @@ function GetPhotoData( aType )
 		-- VR: V:R's own targets
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MENDAX) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MENDAX, "We photographed a foreigner in Doran who calls himself Paul.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DENTIST) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DENTIST, "An elderly German in Burton is known to the locals only as 'the Dentist'.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IGGY) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IGGY, "A man matching the description of a missing heavy weapons specialist was seen in Burton.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MORRIS) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MORRIS, "A photo of a high-ranking foreign officer at a camp in the south.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IGGY) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IGGY, "A heavy weapons specialist who once worked for The Agency was seen in Burton.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MORRIS) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MORRIS, "A photo of a high-ranking foreign officer at a camp in the middle of the country.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_AYALA) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_AYALA, "We photographed a colonel of the airborne troops in Omerta.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_SLAY) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_SLAY, "We photographed an invalid in Doran who calls himself Terry.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MOM) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MOM, "We photographed a woman who calls herself Annie.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR, "We photographed a man who calls himself Chris.")	end
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY, "A photo of a hired gun who goes by Joe.")	end
+		-- VR: switched off: Annie (82), Chris (83) and Tiffany (110) are out of V:R's world
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MOM) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MOM, "We photographed a woman who calls herself Annie.")	end
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR, "We photographed a man who calls himself Chris.")	end
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY, "A photo of a hired gun who goes by Joe.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE, "We photographed the helicopter base at Burton Airport.")	end
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT, "We photographed the inside of Kingpin's fort.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DEIDRANNA) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DEIDRANNA, "A photo of Queen Deidranna herself.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_HB_BUNKER) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_HB_BUNKER, "Images from inside a Hale & Burton bunker show large bombs and walking machines.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DEATH_CAMP) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DEATH_CAMP, "Photos of a wall at an enemy camp, riddled with bullet holes.")	end
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_SAM_AIRFIELD) == PhotoFlag.TAKEN ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_SAM_AIRFIELD, "We documented the control center of a surface to air missile battery at an airfield in the south-east.")	end
 		
 	elseif ( aType == PhotoFlag.VERIFIED ) then
 	
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_GENERAL) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_GENERAL, "General Theo Humphey is a former US officer. He is in charge of the Alma training facility. His intimate knowledge of the military could be valuable.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_GENERAL) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_GENERAL, "General Theo Humphey was a former US officer. He was in charge of the Alma training facility. KIA.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_GENERAL) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_GENERAL, "General Theo Humphey is a former US officer. He runs the Alma training facility for the invasion forces. His intimate knowledge of their military could be valuable.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_GENERAL) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_GENERAL, "General Theo Humphey was a former US officer. He ran the Alma training facility for the invasion forces. KIA.")
 		end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_WARDEN) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_WARDEN, "Christine Woltz commands the Tixa correctional facility. Her knowledge of political prisoners could be a potential information goldmine.")
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_WARDEN) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_WARDEN, "Christine Woltz commanded the Tixa correctional facility. KIA.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ERNEST) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ERNEST, "Dr. Ernest Poppin is the current head researcher of Orta. He might have knowledge of important interna.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ERNEST) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ERNEST, "Dr. Ernest Poppin is the current head researcher of Orta. He might have knowledge of important internal matters.")
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ERNEST) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ERNEST, "Dr. Ernest Poppin was Orta head of research before the lab fell. It is likely classified information was lost with his death.")
 		end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ARMAND) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ARMAND, "Armand Ricci, board member of Ricci Mining Corp., was identified in Malino. Ricci mining is an important regional player, and rumoured to be heavily invested in Malino as well.")	-- VR: V:R's L11 is Malino
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ARMAND) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ARMAND, "A board member of Ricci Mining Corp. was killed under unknwon circumstances. The company quickly issued a statement blaming the rebel uprising for this terrorist attack.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ARMAND) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ARMAND, "A board member of Ricci Mining Corp. was killed under unknown circumstances. The company quickly issued a statement blaming the government for the attack.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_KINGPIN) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_KINGPIN, "Peter Klauss commands the powerful San Mona crime syndicate. The relation of his ship to Deidranna is not fully understood and should be investigated further.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_KINGPIN) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_KINGPIN, "Peter Klauss commands the powerful San Mona crime syndicate. His relationship with Deidranna is not fully understood and should be investigated further.")
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_KINGPIN) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_KINGPIN, "Peter Klauss led the San Mona syndicate. His death is likely to have shattered the syndicate.")
 		end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_DARREN) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_DARREN, "Darren Van Haussen is in charge of Kingpin's main club in San Mona. It is likely he is familiar with the syndicate's structure.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_DARREN) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_DARREN, "Mr. Haussen was a high-level subordinate of Kinpin. KIA.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_DARREN) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_DARREN, "Mr. Haussen was a high-level subordinate of Kingpin. KIA.")
 		end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TONY) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TONY, "'Tony' is a well-stocked arms dealer operating in San Mona from behind a front shop. Though initially believed otherwise, he is not part of the 'Kingpin' syndicate. Whether he belongs to some other hitherto unknown organisation is unclear, but likely.")
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TONY) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TONY, "An international arms dealer operated in San Mona. His death will make it harder for irregular organisations to acquire weaponry.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_JOE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_JOE, "Joseph Papanus commands the queen's personal forces. What sparse information remains paints the picture of a very violent man. Due to his gambling addiction, it is believed that he could be motivated to seek new employment if significant monetary rewards are offered.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_JOE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_JOE, "Joseph Papanus was head of royal security. KIA.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_JOE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_JOE, "Joseph Papanus heads the queen's security and is one of the men behind her return to power, in the service of the invasion forces. What sparse information remains paints the picture of a very violent man. Due to his gambling addiction, it is believed that he could be motivated to seek new employment if significant monetary rewards are offered.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_JOE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_JOE, "Joseph Papanus, the queen's head of security and one of the invaders' men behind her return to power, is confirmed dead.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MADLAB) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MADLAB, "Dr. Nathaniel Kairns was head researcher of Orta until he deserted. His motivation remains unclear, but he is likely to posess useful intel and skills.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MADLAB) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MADLAB, "Dr. Nathaniel Kairns was head researcher of Orta until he deserted. His motivation remains unclear, but he is likely to possess useful intel and skills.")
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MADLAB) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MADLAB, "Once the project lead of Orta, Dr. Nathaniel Kairns could have been a valuable source of intel.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MIKE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MIKE, "The former AIM mercenary 'Mike' has been identified as part of an elite division. This is a clear indicator that the army has stepped employment of outside forces significantly. It will likely lead to some consternation among parts of the mercenary world, AIM in particular.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MIKE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MIKE, "A veteran AIM member, 'Mike' was a high-ranking mercenary in royal services. His death will have deprived the army of one of their most competent officers.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MIKE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MIKE, "The former AIM mercenary 'Mike' has been identified in an elite unit of the invasion forces. This is a clear indicator that the invaders have stepped up their employment of outside forces significantly. It will likely lead to some consternation among parts of the mercenary world, AIM in particular.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MIKE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MIKE, "A veteran AIM member, 'Mike' was a high-ranking mercenary in the invaders' service. His death will have deprived them of one of their most competent officers.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_DEVIN) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_DEVIN, "Devin Connell is more than just an arms dealer. Data reconciliation with MI5 revealed that he was linked to MI5 in some capacity. The exact details are disclosed, but his current business conduct might give some insight. It is possible he may also freelance as a mercenary from time to time.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_DEVIN) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_DEVIN, "Devin Connell was an arms dealer specialising in explosives. Rumours about a possible IRA connection could not be established or rejected.")
-		end
+		-- VR: switched off: Devin (61) is on no map of V:R's: its old maps read 61 as TNT (now 561)
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_DEVIN) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_DEVIN, "Devin Connell is more than just an arms dealer. Data reconciliation with MI5 revealed that he was linked to MI5 in some capacity. The exact details are disclosed, but his current business conduct might give some insight. It is possible he may also freelance as a mercenary from time to time.")
+		--elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_DEVIN) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_DEVIN, "Devin Connell was an arms dealer specialising in explosives. Rumours about a possible IRA connection could not be established or rejected.")
+		--end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MICKY) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MICKY, "The notorious arms dealer Micky O'Brien has been in the business for decades. He has switched to trading the rare animals parts of protected species for south-east asia buyers.")
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_MICKY) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_MICKY, "After decades of trading arms, Micky O'Brien finally ran out of luck in Arulco.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CARMEN) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CARMEN, "Carmen Dancio is a bounty hunter. He is currently in Arulco on the hunt for several targets on Interpol's 'Most Wanted' list. He is rather unscrupulous in achieving his targets.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CARMEN) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CARMEN, "Carmen Dancio is a bounty hunter. He is currently in Arulco on the hunt for several targets on Intercept's 'Most Wanted' list. He is rather unscrupulous in achieving his targets.")
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CARMEN) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CARMEN, "A seasoned bounty hunter, Carmen Dancio, was killed before further contact could be established.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CAMBRIA_HOSPITAL_MORGUE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CAMBRIA_HOSPITAL_MORGUE, "Several images taken detail a morgue in a local hospital. The often borderline excessive wounds on the deceased concur with a widespread campaign of indiscriminate killings..")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CAMBRIA_HOSPITAL_MORGUE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CAMBRIA_HOSPITAL_MORGUE, "Several images taken detail a morgue in a local hospital. The often borderline excessive wounds on the deceased concur with a widespread campaign of indiscriminate killings. As the hospital was no longer under rebel control when the images were taken, goverment accountability is in question.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CAMBRIA_HOSPITAL_MORGUE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CAMBRIA_HOSPITAL_MORGUE, "Several images taken detail a morgue in a local hospital. The often borderline excessive wounds on the deceased concur with a widespread campaign of indiscriminate killings.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CAMBRIA_HOSPITAL_MORGUE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CAMBRIA_HOSPITAL_MORGUE, "Several images taken detail a morgue in a local hospital. The often borderline excessive wounds on the deceased concur with a widespread campaign of indiscriminate killings. As the hospital is back in government hands and in use again, the invaders deny the killings were theirs.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM, "High-definition photos of the army headquarter command center still have to be investigated painstakingly, but should deliver a wealth of information to analysts.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM, "High-definition pictures of the army headquarter command center in alma are available. The usefulness is put into question, however, as the rebels have already taken the facility.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM, "High-definition photos of the invasion forces' command center in Alma still have to be investigated painstakingly, but should deliver a wealth of information to analysts.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_HQ_CONTROLROOM, "High-definition pictures of the invaders' command center in Alma are available. The usefulness is put into question, however, as the facility is back in government hands and in use again.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS, "An army storage depot in Alma houses a number of rockets. This could possibly lead to identification of as-of-yet unknown artillery pieces the army might possess.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS, "An army storage depot in Alma houses a number of rockets. The regime denies responsibility and blames the rebels, who indeed control the depot, for subverting an arms embargo.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS, "A fenced yard in Alma holds artillery missiles on launch carts, ready to be moved. This could possibly lead to identification of as-of-yet unknown artillery pieces the invasion forces might possess.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_STORAGE_ROCKETS, "A fenced yard in Alma held artillery missiles on launch carts while it was in enemy hands. The yard is back with the government, and the invaders deny the missiles were ever theirs.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_PRISON_TORTURE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_PRISON_TORTURE, "Rebels obtained images of a dedicated torture room in a military prison. This gives further credence to claims of widespread human rights abuses in the country.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_PRISON_TORTURE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_PRISON_TORTURE, "Rebels claim images show a dedicated torture room in a military prison. As the facility is under their control, the culpability of the regime is put into question by outside parties.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_PRISON_TORTURE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_PRISON_TORTURE, "Images of a dedicated torture room in a military prison held by the invasion forces give further credence to claims of widespread human rights abuses under their rule.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ALMA_PRISON_TORTURE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ALMA_PRISON_TORTURE, "Images show a dedicated torture room in a military prison that was in enemy hands until recently. The prison is back with the government and in use again, and the invaders deny the room was theirs.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE, "Dissidents claim that torture is so regular in a notorious prison that the regime has set up dedicated rooms for it. Images taken in secret paint a chilling picture indeed.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE, "Dissidents claim that torture is so regular in a notorious prison that the regime has set up dedicated rooms for it. The regime denies this and states that this 'is an obvious set-up by a terrorist gane no-one in their right mind would believe'.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE, "Torture is so regular in Tixa, held by the invasion forces, that dedicated rooms have been set up for it. Images taken in secret paint a chilling picture indeed.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE, "Dedicated torture rooms were set up in Tixa while it was in enemy hands. The prison is back with the government and in use again; the invaders call the images 'an obvious set-up no-one in their right mind would believe'.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE_DOWNSTAIRS) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE_DOWNSTAIRS, "The images coming to us from a secret section of a remote prison are hard to stomach, even for veteran analysts. The limited material dissidents managed to smuggle outside reveals both malicious, wanton destruction and ignorance of even bare lip-service to human decency.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE_DOWNSTAIRS) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE_DOWNSTAIRS, "Rebel photographers documented serious human rights abuses of staggering magnitude in a government prison. Regime sympathizers deny these allegations and point out that any loss of life is soley to blame on the rebels, who recently took the facility after fierce fighting.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE_DOWNSTAIRS) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE_DOWNSTAIRS, "The images coming to us from a secret section of a remote prison are hard to stomach, even for veteran analysts. The limited material smuggled out while the invaders hold it reveals both malicious, wanton destruction and ignorance of even bare lip-service to human decency.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE_DOWNSTAIRS) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_TIXA_TORTURE_DOWNSTAIRS, "Photographers documented serious human rights abuses of staggering magnitude in Tixa while it was in enemy hands. The invaders' sympathizers deny these allegations and blame any loss of life on the government forces, who recently retook the prison after fierce fighting and are putting it to use again.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3, "Scientists are baffled by images showing large, insect-like creatures from the caves of Arulco. Once the fighting has dies down, an expedition will want to research this.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3, "Scientists are baffled by images showing large, insect-like creatures from the caves of Arulco. As the rebels claim to have eradicated them, this is likely some kind of obscure hoax.")
+		-- VR: switched off: 1.13's photo of the creatures, on any level-3 tile: V:R has none (ENABLE_CREPITUS FALSE). Its one level-3 sector with any, F13-3, holds Hale & Burton's robots: photographed as PHOTO_FLAGS_VR_HB_BUNKER
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3, "Scientists are baffled by images showing large, insect-like creatures from the caves of Arulco. Once the fighting has dies down, an expedition will want to research this.")
+		--elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3, "Scientists are baffled by images showing large, insect-like creatures from the caves of Arulco. As the rebels claim to have eradicated them, this is likely some kind of obscure hoax.")
+		--end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_LABS) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_LABS, "Images smuggled out of a laboratory at an undisclosed location show human bodies on dissection tables. Frankly, we're out of our depth here, but this is probably not good.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_LABS) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_LABS, "After retaking a laboratory in fierce fighting, government forces released images of bodies on dissection tables, saying the invaders experimented on live prisoners. We're honestly not sure how to proceed.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_LABS) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_LABS, "Images smuggled out of laboratory at an undisclosed location show bizarre images involving prisoners, giant cats and huge amounts of irradiated goo. Frankly, we're out of our depth here, but this is probably not good.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_LABS) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_LABS, "After taking a laboratory in fierce fighting, rebels leaked images, claiming there were experiments done involving live humans, large predatory cats and 'radioactive stuff'. We're honestly not sure how to proceed.")
-		end
-		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE, "Estimates of the regime's strength will likely have to be revised, as images clearly show huge numbers of some sort of missile-based assault rifle in storage.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE, "Dissidents claim a former government storage depot contained huge numbers of missile-based weaponry. As the facility is no longer under government control, this cannot be fully verfified.")
-		end
+		-- VR: switched off: V:R's Orta level 1 has no storage room
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE, "Estimates of the regime's strength will likely have to be revised, as images clearly show huge numbers of some sort of missile-based assault rifle in storage.")
+		--elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE, "Dissidents claim a former government storage depot contained huge numbers of missile-based weaponry. As the facility is no longer under government control, this cannot be fully verfified.")
+		--end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING, "According to recent leaks, an underground facility is involved in the creation of experimental weapon systems. The exact nature of said systems has yet to be disclosed, but seems missile-based.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING, "A formerly regime-controlled facility was involved in weapons manufacturing, according to rebel sources. This is put into doubt by the fact that rebels might have altered the facility after taking it.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING, "A facility in enemy hands until recently was involved in weapons manufacturing, according to government sources. As the government is putting the facility to use again, what the invaders made there is hard to verify.")
 		end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_BALIME_MUSEUM) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_BALIME_MUSEUM, "Arulco's most important artifact, the Chalice of Chance, is on display in Balime. Dissidents protest against the sacrilege of removing it from the ruins of Chitzena in the first place.")
@@ -2583,19 +2724,19 @@ function GetPhotoData( aType )
 		end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_DRASSEN) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_DRASSEN, "Images leaked to us show details of a surface to air missile battery near Drassen. It can only be controlled via a command console, making that an obvious weakpoint.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_DRASSEN) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_DRASSEN, "Rebels detailed the control center of a recently occupied anti-air installation in the north-east. It can be presumed that other installations use similar hardware.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_DRASSEN) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_DRASSEN, "Government forces detailed the control center of an anti-air installation in the north-east, recently retaken from the invaders. It can be presumed that other installations use similar hardware.")
 		end
 				
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA, "Images leaked to us show details of a surface to air missile battery near Oronegro. The immediate placement at the coast is an obvious weakpoint, especially considering the lack of marine forces.")	-- VR: V:R calls that part of the country Oronegro
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA, "Rebels detailed the control center of a recently occupied anti-air installation in the north-west. It can be presumed that other installations use similar hardware.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CHITZENA, "Government forces detailed the control center of an anti-air installation in the north-west, recently retaken from the invaders. It can be presumed that other installations use similar hardware.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL, "Images leaked to us show details of a surface to air missile battery in the center of the country. While the placement of this installation yields overlapping air coverage on much of the country's airspace, this leaves the south-east of the country without any air coverage.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL, "The central anti-air installation was recently taken by rebels after fierce fighting. Apart from the sizeable garrison, it included mine-fields and internal gas deployment systems.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL, "Images leaked to us show details of a surface to air missile battery in the center of the country. Its placement yields overlapping air coverage with the other batteries on much of the country's airspace.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_CENTRAL, "The central anti-air installation was recently retaken from the invaders by government forces after fierce fighting. Apart from the sizeable garrison, it included mine-fields and internal gas deployment systems.")
 		end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA, "Images leaked to us show details of a heavily guarded surface to air missile battery in Burton. It can only be controlled via a command console, making that an obvious weakpoint. It is unknown whether the different batteries are somehow linked to each other.")	-- VR: V:R's Meduna is Burton
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA, "The anti-air battery in Burton itself has fallen to the rebels. It is unknown whether there are any loyalist aircraft left against whom this could be used.")	-- VR: V:R's Meduna is Burton
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_SAM_MEDUNA, "The anti-air battery in Burton itself is back in government hands. It is unknown whether the invaders have any aircraft left against which it could be used.")	-- VR: V:R's Meduna is Burton
 		end
 		
 		-- VR: V:R's own targets
@@ -2603,44 +2744,61 @@ function GetPhotoData( aType )
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MENDAX) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MENDAX, "Jules Lagrange, 'Mendax', founder of Weekly Leaks, is confirmed dead. What he had not yet published may be lost with him.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DENTIST) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DENTIST, "'The Dentist' is Wernher Zuchs, a former member of Organisation Todt, tried in absentia for war crimes. He plans fortifications for regimes and has them built with forced labour. If he works for the junta, its new installations will be hard to crack.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DENTIST) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DENTIST, "'The Dentist' is Wernher Zuchs, a former member of Organisation Todt, tried in absentia for war crimes. He plans fortifications for regimes and has them built with forced labour. If he works for the invaders, their new installations will be hard to crack.")
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DENTIST) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DENTIST, "Wernher Zuchs, 'the Dentist', wanted since 1976 for war crimes, is confirmed dead.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IGGY) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IGGY, "Igmus 'Iggy' Palkov, a heavy weapons expert listed as missing in action since Burton fell, has been identified among enemy forces. Having fought on both sides of the revolution, he knows a great deal about each.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IGGY) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IGGY, "Igmus 'Iggy' Palkov, once of the queen's elite forces and later of the revolution, is confirmed dead.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IGGY) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IGGY, "Igmus 'Iggy' Palkov, a heavy weapons expert, worked for The Agency in Burton and went over to the invaders when they came. Having served both sides, he knows a great deal about each.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IGGY) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IGGY, "Igmus 'Iggy' Palkov, The Agency's man in Burton who went over to the invaders, is confirmed dead.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MORRIS) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MORRIS, "Rodrigo Morris, the 'Trident of Tracona', former deputy commander of the Traconian military, was believed killed after the battle of Varrez. He is alive, in Arulco, and leads death squads in the south. He is wanted for war crimes.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MORRIS) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MORRIS, "Rodrigo Morris, the 'Trident of Tracona', wanted for war crimes, is confirmed dead.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MORRIS) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MORRIS, "Rodrigo Morris, the 'Trident of Tracona', former deputy commander of the Traconian military, was believed killed after the battle of Varrez. He is alive, leads the invaders' death squads from a camp in the middle of the country and is on Intercept's Most Wanted list for war crimes.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MORRIS) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MORRIS, "Rodrigo Morris, the 'Trident of Tracona', on Intercept's Most Wanted list for war crimes, is confirmed dead.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_AYALA) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_AYALA, "Colonel Jose Ayala is a paratrooper officer of the Arulcan army. An officer of his rank knows where and when the airborne troops will strike next.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_AYALA) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_AYALA, "Colonel Jose Ayala, a paratrooper officer of the Arulcan army. KIA.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_AYALA) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_AYALA, "Colonel Jose Ayala is an Arulcan paratrooper officer in the service of the invasion forces, at the head of their death squads. An officer of his rank knows where and when the airborne troops will strike next.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_AYALA) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_AYALA, "Colonel Jose Ayala, an Arulcan paratrooper officer in the invaders' service. KIA.")
 		end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_SLAY) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_SLAY, "'Terry' is Richard Ruttwen, 'Slay', a Canadian sniper on Intercept's Most Wanted list. He usually shoots from rooftops, and the governments that want him arrested have also been his best clients.")
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_SLAY) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_SLAY, "Richard Ruttwen, 'Slay', the sniper on Intercept's Most Wanted list, is confirmed dead.")
 		end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MOM) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MOM, "'Annie' is the 'Matron of Mayhem', MOM, a Scottish assassin on Intercept's Most Wanted list. She kills with sarin and other nerve gases, and rarely only her target.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MOM) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MOM, "The 'Matron of Mayhem', wanted by Intercept for mass murder with nerve gas, is confirmed dead.")
-		end
+		-- VR: switched off: Annie (82), Chris (83) and Tiffany (110) are out of V:R's world
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MOM) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MOM, "'Annie' is the 'Matron of Mayhem', MOM, a Scottish assassin on Intercept's Most Wanted list. She kills with sarin and other nerve gases, and rarely only her target.")
+		--elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_MOM) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_MOM, "The 'Matron of Mayhem', wanted by Intercept for mass murder with nerve gas, is confirmed dead.")
+		--end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR, "'Chris' is Kris Carver, 'The Impostor', an American master of disguise on Intercept's Most Wanted list, wanted for multiple murders. This photo may be the only true likeness of him for a while.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR, "Kris Carver, 'The Impostor', wanted by Intercept for multiple murders, is confirmed dead.")
-		end
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR, "'Chris' is Kris Carver, 'The Impostor', an American master of disguise on Intercept's Most Wanted list, wanted for multiple murders. This photo may be the only true likeness of him for a while.")
+		--elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_IMPOSTOR, "Kris Carver, 'The Impostor', wanted by Intercept for multiple murders, is confirmed dead.")
+		--end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY, "'Joe' is a mob hitman. Someone with money and enemies has brought him to Arulco.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY, "A mob hitman known as Joe is confirmed dead.")
-		end
+		--if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY, "'Joe' is a mob hitman. Someone with money and enemies has brought him to Arulco.")
+		--elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_TIFFANY, "A mob hitman known as Joe is confirmed dead.")
+		--end
 		
-		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE, "Images of Burton Airport show where the army bases, refuels and rearms its helicopters.")
-		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE, "Images of the helicopter base at Burton Airport, taken after the base fell to the rebels. Of little use to the war effort now.")
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE, "Images of Burton Airport show where the invasion forces base, refuel and rearm their helicopters.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE, "Images of the helicopter base at Burton Airport, taken after government forces retook the base. Of little use to the war effort now.")
 		end
 		
 		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT, "Images from inside Kingpin's fort show how much firepower the San Mona syndicate keeps outside its home town.")
 		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_KINGPIN_FORT, "Images from inside Kingpin's fort. With Peter Klauss dead, the syndicate that held it is breaking apart.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DEIDRANNA) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DEIDRANNA, "R.I.S. compared the photo with archive images of Queen Deidranna. The face is close, but not close enough: we cannot confirm that the woman in it is the queen.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DEIDRANNA) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DEIDRANNA, "The woman known as Queen Deidranna is confirmed dead. R.I.S. notes that our photo of her never fully matched the archive images of the queen.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_HB_BUNKER) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_HB_BUNKER, "Hale & Burton's bunker holds an assembly line for large bombs, laboratories, barracks for a garrison, and walking combat machines to guard them. Whatever the company is preparing there, it is not for the civilian market.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_HB_BUNKER) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_HB_BUNKER, "Images from inside a Hale & Burton bunker, taken after government forces cleared it: an assembly line for large bombs, laboratories and barracks. The company denies the bunker is its own.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DEATH_CAMP) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DEATH_CAMP, "Photos from the invaders' camp the locals call the Death Camp show a wall riddled with bullet holes, where prisoners are shot by firing squad. While the invaders hold the camp, they cannot pass this off as anyone else's work.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_DEATH_CAMP) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_DEATH_CAMP, "Photos of the execution wall at the Death Camp, taken after government forces freed the camp. The invaders call them staged.")
+		end
+		
+		if ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_SAM_AIRFIELD) == PhotoFlag.VERIFIED ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_SAM_AIRFIELD, "Images leaked to us show the control center of a hidden surface to air missile battery at an airfield in the south-east. It covers the part of the country the other batteries do not reach.")
+		elseif ( GetModderLUAFact(ModSpecificActions.PHOTO_FLAGS_VR_SAM_AIRFIELD) == PhotoFlag.VERIFIED_RESULT_2 ) then	SetPhotoFactLaptopData(aType, ModSpecificActions.PHOTO_FLAGS_VR_SAM_AIRFIELD, "Government forces detailed the control center of an anti-air installation at an airfield in the south-east, recently retaken from the invaders. It now covers the south-east for the government.")
 		end
 		
 	end
@@ -2811,6 +2969,8 @@ function VerifyPhotoState(aIndex)
 				
 			end
 		
+		-- VR: switched off: Devin (61) is on no map of V:R's: its old maps read 61 as TNT (now 561)
+		--[[
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_DEVIN) then
 		
 			if ( MercIsDead(Profil.DEVIN) )  then
@@ -2827,6 +2987,7 @@ function VerifyPhotoState(aIndex)
 			
 			end
 			
+		]]
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_MICKY) then
 		
 			if ( MercIsDead(Profil.MICKY) )  then
@@ -2871,7 +3032,7 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 7 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the conditions in Salinas hospital. Amount lowered as sector is no longer government-controlled, culpability for any crimes no longer undeniable.")	-- VR: V:R's F8 is Salinas' hospital
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the conditions in Salinas hospital. Amount lowered as the sector is no longer in enemy hands, so the invaders can deny the crimes.")	-- VR: V:R's F8 is Salinas' hospital
 			
 			end
 		
@@ -2887,7 +3048,7 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 10 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the Alma military headquarter. Amount lowered as informatino is now outdated due to the ousting of regime troops.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the Alma military headquarter. Amount lowered as information is now outdated due to the ousting of the invasion forces.")
 			
 			end
 			
@@ -2897,13 +3058,13 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 20 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the contents of a military depot in Alma.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the missile yard in Alma.")
 			
 			else
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 10 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the contents of a military depot in Alma. Amount lowered as information is now outdated due to the ousting of regime troops.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the missile yard in Alma. Amount lowered as information is now outdated due to the ousting of the invasion forces.")
 			
 			end
 		
@@ -2919,7 +3080,7 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 8 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting torture in a military prison. Amount lowered as sector is no longer government-controlled, culpability for any crimes no longer undeniable.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting torture in a military prison. Amount lowered as the sector is no longer in enemy hands, so the invaders can deny the crimes.")
 			
 			end
 			
@@ -2935,7 +3096,7 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 8 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting torture in a prison. Amount lowered as sector is no longer government-controlled, culpability for any crimes no longer undeniable.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting torture in a prison. Amount lowered as the sector is no longer in enemy hands, so the invaders can deny the crimes.")
 			
 			end
 			
@@ -2951,10 +3112,12 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 10 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting torture in a prison. Amount lowered as sector is no longer government-controlled, culpability for any crimes no longer undeniable.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting torture in a prison. Amount lowered as the sector is no longer in enemy hands, so the invaders can deny the crimes.")
 			
 			end
 		
+		-- VR: switched off: 1.13's photo of the creatures, on any level-3 tile: V:R has none (ENABLE_CREPITUS FALSE). Its one level-3 sector with any, F13-3, holds Hale & Burton's robots: photographed as PHOTO_FLAGS_VR_HB_BUNKER
+		--[[
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_CREATURE_LVL3) then
 		
 			if ( CheckQuest(Quests.QUEST_CREATURES) == pQuest.QUESTDONE )  then
@@ -2972,22 +3135,25 @@ function VerifyPhotoState(aIndex)
 				
 			end
 		
+		]]
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_ORTA_LABS) then
 		
 			if ( GetNumHostilesInSector(4, SectorY.MAP_ROW_K, 1) > 0 )  then	-- VR: Orta (K4-1), where the photo is taken; 1.13 tested Tixa's J9-1
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED )				
 				AddIntel( 15 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting bizarre experiments in secret lab.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting bizarre experiments in a secret lab.")
 			
 			else
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 10 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting bizarre experiments in secret lab. Amount lowered as sector is no longer government-controlled, culpability for any crimes no longer undeniable.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting bizarre experiments in a secret lab. Amount lowered as the sector is no longer in enemy hands, so the invaders can deny the crimes.")
 			
 			end
 			
+		-- VR: switched off: V:R's Orta level 1 has no storage room
+		--[[
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_ORTA_STORAGE) then
 		
 			if ( GetNumHostilesInSector(4, SectorY.MAP_ROW_K, 1) > 0 )  then	-- VR: Orta (K4-1); 1.13 tested J9-1
@@ -3000,10 +3166,11 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 4 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for recording huge amounts of weaponry in army storage. Amount lowered as sector is no longer government-controlled, culpability for any crimes no longer undeniable.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for recording huge amounts of weaponry in army storage. Amount lowered as the sector is no longer in enemy hands, so the invaders can deny the crimes.")
 			
 			end
 		
+		]]
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_ORTA_MANUFACTURING) then
 		
 			if ( GetNumHostilesInSector(4, SectorY.MAP_ROW_K, 1) > 0 )  then	-- VR: Orta (K4-1); 1.13 tested J9-1
@@ -3016,7 +3183,7 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 6 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting a weapons manufacturing line. Amount lowered as sector is no longer government-controlled, culpability for any crimes no longer undeniable.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting a weapons manufacturing line. Amount lowered as the sector is no longer in enemy hands, so the invaders can deny the crimes.")
 			
 			end
 		
@@ -3048,7 +3215,7 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 4 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting unsafe working conditions in Grumm. Amount lowered as sector is no longer government-controlled, culpability for any crimes no longer undeniable.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting unsafe working conditions in Grumm. Amount lowered as the sector is no longer in enemy hands, so the invaders can deny the crimes.")
 			
 			end
 			
@@ -3086,7 +3253,7 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 6 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Drassen. Amount lowered as sector is no longer government-controlled and thus the information is outdated.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Drassen. Amount lowered as the sector is no longer in enemy hands and thus the information is outdated.")
 			
 			end
 		
@@ -3102,7 +3269,7 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 6 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Oronegro. Amount lowered as sector is no longer government-controlled and thus the information is outdated.")	-- VR: V:R calls that part of the country Oronegro
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Oronegro. Amount lowered as the sector is no longer in enemy hands and thus the information is outdated.")	-- VR: V:R calls that part of the country Oronegro
 			
 			end
 		
@@ -3118,7 +3285,7 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 7 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Salinas. Amount lowered as sector is no longer government-controlled and thus the information is outdated.")	-- VR: V:R calls that part of the country Salinas
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation near Salinas. Amount lowered as the sector is no longer in enemy hands and thus the information is outdated.")	-- VR: V:R calls that part of the country Salinas
 			
 			end
 		
@@ -3134,7 +3301,7 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )				
 				AddIntel( 8 )					
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation in Burton. Amount lowered as sector is no longer government-controlled and thus the information is outdated.")	-- VR: V:R's Meduna is Burton
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the hard- and software of an anti-air installation in Burton. Amount lowered as the sector is no longer in enemy hands and thus the information is outdated.")	-- VR: V:R's Meduna is Burton
 			
 			end
 		
@@ -3235,6 +3402,8 @@ function VerifyPhotoState(aIndex)
 			
 			end
 		
+		-- VR: switched off: Annie (82), Chris (83) and Tiffany (110) are out of V:R's world
+		--[[
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_MOM) then
 		
 			if ( MercIsDead(Profil.ANNIE) )  then
@@ -3283,6 +3452,7 @@ function VerifyPhotoState(aIndex)
 			
 			end
 		
+		]]
 		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_BURTON_HELIBASE) then
 		
 			if ( GetNumHostilesInSector(3, SectorY.MAP_ROW_N, 0) > 0 )  then
@@ -3295,7 +3465,71 @@ function VerifyPhotoState(aIndex)
 			
 				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
 				AddIntel( 6 )
-				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the helicopter base at Burton Airport. Amount lowered as the base is no longer government-controlled.")
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting the helicopter base at Burton Airport. Amount lowered as the base is no longer in enemy hands.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_DEIDRANNA) then
+		
+			if ( MercIsDead(Profil.DEIDRANNA) == false )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 35 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for the photo of 'Queen Deidranna'.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 15 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for the photo of 'Queen Deidranna'. Amount lowered due to death.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_HB_BUNKER) then
+		
+			if ( GetNumHostilesInSector(13, SectorY.MAP_ROW_F, 3) > 0 )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 40 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting Hale & Burton's bunker.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 15 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting Hale & Burton's bunker. Amount lowered as the bunker is no longer in the company's hands.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_DEATH_CAMP) then
+		
+			if ( GetNumHostilesInSector(10, SectorY.MAP_ROW_I, 0) > 0 )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 20 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting executions at the Death Camp.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 8 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting executions at the Death Camp. Amount lowered as the sector is no longer in enemy hands, so the invaders can deny the crimes.")
+			
+			end
+		
+		elseif (aIndex == ModSpecificActions.PHOTO_FLAGS_VR_SAM_AIRFIELD) then
+		
+			if ( GetNumHostilesInSector(16, SectorY.MAP_ROW_N, 0) > 0 )  then
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED )
+				AddIntel( 14 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting an anti-air installation at an airfield in the south-east.")
+			
+			else
+			
+				SetPhotoState( aIndex, PhotoFlag.VERIFIED_RESULT_2 )
+				AddIntel( 7 )
+				SetScreenMsg(FontColour.FONT_MCOLOR_LTGREEN, "Received RIS compensation for documenting an anti-air installation at an airfield in the south-east. Amount lowered as the sector is no longer in enemy hands and thus the information is outdated.")
 			
 			end
 		

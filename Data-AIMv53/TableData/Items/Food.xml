@@ -5,8 +5,6 @@
 		<szName>(none)</szName>
 		<bFoodPoints>0</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>0</ubPortionSize>
-		<bMoraleMod>0</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -14,8 +12,6 @@
 		<szName>Canteen</szName>
 		<bFoodPoints>0</bFoodPoints>
 		<bDrinkPoints>2000</bDrinkPoints>
-		<ubPortionSize>20</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -23,8 +19,6 @@
 		<szName>Alcohol</szName>
 		<bFoodPoints>0</bFoodPoints>
 		<bDrinkPoints>6000</bDrinkPoints>
-		<ubPortionSize>10</ubPortionSize>
-		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -32,8 +26,6 @@
 		<szName>Beer</szName>
 		<bFoodPoints>0</bFoodPoints>
 		<bDrinkPoints>2200</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>3</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -41,8 +33,6 @@
 		<szName>Wine</szName>
 		<bFoodPoints>0</bFoodPoints>
 		<bDrinkPoints>4400</bDrinkPoints>
-		<ubPortionSize>20</ubPortionSize>
-		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -50,8 +40,6 @@
 		<szName>Protein bar</szName>
 		<bFoodPoints>150</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>20</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -59,8 +47,6 @@
 		<szName>MRE</szName>
 		<bFoodPoints>1200</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -68,8 +54,6 @@
 		<szName>EPA</szName>
 		<bFoodPoints>1600</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>50</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -77,8 +61,6 @@
 		<szName>Calorie Mate</szName>
 		<bFoodPoints>100</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>10</ubPortionSize>
-		<bMoraleMod>0</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -86,8 +68,6 @@
 		<szName>Peak EPA</szName>
 		<bFoodPoints>80</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>15</ubPortionSize>
-		<bMoraleMod>0</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -95,8 +75,6 @@
 		<szName>Hotdog</szName>
 		<bFoodPoints>380</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>1.8</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -104,8 +82,6 @@
 		<szName>Hamburger</szName>
 		<bFoodPoints>420</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>1.6</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -113,8 +89,6 @@
 		<szName>Fries</szName>
 		<bFoodPoints>160</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>1.5</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -122,8 +96,6 @@
 		<szName>Pizza</szName>
 		<bFoodPoints>620</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>13</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>1.8</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -131,8 +103,6 @@
 		<szName>Spam</szName>
 		<bFoodPoints>600</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>50</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>0.1</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -140,8 +110,6 @@
 		<szName>Spam 2</szName>
 		<bFoodPoints>800</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>50</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>0.1</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -149,8 +117,6 @@
 		<szName>C. vegetables</szName>
 		<bFoodPoints>600</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>50</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>0.1</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -158,8 +124,6 @@
 		<szName>C. scorpions</szName>
 		<bFoodPoints>360</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>0.1</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -167,8 +131,6 @@
 		<szName>Cat food</szName>
 		<bFoodPoints>320</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>-2</bMoraleMod>
 		<usDecayRate>0.1</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -176,8 +138,6 @@
 		<szName>Baked beans</szName>
 		<bFoodPoints>620</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>50</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>0.1</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -185,8 +145,6 @@
 		<szName>Steak</szName>
 		<bFoodPoints>920</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>2.1</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -194,8 +152,6 @@
 		<szName>Bean stew</szName>
 		<bFoodPoints>800</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>2.0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -203,8 +159,6 @@
 		<szName>French toast</szName>
 		<bFoodPoints>300</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>1.6</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -212,8 +166,6 @@
 		<szName>Crepes</szName>
 		<bFoodPoints>340</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>1.9</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -221,8 +173,6 @@
 		<szName>Pasta</szName>
 		<bFoodPoints>860</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>2.2</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -230,8 +180,6 @@
 		<szName>Omelet</szName>
 		<bFoodPoints>700</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>2.1</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -239,8 +187,6 @@
 		<szName>Cow meat</szName>
 		<bFoodPoints>2000</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>10</ubPortionSize>
-		<bMoraleMod>-2</bMoraleMod>
 		<usDecayRate>3</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -248,8 +194,6 @@
 		<szName>Bloodcat meat</szName>
 		<bFoodPoints>2200</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>10</ubPortionSize>
-		<bMoraleMod>-2</bMoraleMod>
 		<usDecayRate>3.2</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -257,8 +201,6 @@
 		<szName>Bread</szName>
 		<bFoodPoints>550</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>20</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>1</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -266,8 +208,6 @@
 		<szName>Applepie</szName>
 		<bFoodPoints>600</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>50</ubPortionSize>
-		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>1.7</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -275,8 +215,6 @@
 		<szName>Water drum</szName>
 		<bFoodPoints>0</bFoodPoints>
 		<bDrinkPoints>100000</bDrinkPoints>
-		<ubPortionSize>1</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -284,8 +222,6 @@
 		<szName>PET bottle</szName>
 		<bFoodPoints>0</bFoodPoints>
 		<bDrinkPoints>2000</bDrinkPoints>
-		<ubPortionSize>20</ubPortionSize>
-		<bMoraleMod>0</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -293,8 +229,6 @@
 		<szName>Vegetable juice</szName>
 		<bFoodPoints>60</bFoodPoints>
 		<bDrinkPoints>2000</bDrinkPoints>
-		<ubPortionSize>20</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>1.2</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -302,8 +236,6 @@
 		<szName>Milk</szName>
 		<bFoodPoints>10</bFoodPoints>
 		<bDrinkPoints>2000</bDrinkPoints>
-		<ubPortionSize>20</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>1.8</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -311,8 +243,6 @@
 		<szName>Energy drink</szName>
 		<bFoodPoints>0</bFoodPoints>
 		<bDrinkPoints>800</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>0</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -320,8 +250,6 @@
 		<szName>Energy drink 2</szName>
 		<bFoodPoints>0</bFoodPoints>
 		<bDrinkPoints>700</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>0</bMoraleMod>
 		<usDecayRate>0</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -329,8 +257,6 @@
 		<szName>Coffee</szName>
 		<bFoodPoints>0</bFoodPoints>
 		<bDrinkPoints>600</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>2</bMoraleMod>
 		<usDecayRate>0.2</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -338,8 +264,6 @@
 		<szName>Oatmeal</szName>
 		<bFoodPoints>500</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>100</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>2.3</usDecayRate>
 	</FOOD>
 	<FOOD>
@@ -347,8 +271,62 @@
 		<szName>Bag of rice</szName>
 		<bFoodPoints>2000</bFoodPoints>
 		<bDrinkPoints>0</bDrinkPoints>
-		<ubPortionSize>5</ubPortionSize>
-		<bMoraleMod>1</bMoraleMod>
 		<usDecayRate>1.5</usDecayRate>
+	</FOOD>
+	<FOOD>
+		<uiIndex>40</uiIndex>
+		<szName>Soda</szName>
+		<bFoodPoints>0</bFoodPoints>
+		<bDrinkPoints>600</bDrinkPoints>
+		<usDecayRate>0</usDecayRate>
+	</FOOD>
+	<FOOD>
+		<uiIndex>39</uiIndex>
+		<szName>Bladder</szName>
+		<bFoodPoints>0</bFoodPoints>
+		<bDrinkPoints>4000</bDrinkPoints>
+		<usDecayRate>0</usDecayRate>
+	</FOOD>
+	<FOOD><!-- V:R's Nachos (item 2910): Fries's points and decay -->
+		<uiIndex>41</uiIndex>
+		<szName>Nachos</szName>
+		<bFoodPoints>160</bFoodPoints>
+		<bDrinkPoints>0</bDrinkPoints>
+		<usDecayRate>1.5</usDecayRate>
+	</FOOD>
+	<FOOD><!-- V:R's Pancakes (item 2911): Pizza's points and decay -->
+		<uiIndex>42</uiIndex>
+		<szName>Pancakes</szName>
+		<bFoodPoints>620</bFoodPoints>
+		<bDrinkPoints>0</bDrinkPoints>
+		<usDecayRate>1.8</usDecayRate>
+	</FOOD>
+	<FOOD><!-- V:R's Noodles (item 2912): Cat food's points and decay -->
+		<uiIndex>43</uiIndex>
+		<szName>Noodles</szName>
+		<bFoodPoints>320</bFoodPoints>
+		<bDrinkPoints>0</bDrinkPoints>
+		<usDecayRate>0.1</usDecayRate>
+	</FOOD>
+	<FOOD><!-- V:R's Cheez Doodles (item 2913): Hamburger's points and decay -->
+		<uiIndex>44</uiIndex>
+		<szName>Cheez Doodles</szName>
+		<bFoodPoints>420</bFoodPoints>
+		<bDrinkPoints>0</bDrinkPoints>
+		<usDecayRate>1.6</usDecayRate>
+	</FOOD>
+	<FOOD><!-- V:R's Twinkie (item 2914): Fries's points and decay -->
+		<uiIndex>45</uiIndex>
+		<szName>Twinkie</szName>
+		<bFoodPoints>160</bFoodPoints>
+		<bDrinkPoints>0</bDrinkPoints>
+		<usDecayRate>1.5</usDecayRate>
+	</FOOD>
+	<FOOD><!-- V:R's BBQ Sauce (item 2915): Cat food's points and decay -->
+		<uiIndex>46</uiIndex>
+		<szName>BBQ Sauce</szName>
+		<bFoodPoints>320</bFoodPoints>
+		<bDrinkPoints>0</bDrinkPoints>
+		<usDecayRate>0.1</usDecayRate>
 	</FOOD>
 </FOODSLIST>

@@ -1,0 +1,6324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TAUNTS>
+	<!-- V:R: the militia's own written taunts. Who says each line is in VR_MilitiaTaunts.txt, by the key of its text: the militia say only these, and nobody else says them (vr Vengeance/VRCivVoices.cpp), so the lines have no class, attitude or sex flags. -->
+	<TAUNT>
+		<uiIndex>0</uiIndex>
+		<szText>Soldiers! Soldiers, over there!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>1</uiIndex>
+		<szText>Somebody's coming! Wake up!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>2</uiIndex>
+		<szText>They're here. They're really here.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>3</uiIndex>
+		<szText>Something moved! I swear it moved!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>4</uiIndex>
+		<szText>Uniforms! Real ones! Get down!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>5</uiIndex>
+		<szText>The queen's dogs! Everyone, look!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>6</uiIndex>
+		<szText>Don't move! Just- don't move!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>7</uiIndex>
+		<szText>Get out of my town! Please!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>8</uiIndex>
+		<szText>I sold you bread, you ungrateful bastard!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>9</uiIndex>
+		<szText>Hands up! Is that how it goes? Hands up!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>10</uiIndex>
+		<szText>What was that? Who's there?</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>11</uiIndex>
+		<szText>I'll look. Why is it always me?</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>12</uiIndex>
+		<szText>Probably a goat. Please be a goat.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>13</uiIndex>
+		<szText>One's over there! There! Where I'm pointing!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>14</uiIndex>
+		<szText>Traitors on the left! Your left!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>15</uiIndex>
+		<szText>Shooting! I'm shooting!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>16</uiIndex>
+		<szText>Breathe, aim, squeeze, like they said!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>17</uiIndex>
+		<szText>Saint Christopher, guide this bullet!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>18</uiIndex>
+		<szText>Your fake queen isn't worth dying for!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>19</uiIndex>
+		<szText>Do they pay you? Nobody pays me!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>20</uiIndex>
+		<szText>Sorry! No... no, I'm not sorry!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>21</uiIndex>
+		<szText>Keep your head down! I'm new at this!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>22</uiIndex>
+		<szText>Hands, stop shaking! Fire!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>23</uiIndex>
+		<szText>Leave us alone! Leave us alone!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>24</uiIndex>
+		<szText>Which way does this point? Firing!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>25</uiIndex>
+		<szText>Everybody cover your ears!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>26</uiIndex>
+		<szText>Grenade! I pulled the pin! Now what?</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>27</uiIndex>
+		<szText>Catch! No, wait, don't throw it back!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>28</uiIndex>
+		<szText>Fire in the hole! Did I say it right?</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>29</uiIndex>
+		<szText>That was my best fish knife!</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>30</uiIndex>
+		<szText>Here I come! Stand still so I don't trip!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>31</uiIndex>
+		<szText>My father taught me to fight! A little!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>32</uiIndex>
+		<szText>I've wrestled pigs bigger than you!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>33</uiIndex>
+		<szText>I hit one! I actually hit one!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>34</uiIndex>
+		<szText>Did that hurt? It looked like it hurt!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>35</uiIndex>
+		<szText>That's for the curfew!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>36</uiIndex>
+		<szText>Jesus... where did the head go?</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>37</uiIndex>
+		<szText>I'm going to be sick.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>38</uiIndex>
+		<szText>Missed! How did I miss?</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>39</uiIndex>
+		<szText>Damn it, the gun pulls left!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>40</uiIndex>
+		<szText>Hold still, you bastard!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>41</uiIndex>
+		<szText>Is it over? Are you dead?</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>42</uiIndex>
+		<szText>God forgive me. And thank you.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>43</uiIndex>
+		<szText>Nobody tell my mother about this.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>44</uiIndex>
+		<szText>One less invader! Just one, but still!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>45</uiIndex>
+		<szText>I did it. I can't believe I did it.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>46</uiIndex>
+		<szText>You should have picked our side!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>47</uiIndex>
+		<szText>Stay down! Please stay down!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>48</uiIndex>
+		<szText>That was close! Too close!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>49</uiIndex>
+		<szText>I felt it go past my ear!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>50</uiIndex>
+		<szText>I'm alive! How am I alive?</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>51</uiIndex>
+		<szText>Not today! I have a shop to open!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>52</uiIndex>
+		<szText>Watch it! I just got these boots!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>53</uiIndex>
+		<szText>I'm hit! I'm hit!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>54</uiIndex>
+		<szText>My arm! Ahh, my arm!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>55</uiIndex>
+		<szText>Hurts! It hurts so much!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>56</uiIndex>
+		<szText>Shit! That went right in!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>57</uiIndex>
+		<szText>Medic! Somebody, please!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>58</uiIndex>
+		<szText>Blood... it won't stop... help me...</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>59</uiIndex>
+		<szText>Cold... why is it so cold...</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>60</uiIndex>
+		<szText>Eyes! Who turned off the sun?!</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>61</uiIndex>
+		<szText>What? What? I can't hear a thing!</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>62</uiIndex>
+		<szText>Gas! Can't... breathe!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>63</uiIndex>
+		<szText>Back! Everybody back!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>64</uiIndex>
+		<szText>Nope! I'm going! I'm going!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>65</uiIndex>
+		<szText>Tactical retreat! That's what they call it!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>66</uiIndex>
+		<szText>Cover me! I'll be brave later!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>67</uiIndex>
+		<szText>Reloading! Fingers, work! Work!</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>68</uiIndex>
+		<szText>Empty! Who has bullets? Anyone?</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>69</uiIndex>
+		<szText>Is that one of ours? No! Enemy!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>70</uiIndex>
+		<szText>Helmets! I see helmets! Get up!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>71</uiIndex>
+		<szText>Hide the money! No, wait, shoot them!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>72</uiIndex>
+		<szText>I see one! I think I see one!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>73</uiIndex>
+		<szText>The queen's lot! Oh no, oh no, no!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>74</uiIndex>
+		<szText>Psst! Psst! Soldiers out there, look!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>75</uiIndex>
+		<szText>Hello! I mean- drop your gun!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>76</uiIndex>
+		<szText>Stop right there! Or... or else!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>77</uiIndex>
+		<szText>Go away! We have mercs! Real ones!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>78</uiIndex>
+		<szText>Careful! This thing is loaded! I think!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>79</uiIndex>
+		<szText>Hello? Anyone? Please say no.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>80</uiIndex>
+		<szText>Rosa? If that's you, it's not funny!</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>81</uiIndex>
+		<szText>That noise had boots on.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>82</uiIndex>
+		<szText>There! No, there! Oh, just shoot there!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>83</uiIndex>
+		<szText>Two of them! Or three! A lot!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>84</uiIndex>
+		<szText>Is it working? It's working!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>85</uiIndex>
+		<szText>Ow, it kicks! Again! Again!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>86</uiIndex>
+		<szText>Aim for the middle! The big part!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>87</uiIndex>
+		<szText>You smashed my stall! Here's your change!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>88</uiIndex>
+		<szText>Ha ha! Sorry! I laugh when I'm scared!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>89</uiIndex>
+		<szText>Tracona's money won't stop bullets!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>90</uiIndex>
+		<szText>You... you... you big bastard!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>91</uiIndex>
+		<szText>Open your eyes, stupid! Shoot!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>92</uiIndex>
+		<szText>We outnumber you! Probably!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>93</uiIndex>
+		<szText>This is such a bad idea! Firing!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>94</uiIndex>
+		<szText>Big tube, big boom! Watch this!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>95</uiIndex>
+		<szText>Overhand, overhand! Grenade!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>96</uiIndex>
+		<szText>Get out of my hand! Grenade!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>97</uiIndex>
+		<szText>One, two- oh, forget three! Go!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>98</uiIndex>
+		<szText>Please stick! Please stick!</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>99</uiIndex>
+		<szText>I don't know what I'm doing! Aaah!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>100</uiIndex>
+		<szText>Get away! I bite! I really bite!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>101</uiIndex>
+		<szText>Careful! My elbows are very sharp!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>102</uiIndex>
+		<szText>I'm small, but I'm really angry!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>103</uiIndex>
+		<szText>Wait, that was me? That was me!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>104</uiIndex>
+		<szText>You're bleeding! So stop coming!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>105</uiIndex>
+		<szText>Oh! Got you! Am I good at this?</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>106</uiIndex>
+		<szText>I'm never eating melons again.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>107</uiIndex>
+		<szText>Don't look. Don't look. Oh, I looked.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>108</uiIndex>
+		<szText>I shot the sky! Sorry, sky!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>109</uiIndex>
+		<szText>Stupid gun! Stupid, stupid me!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>110</uiIndex>
+		<szText>Was it close? It felt close!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>111</uiIndex>
+		<szText>Is it bad that I'm happy? Is it?</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>112</uiIndex>
+		<szText>Wait until I tell my sisters!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>113</uiIndex>
+		<szText>Next! But one at a time, please!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>114</uiIndex>
+		<szText>I'm shaking. Is everyone else shaking?</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>115</uiIndex>
+		<szText>You never paid for those eggs!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>116</uiIndex>
+		<szText>I'll pray for you later! Busy now!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>117</uiIndex>
+		<szText>That's what you get! Right? Right!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>118</uiIndex>
+		<szText>Thank you, Saint Anne! I owe you a candle!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>119</uiIndex>
+		<szText>Missed! Now please don't try again!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>120</uiIndex>
+		<szText>Ha! You shoot worse than I do!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>121</uiIndex>
+		<szText>My heart! Oh, my poor heart!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>122</uiIndex>
+		<szText>Please aim somewhere else! Anywhere!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>123</uiIndex>
+		<szText>Mama! Ahh! Mama!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>124</uiIndex>
+		<szText>My hand! I need that hand!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>125</uiIndex>
+		<szText>Shit, shit, shit! Ahh!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>126</uiIndex>
+		<szText>They shot me! Why me? Ahh!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>127</uiIndex>
+		<szText>Side! My side! Somebody look!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>128</uiIndex>
+		<szText>Dizzy... so dizzy... hold me...</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>129</uiIndex>
+		<szText>Press on it... please... don't let go...</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>130</uiIndex>
+		<szText>Eyes! They burn! Where is everyone?</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>131</uiIndex>
+		<szText>Ears! Everything's humming! Hello?</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>132</uiIndex>
+		<szText>Throat! It's in my throat! Air!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>133</uiIndex>
+		<szText>Wait for me! Wait for me!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>134</uiIndex>
+		<szText>I'm brave, not stupid! Back!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>135</uiIndex>
+		<szText>Go, go! My legs know the way!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>136</uiIndex>
+		<szText>Pack up like it's raining! Go!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>137</uiIndex>
+		<szText>Reloading! Wrong way! Okay, okay!</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>138</uiIndex>
+		<szText>Click? Why does it go click?</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>139</uiIndex>
+		<szText>There they are! The killers!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>140</uiIndex>
+		<szText>Soldiers! Over there, there!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>141</uiIndex>
+		<szText>It's them! God help me, it's them!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>142</uiIndex>
+		<szText>Traitors! In the queen's colours!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>143</uiIndex>
+		<szText>Queen's dogs! Here they come!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>144</uiIndex>
+		<szText>Wake up! They're back!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>145</uiIndex>
+		<szText>Remember the square? I was there!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>146</uiIndex>
+		<szText>This was my farm, you thieves!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>147</uiIndex>
+		<szText>Traitor! You sold us all!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>148</uiIndex>
+		<szText>My brother was nineteen, you bastard!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>149</uiIndex>
+		<szText>Come out! I'm not afraid of you!</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>150</uiIndex>
+		<szText>I heard you. I'm not afraid anymore.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>151</uiIndex>
+		<szText>Something moved. I'll find you!</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>152</uiIndex>
+		<szText>One right there! Shoot! Shoot!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>153</uiIndex>
+		<szText>Two of them! Coming around!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>154</uiIndex>
+		<szText>Die! Just die, damn you!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>155</uiIndex>
+		<szText>You shot my sister! You shot her!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>156</uiIndex>
+		<szText>Everything I had, you took!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>157</uiIndex>
+		<szText>Get out of my country!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>158</uiIndex>
+		<szText>Murderers, every last one of you!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>159</uiIndex>
+		<szText>Shoot back! I'm right here!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>160</uiIndex>
+		<szText>What did they pay you to sell us?</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>161</uiIndex>
+		<szText>You killed a teacher! A teacher!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>162</uiIndex>
+		<szText>Run, like we had to run!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>163</uiIndex>
+		<szText>Burn, like you burned our homes!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>164</uiIndex>
+		<szText>Here's what you brought us!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>165</uiIndex>
+		<szText>Grenade! I hope it hurts!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>166</uiIndex>
+		<szText>This one's from the whole village!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>167</uiIndex>
+		<szText>Pin's out! Go to hell!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>168</uiIndex>
+		<szText>My father's knife! Feel it!</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>169</uiIndex>
+		<szText>Face me, you coward!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>170</uiIndex>
+		<szText>With my bare hands if I have to!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>171</uiIndex>
+		<szText>For her! For her, you animal!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>172</uiIndex>
+		<szText>Come closer! Closer!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>173</uiIndex>
+		<szText>It hurts? Good!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>174</uiIndex>
+		<szText>Bleed, like he bled!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>175</uiIndex>
+		<szText>Got you! Now you know how it feels!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>176</uiIndex>
+		<szText>Oh God... good. Good!</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>177</uiIndex>
+		<szText>Nothing left of you! Nothing!</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>178</uiIndex>
+		<szText>No! Hold still, damn it!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>179</uiIndex>
+		<szText>Damn these shaking hands!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>180</uiIndex>
+		<szText>Missed! Shit, shit!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>181</uiIndex>
+		<szText>Lie in the dirt like my cousin did!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>182</uiIndex>
+		<szText>Ana! Did you see that, Ana?</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>183</uiIndex>
+		<szText>Is that what you wanted? Is it?!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>184</uiIndex>
+		<szText>One. Only one. It's not enough!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>185</uiIndex>
+		<szText>Down, invader! Stay down!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>186</uiIndex>
+		<szText>I did it... God, I did it.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>187</uiIndex>
+		<szText>Go and tell your fake queen!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>188</uiIndex>
+		<szText>Ha! Can't even hit me!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>189</uiIndex>
+		<szText>Not me! Not today, you bastard!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>190</uiIndex>
+		<szText>You won't take me too!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>191</uiIndex>
+		<szText>My family got worse than that!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>192</uiIndex>
+		<szText>Too close! Keep going, keep going!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>193</uiIndex>
+		<szText>My arm! You bastard!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>194</uiIndex>
+		<szText>Not yet! I'm not done!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>195</uiIndex>
+		<szText>Hit! I'm hit! Ahh!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>196</uiIndex>
+		<szText>Shit! You'll pay for that!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>197</uiIndex>
+		<szText>Mother of God! It burns!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>198</uiIndex>
+		<szText>Blood... so much blood...</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>199</uiIndex>
+		<szText>Tell my mother... I tried...</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>200</uiIndex>
+		<szText>Eyes! No, not now! Not yet!</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>201</uiIndex>
+		<szText>Ears... ringing... I can't hear!</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>202</uiIndex>
+		<szText>Gas! My throat... it burns!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>203</uiIndex>
+		<szText>Not here, not like this! Move!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>204</uiIndex>
+		<szText>Cover me! I'm getting out!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>205</uiIndex>
+		<szText>Too many of them! Get back!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>206</uiIndex>
+		<szText>I'll be back for you, you hear me?</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>207</uiIndex>
+		<szText>Reloading! Come on, come on!</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>208</uiIndex>
+		<szText>Empty! Somebody, bullets!</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>209</uiIndex>
+		<szText>Soldiers! I can see their helmets!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>210</uiIndex>
+		<szText>They've come for more of us! Look!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>211</uiIndex>
+		<szText>I know that sound. Their boots!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>212</uiIndex>
+		<szText>There! My hands are shaking... I'm ready!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>213</uiIndex>
+		<szText>Guns up! Guns up, they're coming!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>214</uiIndex>
+		<szText>Enemy coming! Nobody else dies today!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>215</uiIndex>
+		<szText>Do you even remember her face?</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>216</uiIndex>
+		<szText>All she did was buy bread!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>217</uiIndex>
+		<szText>Turn around, traitor! Face her sister!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>218</uiIndex>
+		<szText>She was getting married in May!</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>219</uiIndex>
+		<szText>Hiding? She didn't get to hide!</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>220</uiIndex>
+		<szText>Stay right there. I'm coming.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>221</uiIndex>
+		<szText>If that's one of you, you're dead!</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>222</uiIndex>
+		<szText>That one! That one, kill that one!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>223</uiIndex>
+		<szText>More of them! They're spreading out!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>224</uiIndex>
+		<szText>Marta! This one's yours!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>225</uiIndex>
+		<szText>You don't get to walk away!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>226</uiIndex>
+		<szText>Why her? Why her, you bastards?!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>227</uiIndex>
+		<szText>I hate you! I hate all of you!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>228</uiIndex>
+		<szText>Who gave the order? Was it you?</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>229</uiIndex>
+		<szText>We still set her plate at dinner!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>230</uiIndex>
+		<szText>Tracona bought you cheap, traitor!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>231</uiIndex>
+		<szText>I'm crying and I'm still shooting!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>232</uiIndex>
+		<szText>Every bullet has her name on it!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>233</uiIndex>
+		<szText>You laughed when she fell! Laugh now!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>234</uiIndex>
+		<szText>Fire! Blow them all to pieces!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>235</uiIndex>
+		<szText>Grenade! Pick that up, you bastard!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>236</uiIndex>
+		<szText>It's going! God, let it land right!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>237</uiIndex>
+		<szText>Scatter, you rats! Grenade!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>238</uiIndex>
+		<szText>Kitchen knife! It'll do for you!</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>239</uiIndex>
+		<szText>I'll tear your eyes out!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>240</uiIndex>
+		<szText>Nothing left to lose! Come here!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>241</uiIndex>
+		<szText>Call for help! Nobody came for her!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>242</uiIndex>
+		<szText>Nails, teeth, I don't care!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>243</uiIndex>
+		<szText>Yes! Yes! Hurt, you bastard!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>244</uiIndex>
+		<szText>Again! I'll hit you again!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>245</uiIndex>
+		<szText>Scream! She didn't even get to!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>246</uiIndex>
+		<szText>I wanted that. God, I wanted that.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>247</uiIndex>
+		<szText>Look what you made me into!</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>248</uiIndex>
+		<szText>Wide! Damn it, wide!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>249</uiIndex>
+		<szText>Missed! Again, again, again!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>250</uiIndex>
+		<szText>Marta, help me aim!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>251</uiIndex>
+		<szText>Somebody will cry for you too.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>252</uiIndex>
+		<szText>It doesn't bring her back! Why not?!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>253</uiIndex>
+		<szText>Dead. And I'm not sorry!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>254</uiIndex>
+		<szText>Mama, I got one! I got one!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>255</uiIndex>
+		<szText>Your puppet queen can bury you!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>256</uiIndex>
+		<szText>You'll never shoot a sister again!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>257</uiIndex>
+		<szText>Lie there and think about her!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>258</uiIndex>
+		<szText>Missed me! You didn't miss her!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>259</uiIndex>
+		<szText>Harder when we shoot back, isn't it?</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>260</uiIndex>
+		<szText>God kept me alive for this! My turn!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>261</uiIndex>
+		<szText>My mother can't lose two daughters!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>262</uiIndex>
+		<szText>I'm not running from you anymore!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>263</uiIndex>
+		<szText>Stomach! Oh no, no, no!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>264</uiIndex>
+		<szText>Shoulder! Not like her, not like her!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>265</uiIndex>
+		<szText>Leg! Damn you! Damn you!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>266</uiIndex>
+		<szText>Hurts! Marta, it hurts!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>267</uiIndex>
+		<szText>Hand! My hand! Ahh!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>268</uiIndex>
+		<szText>Marta... wait for me. I'm coming.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>269</uiIndex>
+		<szText>Please... I'm not finished yet.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>270</uiIndex>
+		<szText>Blind! I'll shoot at your voices!</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>271</uiIndex>
+		<szText>Deaf! I don't need to hear you!</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>272</uiIndex>
+		<szText>Gas! You cowards! Ahh!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>273</uiIndex>
+		<szText>Back? But they're right there! Go!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>274</uiIndex>
+		<szText>Let go! Fine, fine, I'm moving!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>275</uiIndex>
+		<szText>Moving! I can't die before they do!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>276</uiIndex>
+		<szText>Cover us! Don't let them follow!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>277</uiIndex>
+		<szText>Magazine! Go in, damn you!</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>278</uiIndex>
+		<szText>No bullets! I'll throw stones then!</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>279</uiIndex>
+		<szText>Movement! Heads up, everyone!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>280</uiIndex>
+		<szText>Soldiers coming. Everyone, get set.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>281</uiIndex>
+		<szText>Look sharp, we've got company.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>282</uiIndex>
+		<szText>There! Behind the cart!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>283</uiIndex>
+		<szText>Here come the queen's dogs. Look sharp!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>284</uiIndex>
+		<szText>Here they come. Nice and calm now.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>285</uiIndex>
+		<szText>Wrong town, soldier.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>286</uiIndex>
+		<szText>Ah, finally. We were getting bored.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>287</uiIndex>
+		<szText>Last chance. Drop the rifle.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>288</uiIndex>
+		<szText>Long way from home, hired gun?</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>289</uiIndex>
+		<szText>Heard that? I'll take a look.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>290</uiIndex>
+		<szText>Quiet. That wasn't a cat.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>291</uiIndex>
+		<szText>Come on out. I know every corner here.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>292</uiIndex>
+		<szText>One in cover, two o'clock!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>293</uiIndex>
+		<szText>Two of them, left side! Watch it!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>294</uiIndex>
+		<szText>Duck, if you're smart!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>295</uiIndex>
+		<szText>Nice and steady. Got you!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>296</uiIndex>
+		<szText>Here, a present from the town!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>297</uiIndex>
+		<szText>Pin them down, I've got the corner!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>298</uiIndex>
+		<szText>Pour it on! Don't let up!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>299</uiIndex>
+		<szText>Your puppet queen can't help you here!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>300</uiIndex>
+		<szText>Nobody walks through here for free.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>301</uiIndex>
+		<szText>Your bosses don't pay you enough!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>302</uiIndex>
+		<szText>Right where I wanted you.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>303</uiIndex>
+		<szText>Let's see you hide from this one.</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>304</uiIndex>
+		<szText>Knock knock! Anybody home?</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>305</uiIndex>
+		<szText>Grenade out! Everybody down!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>306</uiIndex>
+		<szText>Catch! No, really, try to catch it.</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>307</uiIndex>
+		<szText>Dig your way out of that!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>308</uiIndex>
+		<szText>Ever see a fisherman throw a knife?</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>309</uiIndex>
+		<szText>Come here! I've been practicing!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>310</uiIndex>
+		<szText>Out of the way, I'm coming through!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>311</uiIndex>
+		<szText>Like a bar fight on market day!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>312</uiIndex>
+		<szText>Too close to aim now, isn't it?</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>313</uiIndex>
+		<szText>That one stung, didn't it?</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>314</uiIndex>
+		<szText>Still standing? Not for long.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>315</uiIndex>
+		<szText>Tagged one! Push, push!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>316</uiIndex>
+		<szText>Between the eyes. Not bad at all.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>317</uiIndex>
+		<szText>Did everyone see that?</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>318</uiIndex>
+		<szText>Lucky. You won't get two.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>319</uiIndex>
+		<szText>Warning shot! That was a warning shot.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>320</uiIndex>
+		<szText>Damn wind.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>321</uiIndex>
+		<szText>One less boot on our streets.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>322</uiIndex>
+		<szText>That's one. Who wants to be two?</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>323</uiIndex>
+		<szText>Go tell the fake queen about us.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>324</uiIndex>
+		<szText>Stay down. We're busy here.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>325</uiIndex>
+		<szText>Somebody count that one for me.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>326</uiIndex>
+		<szText>And stay out of my garden.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>327</uiIndex>
+		<szText>Clean. Just like the mercs showed us.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>328</uiIndex>
+		<szText>Too slow! Try again.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>329</uiIndex>
+		<szText>Missed! My grandmother shoots better.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>330</uiIndex>
+		<szText>Ha! Not even close.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>331</uiIndex>
+		<szText>You'll need more than that!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>332</uiIndex>
+		<szText>Is that the best the queen can buy?</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>333</uiIndex>
+		<szText>Lucky shot! Ahh!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>334</uiIndex>
+		<szText>My shoulder! Damn it!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>335</uiIndex>
+		<szText>Only a scratch! Only a scratch!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>336</uiIndex>
+		<szText>Bastard! That hurt!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>337</uiIndex>
+		<szText>Hit! I'm fine, I'm fine!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>338</uiIndex>
+		<szText>Bleeding bad! I need a bandage!</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>339</uiIndex>
+		<szText>Blood everywhere. I'm okay. I'm okay.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>340</uiIndex>
+		<szText>Eyes! Can't see a thing!</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>341</uiIndex>
+		<szText>Ears ringing! Talk louder!</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>342</uiIndex>
+		<szText>Gas! Get your faces covered!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>343</uiIndex>
+		<szText>Falling back! Not running, regrouping!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>344</uiIndex>
+		<szText>Fall back! Next position, move!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>345</uiIndex>
+		<szText>Pull back, let them come to us.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>346</uiIndex>
+		<szText>Next round is ours. Go, go!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>347</uiIndex>
+		<szText>Reloading! Hold them a second.</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>348</uiIndex>
+		<szText>Empty! Anyone spare a magazine?</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>349</uiIndex>
+		<szText>Hey! Weapons out, they're here!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>350</uiIndex>
+		<szText>Soldiers! Break's over, everyone!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>351</uiIndex>
+		<szText>Look alive! Enemy, close by!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>352</uiIndex>
+		<szText>Here we go again. Safeties off!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>353</uiIndex>
+		<szText>More hired guns. They never learn.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>354</uiIndex>
+		<szText>Queen's soldiers! Spread out, quick!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>355</uiIndex>
+		<szText>You picked a bad day, traitor.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>356</uiIndex>
+		<szText>You again? We sent you home already.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>357</uiIndex>
+		<szText>Make it quick. I have a truck to fix.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>358</uiIndex>
+		<szText>Hello, soldier. Bad news. It's us.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>359</uiIndex>
+		<szText>Somebody's clumsy out there. Let's see who.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>360</uiIndex>
+		<szText>That sounded like a boot. Cover me.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>361</uiIndex>
+		<szText>Whoever you are, you're bad at hiding.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>362</uiIndex>
+		<szText>One crawling, right side! Light it up!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>363</uiIndex>
+		<szText>They're spreading out! Watch the flanks!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>364</uiIndex>
+		<szText>Hold on, I'm just getting warmed up!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>365</uiIndex>
+		<szText>Steady hands. Like changing a spark plug.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>366</uiIndex>
+		<szText>Keep it coming! They're flinching!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>367</uiIndex>
+		<szText>Tell Tracona the deal's off!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>368</uiIndex>
+		<szText>Pick a hole and stay in it!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>369</uiIndex>
+		<szText>My daughter's in this town. Back off!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>370</uiIndex>
+		<szText>Moving up! Keep them busy!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>371</uiIndex>
+		<szText>Surprised? We shoot back now.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>372</uiIndex>
+		<szText>Go on, peek out again. I dare you.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>373</uiIndex>
+		<szText>Stand back! This thing kicks!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>374</uiIndex>
+		<szText>That's going to leave a mark. Several.</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>375</uiIndex>
+		<szText>Frag out! Heads low, friends!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>376</uiIndex>
+		<szText>Bit of spring cleaning!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>377</uiIndex>
+		<szText>Clear out or stay for the bang!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>378</uiIndex>
+		<szText>Darts champion, three years running!</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>379</uiIndex>
+		<szText>Time for a tune-up!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>380</uiIndex>
+		<szText>My husband taught me this. He regrets it.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>381</uiIndex>
+		<szText>Right, enough shooting. Come here!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>382</uiIndex>
+		<szText>Guard up, soldier! Too late!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>383</uiIndex>
+		<szText>Ooh. That one's going to bruise.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>384</uiIndex>
+		<szText>There's a dent in you now.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>385</uiIndex>
+		<szText>Sit down, you've had enough.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>386</uiIndex>
+		<szText>Oh. Well, that's one way to do it.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>387</uiIndex>
+		<szText>Well, that ended the argument.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>388</uiIndex>
+		<szText>Sights are off. I'll fix that later.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>389</uiIndex>
+		<szText>Huh. You're quicker than you look.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>390</uiIndex>
+		<szText>Shit. Nobody saw that, right?</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>391</uiIndex>
+		<szText>That's done. Next customer!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>392</uiIndex>
+		<szText>Hale and Burton should ask for a refund.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>393</uiIndex>
+		<szText>Tracona won't even send flowers.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>394</uiIndex>
+		<szText>I'll tell my sons about that one. Maybe.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>395</uiIndex>
+		<szText>Should've stayed in bed today.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>396</uiIndex>
+		<szText>Good. That's the last time you aim at me.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>397</uiIndex>
+		<szText>Got one! Grab the rifle, it's a good one.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>398</uiIndex>
+		<szText>Ha! You shoot like you drive.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>399</uiIndex>
+		<szText>Missed! Want me to stand closer?</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>400</uiIndex>
+		<szText>Try aiming. It helps.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>401</uiIndex>
+		<szText>Are you even trying over there?</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>402</uiIndex>
+		<szText>Was that meant for me? Cute.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>403</uiIndex>
+		<szText>Rude! That's very rude!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>404</uiIndex>
+		<szText>Ribs! Ahh, damn you!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>405</uiIndex>
+		<szText>Hit! Someone owes me a new jacket!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>406</uiIndex>
+		<szText>Hand! Not my hand, I need that!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>407</uiIndex>
+		<szText>Damn! Now you've done it!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>408</uiIndex>
+		<szText>Leaking! Somebody press on this!</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>409</uiIndex>
+		<szText>Medic... no rush. Actually, rush.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>410</uiIndex>
+		<szText>Eyes! Damn, everything's white!</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>411</uiIndex>
+		<szText>Ears! Just point, I'll shoot!</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>412</uiIndex>
+		<szText>Gas! Hold your breath! Move!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>413</uiIndex>
+		<szText>Back! Not worth dying here!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>414</uiIndex>
+		<szText>Moving back! Watch my six!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>415</uiIndex>
+		<szText>Move it! Drinks on me later!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>416</uiIndex>
+		<szText>Not this fight! Back, quickly!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>417</uiIndex>
+		<szText>Reloading! Talk amongst yourselves.</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>418</uiIndex>
+		<szText>Out! Anyone? I'll trade you a wrench!</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>419</uiIndex>
+		<szText>Movement! Down low!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>420</uiIndex>
+		<szText>There! I see you!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>421</uiIndex>
+		<szText>I see you, you bastard.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>422</uiIndex>
+		<szText>Uniforms! I'd know them anywhere!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>423</uiIndex>
+		<szText>Up! Up! They're coming in!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>424</uiIndex>
+		<szText>Enemy! Nobody runs this time!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>425</uiIndex>
+		<szText>Remember my face. I remember yours.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>426</uiIndex>
+		<szText>Of all the towns, you came to mine.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>427</uiIndex>
+		<szText>I've been waiting for you.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>428</uiIndex>
+		<szText>Welcome back. You won't leave.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>429</uiIndex>
+		<szText>Something moved. I'm going.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>430</uiIndex>
+		<szText>Hiding won't save you.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>431</uiIndex>
+		<szText>Come out. Let's finish this.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>432</uiIndex>
+		<szText>Two of them, there! Don't lose them!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>433</uiIndex>
+		<szText>Hired guns on the right! Cut them off!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>434</uiIndex>
+		<szText>This one is for my brother!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>435</uiIndex>
+		<szText>You'll answer for every grave!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>436</uiIndex>
+		<szText>Our fields, you bastard! Our fields!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>437</uiIndex>
+		<szText>This land is ours!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>438</uiIndex>
+		<szText>You made my mother cry! Now you cry!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>439</uiIndex>
+		<szText>Not one step further!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>440</uiIndex>
+		<szText>You sold us out. Now you pay.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>441</uiIndex>
+		<szText>Down, you dog!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>442</uiIndex>
+		<szText>Keep coming. I'm not done.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>443</uiIndex>
+		<szText>You shelled our homes. Your turn!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>444</uiIndex>
+		<szText>Fire! Bury them!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>445</uiIndex>
+		<szText>Grenade! Choke on it!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>446</uiIndex>
+		<szText>A present from the whole town!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>447</uiIndex>
+		<szText>Count to three, soldier.</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>448</uiIndex>
+		<szText>Keep it. I'll get it back.</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>449</uiIndex>
+		<szText>Close enough to see your eyes!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>450</uiIndex>
+		<szText>Face me, invader!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>451</uiIndex>
+		<szText>With my own hands, then!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>452</uiIndex>
+		<szText>I don't need a gun for you!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>453</uiIndex>
+		<szText>Bleed, like they did in the square!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>454</uiIndex>
+		<szText>Feel that? We felt worse.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>455</uiIndex>
+		<szText>That was for the harvest you burned.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>456</uiIndex>
+		<szText>Gone. Like my father.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>457</uiIndex>
+		<szText>Traitors! Who's next?</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>458</uiIndex>
+		<szText>Wide. The next one won't be.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>459</uiIndex>
+		<szText>Lucky. You only get one.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>460</uiIndex>
+		<szText>Breathe. Aim. Again.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>461</uiIndex>
+		<szText>One more. I'm keeping count.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>462</uiIndex>
+		<szText>Wanted our land? Lie in it.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>463</uiIndex>
+		<szText>My sister can rest now.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>464</uiIndex>
+		<szText>Nobody will miss you here.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>465</uiIndex>
+		<szText>That's for every door you kicked in.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>466</uiIndex>
+		<szText>Tell the fake queen she's next.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>467</uiIndex>
+		<szText>That doesn't make us even.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>468</uiIndex>
+		<szText>Missed. I won't.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>469</uiIndex>
+		<szText>Shoot straighter. I won't miss.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>470</uiIndex>
+		<szText>I don't die before you do.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>471</uiIndex>
+		<szText>Close. My turn now.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>472</uiIndex>
+		<szText>Wrong. Now I know where you are.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>473</uiIndex>
+		<szText>Bastard! Ahh!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>474</uiIndex>
+		<szText>Arm! I can still shoot!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>475</uiIndex>
+		<szText>Hit! Doesn't stop me!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>476</uiIndex>
+		<szText>Not now... not yet!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>477</uiIndex>
+		<szText>Hip! Damn it!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>478</uiIndex>
+		<szText>Bleeding bad! Keep shooting!</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>479</uiIndex>
+		<szText>Too much blood... finish them!</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>480</uiIndex>
+		<szText>Eyes! I can't see... where?</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>481</uiIndex>
+		<szText>Ears! Doesn't matter. Keep firing!</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>482</uiIndex>
+		<szText>Gas! Cover your face and move!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>483</uiIndex>
+		<szText>Regroup! We hit them again!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>484</uiIndex>
+		<szText>Pull back. This isn't over.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>485</uiIndex>
+		<szText>Back! Regroup and hit them again!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>486</uiIndex>
+		<szText>Go! Live today, kill them tomorrow!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>487</uiIndex>
+		<szText>Reloading. Don't you move.</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>488</uiIndex>
+		<szText>Empty! Somebody throw me bullets!</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>489</uiIndex>
+		<szText>Soldiers! Everyone, rifles up!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>490</uiIndex>
+		<szText>Safeties off! They're coming!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>491</uiIndex>
+		<szText>There they are. Nobody panics.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>492</uiIndex>
+		<szText>Enemy! Spread out, keep quiet!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>493</uiIndex>
+		<szText>I've got one! Get ready, all of you!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>494</uiIndex>
+		<szText>Traitors moving! Tell the others!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>495</uiIndex>
+		<szText>Were you there that night? Were you?</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>496</uiIndex>
+		<szText>Look at me. I'm what you made.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>497</uiIndex>
+		<szText>So you're the one they sent.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>498</uiIndex>
+		<szText>You've marched far enough, soldier.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>499</uiIndex>
+		<szText>Wait here. I'll deal with it.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>500</uiIndex>
+		<szText>Go on. Make another sound.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>501</uiIndex>
+		<szText>I heard boots. Rats don't wear boots.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>502</uiIndex>
+		<szText>One crawling on the left! Shoot low!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>503</uiIndex>
+		<szText>They're splitting up! Watch both sides!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>504</uiIndex>
+		<szText>These hands don't shake anymore.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>505</uiIndex>
+		<szText>You burned my mother's whole life!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>506</uiIndex>
+		<szText>You started this. I'll end it.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>507</uiIndex>
+		<szText>We're done being afraid of you!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>508</uiIndex>
+		<szText>Tracona bought you. Not us!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>509</uiIndex>
+		<szText>My children won't grow up under you!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>510</uiIndex>
+		<szText>Lift your head. I dare you.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>511</uiIndex>
+		<szText>Each bullet has a name. Here's one!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>512</uiIndex>
+		<szText>Stand your ground. I want you to.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>513</uiIndex>
+		<szText>You like fire? Have some!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>514</uiIndex>
+		<szText>Stand back! Sending it their way!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>515</uiIndex>
+		<szText>Grenade! Scatter, traitors!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>516</uiIndex>
+		<szText>Too late to run! Grenade!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>517</uiIndex>
+		<szText>Grenade! Send that to your queen!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>518</uiIndex>
+		<szText>Straight from my mother's kitchen!</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>519</uiIndex>
+		<szText>Come here! I'm done waiting!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>520</uiIndex>
+		<szText>Hold still! This is personal!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>521</uiIndex>
+		<szText>You wanted a fight? Here it is!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>522</uiIndex>
+		<szText>Knife, fists, teeth! Whatever it takes!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>523</uiIndex>
+		<szText>That one landed! More coming!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>524</uiIndex>
+		<szText>Didn't think we could fight back?</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>525</uiIndex>
+		<szText>Now you know we bite!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>526</uiIndex>
+		<szText>Nothing to say now, traitor?</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>527</uiIndex>
+		<szText>See? They break like anyone else.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>528</uiIndex>
+		<szText>Missed! Running won't help you.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>529</uiIndex>
+		<szText>Too angry. Cool head, cool head.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>530</uiIndex>
+		<szText>Damn! That's borrowed time, soldier.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>531</uiIndex>
+		<szText>One less torch.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>532</uiIndex>
+		<szText>Should have stayed home.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>533</uiIndex>
+		<szText>One less on the queen's payroll.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>534</uiIndex>
+		<szText>I mourn my own. Not you.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>535</uiIndex>
+		<szText>That's how this town answers.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>536</uiIndex>
+		<szText>I'll tell my mother. She'll sleep better.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>537</uiIndex>
+		<szText>You took a home. I took you.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>538</uiIndex>
+		<szText>Miss all you like. I'm still coming.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>539</uiIndex>
+		<szText>I walked out of a fire. Try harder.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>540</uiIndex>
+		<szText>Your aim is as fake as your queen.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>541</uiIndex>
+		<szText>Shoot all day. I'm not leaving.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>542</uiIndex>
+		<szText>Nearly. That's as near as you get.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>543</uiIndex>
+		<szText>Ribs! Ahh! Bastard!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>544</uiIndex>
+		<szText>Leg! I've had worse, keep going!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>545</uiIndex>
+		<szText>Damn you! Add it to the bill!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>546</uiIndex>
+		<szText>Side! It's nothing! Nothing!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>547</uiIndex>
+		<szText>Stomach! Ahh! Don't let them through!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>548</uiIndex>
+		<szText>Tie it off... tighter!</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>549</uiIndex>
+		<szText>Promised my daughter... I'd come home.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>550</uiIndex>
+		<szText>Can't see! Turn me toward them!</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>551</uiIndex>
+		<szText>Ringing! I don't need ears to shoot!</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>552</uiIndex>
+		<szText>Gas! Cloth over your mouth! Go!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>553</uiIndex>
+		<szText>Back! Be angry later, move now!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>554</uiIndex>
+		<szText>Out of here! Save your bullets!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>555</uiIndex>
+		<szText>Nobody dies here for nothing! Back!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>556</uiIndex>
+		<szText>Lose the ground, keep your life! Go!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>557</uiIndex>
+		<szText>Fresh magazine. Same anger.</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>558</uiIndex>
+		<szText>Dry! Give me anything that shoots!</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>559</uiIndex>
+		<szText>Contact! Everyone down!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>560</uiIndex>
+		<szText>Two of them. Armed. Get ready!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>561</uiIndex>
+		<szText>Here they come. Nice and steady.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>562</uiIndex>
+		<szText>Queen's dogs! Up, everyone!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>563</uiIndex>
+		<szText>Visitors. The kind we don't feed.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>564</uiIndex>
+		<szText>Contact. Positions!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>565</uiIndex>
+		<szText>You picked the wrong town, soldier.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>566</uiIndex>
+		<szText>I know this ground. You don't.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>567</uiIndex>
+		<szText>Welcome to Arulco. You won't like it.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>568</uiIndex>
+		<szText>Drop it now and you walk away.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>569</uiIndex>
+		<szText>Heard something. I'll check.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>570</uiIndex>
+		<szText>Something out back. On me!</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>571</uiIndex>
+		<szText>That wasn't a cat. Going to look.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>572</uiIndex>
+		<szText>Left side, keep their heads down!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>573</uiIndex>
+		<szText>They're dug in. Watch for movement.</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>574</uiIndex>
+		<szText>Easy. And there!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>575</uiIndex>
+		<szText>Hold still. This won't take long.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>576</uiIndex>
+		<szText>Short bursts, like I showed you!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>577</uiIndex>
+		<szText>One at a time. No hurry.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>578</uiIndex>
+		<szText>Pinning them. Move up!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>579</uiIndex>
+		<szText>Sold out to Tracona? Bad deal.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>580</uiIndex>
+		<szText>Breathe out. Squeeze.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>581</uiIndex>
+		<szText>Tell the fake queen we're closed.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>582</uiIndex>
+		<szText>Working! Watch my left!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>583</uiIndex>
+		<szText>Round out. Clear behind me!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>584</uiIndex>
+		<szText>Heads down! Or don't.</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>585</uiIndex>
+		<szText>Grenade! Heads down, all of you!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>586</uiIndex>
+		<szText>Here. Catch.</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>587</uiIndex>
+		<szText>Something for the corner.</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>588</uiIndex>
+		<szText>Quiet way, then.</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>589</uiIndex>
+		<szText>Close enough. My way now.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>590</uiIndex>
+		<szText>I've gutted fish for twenty years.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>591</uiIndex>
+		<szText>Too close for your rifle.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>592</uiIndex>
+		<szText>Up close. Where it's honest.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>593</uiIndex>
+		<szText>Got a piece of that one.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>594</uiIndex>
+		<szText>That'll slow you down, invader.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>595</uiIndex>
+		<szText>Hurt them! Keep it up!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>596</uiIndex>
+		<szText>Clean shot. Done.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>597</uiIndex>
+		<szText>That one won't need a doctor.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>598</uiIndex>
+		<szText>Lucky. Once.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>599</uiIndex>
+		<szText>Wind took it.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>600</uiIndex>
+		<szText>Fine. Again.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>601</uiIndex>
+		<szText>Down! Who's next?</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>602</uiIndex>
+		<szText>Down. Keep moving.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>603</uiIndex>
+		<szText>The puppet queen lost another one.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>604</uiIndex>
+		<szText>You should have listened.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>605</uiIndex>
+		<szText>Stay down. It's over.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>606</uiIndex>
+		<szText>That's how it's done!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>607</uiIndex>
+		<szText>Clear! Check the body.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>608</uiIndex>
+		<szText>Close. Not close enough.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>609</uiIndex>
+		<szText>Seen worse shooting at weddings.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>610</uiIndex>
+		<szText>Tracona trained you? It shows.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>611</uiIndex>
+		<szText>Too slow.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>612</uiIndex>
+		<szText>Breathe, soldier. Then aim.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>613</uiIndex>
+		<szText>Hit! Still standing.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>614</uiIndex>
+		<szText>Shoulder! Ahh, I'm fine.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>615</uiIndex>
+		<szText>Damn! Keep firing!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>616</uiIndex>
+		<szText>Leg! It'll hold.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>617</uiIndex>
+		<szText>Bastard! Got me.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>618</uiIndex>
+		<szText>Pressure on it. I'll live.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>619</uiIndex>
+		<szText>Pressure here! Hurry!</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>620</uiIndex>
+		<szText>Eyes! Can't see! Talk to me!</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>621</uiIndex>
+		<szText>Ears ringing! Use your hands!</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>622</uiIndex>
+		<szText>Gas! Cover your faces!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>623</uiIndex>
+		<szText>Fall back! Steady, no running!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>624</uiIndex>
+		<szText>Pull back. Steady, together.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>625</uiIndex>
+		<szText>Give them the ground. We keep the town.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>626</uiIndex>
+		<szText>Back! We pick the ground now.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>627</uiIndex>
+		<szText>Changing magazines! Cover me!</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>628</uiIndex>
+		<szText>I'm dry. Somebody toss me rounds!</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>629</uiIndex>
+		<szText>Enemy! Find cover. Nobody fires yet!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>630</uiIndex>
+		<szText>Weapons up. Quietly, now.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>631</uiIndex>
+		<szText>Soldiers! Spread out, don't bunch up!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>632</uiIndex>
+		<szText>Movement out there. Safeties off!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>633</uiIndex>
+		<szText>Here we go again. Find your spots!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>634</uiIndex>
+		<szText>A patrol. Nobody shoots before me!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>635</uiIndex>
+		<szText>You're late. We expected you at dawn.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>636</uiIndex>
+		<szText>I've failed better students than you.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>637</uiIndex>
+		<szText>Who sent you, the queen or Tracona?</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>638</uiIndex>
+		<szText>I've seen your kind come. And go.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>639</uiIndex>
+		<szText>Quiet, all of you. Listen.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>640</uiIndex>
+		<szText>Somebody's breathing. Not one of ours.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>641</uiIndex>
+		<szText>Stay put. If I shout, come running.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>642</uiIndex>
+		<szText>One crawling in on the right! Low!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>643</uiIndex>
+		<szText>Shoot the one giving orders!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>644</uiIndex>
+		<szText>Front sight, then the target!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>645</uiIndex>
+		<szText>Make them crawl! Keep it coming!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>646</uiIndex>
+		<szText>Steady hands. Pick a target.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>647</uiIndex>
+		<szText>You chose the wrong queen, traitor!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>648</uiIndex>
+		<szText>Tracona won't pay for your funeral.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>649</uiIndex>
+		<szText>Wait for it. They always look up.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>650</uiIndex>
+		<szText>I raised three sons. You don't scare me.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>651</uiIndex>
+		<szText>Aimed shots! Bullets cost money!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>652</uiIndex>
+		<szText>This one goes where it counts.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>653</uiIndex>
+		<szText>That should get their attention.</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>654</uiIndex>
+		<szText>Firing. That ends the discussion.</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>655</uiIndex>
+		<szText>Grenade! Count to four, then up!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>656</uiIndex>
+		<szText>You dropped this, soldier.</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>657</uiIndex>
+		<szText>Grenade over! Nobody peek!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>658</uiIndex>
+		<szText>I cut bread with that this morning.</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>659</uiIndex>
+		<szText>Fine. We'll do this the old way.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>660</uiIndex>
+		<szText>I broke up schoolyard fights for years!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>661</uiIndex>
+		<szText>No more shooting. Just you and me.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>662</uiIndex>
+		<szText>Mind your manners, soldier!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>663</uiIndex>
+		<szText>There. Now you'll pay attention.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>664</uiIndex>
+		<szText>That one's limping. Next!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>665</uiIndex>
+		<szText>You'll feel that tomorrow.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>666</uiIndex>
+		<szText>Well. That's that.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>667</uiIndex>
+		<szText>Messy. Eyes up, everyone.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>668</uiIndex>
+		<szText>Too eager. My own fault.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>669</uiIndex>
+		<szText>I need my reading glasses.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>670</uiIndex>
+		<szText>You moved. Rude of you.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>671</uiIndex>
+		<szText>Class dismissed.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>672</uiIndex>
+		<szText>That's enough out of you.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>673</uiIndex>
+		<szText>Finished. Eyes on the others!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>674</uiIndex>
+		<szText>Tracona can send another. We'll wait.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>675</uiIndex>
+		<szText>My husband would have liked that one.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>676</uiIndex>
+		<szText>Nobody invited you here.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>677</uiIndex>
+		<szText>And that's the last word on it.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>678</uiIndex>
+		<szText>I've been shot at by better.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>679</uiIndex>
+		<szText>You'll want to fix your sights.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>680</uiIndex>
+		<szText>At my age, you learn to duck.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>681</uiIndex>
+		<szText>Too high, soldier. Lower your aim.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>682</uiIndex>
+		<szText>Missed. Try paying attention.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>683</uiIndex>
+		<szText>Ribs! Ahh. Still breathing.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>684</uiIndex>
+		<szText>Hand! Ahh, my writing hand!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>685</uiIndex>
+		<szText>Hit! Carry on, all of you!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>686</uiIndex>
+		<szText>Knee! Not at my age, damn it!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>687</uiIndex>
+		<szText>Side! That one went through!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>688</uiIndex>
+		<szText>Bleeding. Somebody, a belt! Tight!</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>689</uiIndex>
+		<szText>Too much blood. Nobody panic.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>690</uiIndex>
+		<szText>Can't see! Hold your positions!</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>691</uiIndex>
+		<szText>Deaf! Watch me and follow!</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>692</uiIndex>
+		<szText>Gas! Masks if you have them. Move!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>693</uiIndex>
+		<szText>Give ground slowly! Faces to them!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>694</uiIndex>
+		<szText>Leapfrog back! Two cover, two move!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>695</uiIndex>
+		<szText>Back! Like the fire drill, children!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>696</uiIndex>
+		<szText>To me, everyone! In good order!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>697</uiIndex>
+		<szText>Fresh magazine. One moment, please.</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>698</uiIndex>
+		<szText>Out of rounds! Who's carrying spare?</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>699</uiIndex>
+		<szText>Up! All of you, up! They're here!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>700</uiIndex>
+		<szText>Soldiers coming! To your places, quick!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>701</uiIndex>
+		<szText>Enemy at the edge of town! Stand ready!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>702</uiIndex>
+		<szText>They've come for our town. Let them try!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>703</uiIndex>
+		<szText>I see them! Calm now, wait for my word.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>704</uiIndex>
+		<szText>To arms! The queen's dogs are here!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>705</uiIndex>
+		<szText>You're standing in my town, soldier.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>706</uiIndex>
+		<szText>Leave now and nobody has to die.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>707</uiIndex>
+		<szText>This is Arulco. You don't belong here.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>708</uiIndex>
+		<szText>Here I stand. Come and move me.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>709</uiIndex>
+		<szText>Something moved. Stay behind me.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>710</uiIndex>
+		<szText>Quiet now. I'll go first.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>711</uiIndex>
+		<szText>Over there. Cover me, I'll take a look.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>712</uiIndex>
+		<szText>They're pinned! Flank them, go!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>713</uiIndex>
+		<szText>Right side! Two of them, maybe more!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>714</uiIndex>
+		<szText>Hold the line! Fire!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>715</uiIndex>
+		<szText>Not one more house! Not one!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>716</uiIndex>
+		<szText>Keep shooting! Show them who we are!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>717</uiIndex>
+		<szText>Get out of our streets, invaders!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>718</uiIndex>
+		<szText>All together now! Let them have it!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>719</uiIndex>
+		<szText>Arulco is not for sale!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>720</uiIndex>
+		<szText>This town still stands!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>721</uiIndex>
+		<szText>Steady, friends! Make every shot count!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>722</uiIndex>
+		<szText>Go home, hired gun! Go home!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>723</uiIndex>
+		<szText>Clear out! Rocket away!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>724</uiIndex>
+		<szText>Heads down! Here it comes!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>725</uiIndex>
+		<szText>Grenade! Get back, everyone!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>726</uiIndex>
+		<szText>From the miners of Arulco! Grenade!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>727</uiIndex>
+		<szText>Here's your thirty pieces of silver!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>728</uiIndex>
+		<szText>Stand still, I'm not done with you!</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>729</uiIndex>
+		<szText>With me! Close in, close in!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>730</uiIndex>
+		<szText>Face me, if you have the stomach!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>731</uiIndex>
+		<szText>Arulco! Arulco!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>732</uiIndex>
+		<szText>Nowhere to hide now! Come here!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>733</uiIndex>
+		<szText>Got one! Keep pushing!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>734</uiIndex>
+		<szText>Down! Get the wounded clear!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>735</uiIndex>
+		<szText>You're hit! Give it up, soldier!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>736</uiIndex>
+		<szText>Clean shot! Don't look, just move!</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>737</uiIndex>
+		<szText>God forgive me. Next!</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>738</uiIndex>
+		<szText>Missed! Breathe, and again!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>739</uiIndex>
+		<szText>Too high! The next one won't be.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>740</uiIndex>
+		<szText>Lucky! Your luck runs out soon.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>741</uiIndex>
+		<szText>One down! Stay sharp, there are more!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>742</uiIndex>
+		<szText>Rest now. You fought well.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>743</uiIndex>
+		<szText>You won't burn another field, traitor.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>744</uiIndex>
+		<szText>One more step to freedom!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>745</uiIndex>
+		<szText>Who else wants our town? Come on!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>746</uiIndex>
+		<szText>Down you go. The town stands.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>747</uiIndex>
+		<szText>Another one! They're breaking!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>748</uiIndex>
+		<szText>Missed me! Your hands are shaking!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>749</uiIndex>
+		<szText>Not today! Not today!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>750</uiIndex>
+		<szText>You'll need better than that for this town!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>751</uiIndex>
+		<szText>Close! Now it's my turn.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>752</uiIndex>
+		<szText>I'm standing! Look, I'm still standing!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>753</uiIndex>
+		<szText>Shoulder! It's nothing! Keep firing!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>754</uiIndex>
+		<szText>Hit! I'm hit! Don't stop!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>755</uiIndex>
+		<szText>Bastard! That only makes me angry!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>756</uiIndex>
+		<szText>Arm's numb... I'll shoot with the other!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>757</uiIndex>
+		<szText>Leg! I can kneel and shoot!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>758</uiIndex>
+		<szText>Bleeding... bad. Keep them back...</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>759</uiIndex>
+		<szText>Blood... so much. Not here, not yet!</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>760</uiIndex>
+		<szText>Eyes! I can't see! Someone be my eyes!</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>761</uiIndex>
+		<szText>Ears ringing! Shout it, I can't hear!</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>762</uiIndex>
+		<szText>Gas! Cover your faces! Out, get out!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>763</uiIndex>
+		<szText>Fall back! I'll hold them, go!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>764</uiIndex>
+		<szText>Back to cover! We fight from there!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>765</uiIndex>
+		<szText>Carry the wounded! Nobody left behind!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>766</uiIndex>
+		<szText>We give ground, not the town! Back!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>767</uiIndex>
+		<szText>Reloading! Hold them for me!</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>768</uiIndex>
+		<szText>Empty! Then I fight with what's left!</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>769</uiIndex>
+		<szText>Enemy! Nobody fires before I do!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>770</uiIndex>
+		<szText>Invaders! Everyone to me, now!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>771</uiIndex>
+		<szText>Check your rifles, all of you! They're here!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>772</uiIndex>
+		<szText>They're coming! Show them this town is awake!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>773</uiIndex>
+		<szText>There they are! Easy, breathe, get ready!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>774</uiIndex>
+		<szText>Soldiers! Get the children out of here!</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>775</uiIndex>
+		<szText>I kept the shop here. Now I keep the town.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>776</uiIndex>
+		<szText>My mother was born here. Where were you?</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>777</uiIndex>
+		<szText>Did Tracona promise you an easy town?</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>778</uiIndex>
+		<szText>Look at us. Every one of us is from here.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>779</uiIndex>
+		<szText>Hear that? Two of you, with me. Quietly.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>780</uiIndex>
+		<szText>If you're one of ours, say so now!</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>781</uiIndex>
+		<szText>Whoever you are, come out slowly!</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>782</uiIndex>
+		<szText>They're trying to get behind us! Turn!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>783</uiIndex>
+		<szText>Two crawling up ahead! Put fire on them!</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>784</uiIndex>
+		<szText>Shoot with me! Don't give them a breath!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>785</uiIndex>
+		<szText>Shoulder to shoulder! I'm right here!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>786</uiIndex>
+		<szText>Every farmer here is a soldier now!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>787</uiIndex>
+		<szText>My daughters sleep in this town! Fire!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>788</uiIndex>
+		<szText>You swore an oath to this country, traitor!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>789</uiIndex>
+		<szText>Hale &amp; Burton bought the wrong island!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>790</uiIndex>
+		<szText>Drive them out! Keep at them!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>791</uiIndex>
+		<szText>Open your eyes! That's not the real queen!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>792</uiIndex>
+		<szText>Make them earn every step!</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>793</uiIndex>
+		<szText>Shake them loose! Firing!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>794</uiIndex>
+		<szText>Make room! This one's heavy!</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>795</uiIndex>
+		<szText>Grenade! When it bursts, we move!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>796</uiIndex>
+		<szText>Throwing! Cover your heads!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>797</uiIndex>
+		<szText>I've thrown heavier sacks than this! Grenade!</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>798</uiIndex>
+		<szText>Too far for me? Not for this!</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>799</uiIndex>
+		<szText>Charge! Together, now!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>800</uiIndex>
+		<szText>On them! Before they reload!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>801</uiIndex>
+		<szText>Hand to hand, then! Come on!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>802</uiIndex>
+		<szText>Stand and fight me, traitor!</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>803</uiIndex>
+		<szText>Did you think we'd break? Not us!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>804</uiIndex>
+		<szText>That one's hurt! Press them!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>805</uiIndex>
+		<szText>Let that one crawl! Eyes on the rest!</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>806</uiIndex>
+		<szText>That one didn't feel a thing. Go!</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>807</uiIndex>
+		<szText>Ugly work. It still has to be done.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>808</uiIndex>
+		<szText>Missed! Somebody else, fire on that one!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>809</uiIndex>
+		<szText>My fault! Keep them pinned!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>810</uiIndex>
+		<szText>Close! That one shaved you, soldier!</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>811</uiIndex>
+		<szText>See? They can be beaten! Forward!</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>812</uiIndex>
+		<szText>Go with God, soldier. You chose wrong.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>813</uiIndex>
+		<szText>Close their eyes when it's over.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>814</uiIndex>
+		<szText>You won't touch my people again.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>815</uiIndex>
+		<szText>Somebody's child. Damn this war.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>816</uiIndex>
+		<szText>Count off! Is everyone still with me?</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>817</uiIndex>
+		<szText>That's what Tracona's promises are worth.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>818</uiIndex>
+		<szText>That's it, shoot at me! Not at them!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>819</uiIndex>
+		<szText>They can't hit me! Stay calm, all of you!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>820</uiIndex>
+		<szText>You'll have to aim at a whole town!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>821</uiIndex>
+		<szText>I promised my husband I'd come home!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>822</uiIndex>
+		<szText>Ha! Arulco looks after its own!</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>823</uiIndex>
+		<szText>Ribs! Ahh! Don't you stop for me!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>824</uiIndex>
+		<szText>Hand! I can still pull a trigger!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>825</uiIndex>
+		<szText>Hurt! Don't come for me, stay in cover!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>826</uiIndex>
+		<szText>Side! Still here! Still fighting!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>827</uiIndex>
+		<szText>Damn you! I've stitched worse than this!</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>828</uiIndex>
+		<szText>Belt! Somebody, a belt! Tie it off!</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>829</uiIndex>
+		<szText>Get me up... they need to see me standing.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>830</uiIndex>
+		<szText>Eyes! Keep talking, I'll follow your voice!</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>831</uiIndex>
+		<szText>Deaf! Point where they are! Point!</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>832</uiIndex>
+		<szText>Choking! Upwind, everyone! Move!</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>833</uiIndex>
+		<szText>Pull back by twos! Cover each other!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>834</uiIndex>
+		<szText>Everyone back! Young ones first, go!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>835</uiIndex>
+		<szText>Retreat! Nobody stops until I say!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>836</uiIndex>
+		<szText>Back! Count heads when we get there!</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>837</uiIndex>
+		<szText>Loading! Talk to me, where are they?</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>838</uiIndex>
+		<szText>Out of rounds! Bring me that rifle!</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>839</uiIndex>
+		<szText>There. Low. One of theirs.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>840</uiIndex>
+		<szText>Movement. Hold fire.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>841</uiIndex>
+		<szText>Contact. Let them come closer.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>842</uiIndex>
+		<szText>Something moved. Wait for it.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>843</uiIndex>
+		<szText>Queen's dogs, left side. Quiet now.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>844</uiIndex>
+		<szText>They came back. Good.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>845</uiIndex>
+		<szText>I remember your uniform.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>846</uiIndex>
+		<szText>We dug your grave last week.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>847</uiIndex>
+		<szText>Hello, traitor. I've been waiting.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>848</uiIndex>
+		<szText>You walked past my house once.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>849</uiIndex>
+		<szText>Heard that? Stay down. I'll go.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>850</uiIndex>
+		<szText>Breathe louder. It helps me.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>851</uiIndex>
+		<szText>Keep moving. I can hear you.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>852</uiIndex>
+		<szText>One behind the cart. Leave it to me.</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>853</uiIndex>
+		<szText>Three of them. Cover the left.</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>854</uiIndex>
+		<szText>Steady... now.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>855</uiIndex>
+		<szText>My father says hello.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>856</uiIndex>
+		<szText>No hurry. You have nowhere to go.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>857</uiIndex>
+		<szText>You burned the mill. I watched.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>858</uiIndex>
+		<szText>Hold still, hired gun.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>859</uiIndex>
+		<szText>Every one of you. Every. One.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>860</uiIndex>
+		<szText>Pay what you owe.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>861</uiIndex>
+		<szText>Nobody is coming for you.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>862</uiIndex>
+		<szText>Wrong town, invader.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>863</uiIndex>
+		<szText>Bunched up. Thank you.</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>864</uiIndex>
+		<szText>Burn. Our fields did.</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>865</uiIndex>
+		<szText>A gift. From all of us.</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>866</uiIndex>
+		<szText>Out of the hole. Or stay in it.</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>867</uiIndex>
+		<szText>Under your feet. Look down.</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>868</uiIndex>
+		<szText>Silent. The way you came at night.</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>869</uiIndex>
+		<szText>Look at me. Last face you'll see.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>870</uiIndex>
+		<szText>Closer. Where I like you.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>871</uiIndex>
+		<szText>Quiet work. My favorite.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>872</uiIndex>
+		<szText>I've done this before. You haven't.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>873</uiIndex>
+		<szText>That's a start.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>874</uiIndex>
+		<szText>Feel that? Good.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>875</uiIndex>
+		<szText>Bleed. The ground is used to it.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>876</uiIndex>
+		<szText>Clean.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>877</uiIndex>
+		<szText>Like you did to the mayor.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>878</uiIndex>
+		<szText>Patience.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>879</uiIndex>
+		<szText>Next time I won't hurry.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>880</uiIndex>
+		<szText>Again. Slower.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>881</uiIndex>
+		<szText>Down. Stay there.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>882</uiIndex>
+		<szText>My brother lay just like that.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>883</uiIndex>
+		<szText>Done. Who else?</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>884</uiIndex>
+		<szText>One for the square.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>885</uiIndex>
+		<szText>Your fake queen won't mourn you.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>886</uiIndex>
+		<szText>Still not even.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>887</uiIndex>
+		<szText>Go on ahead. Your friends will follow.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>888</uiIndex>
+		<szText>Now me.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>889</uiIndex>
+		<szText>Want that one back?</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>890</uiIndex>
+		<szText>Too slow. Too loud.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>891</uiIndex>
+		<szText>That was your one chance.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>892</uiIndex>
+		<szText>Wasted bullet. I have time.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>893</uiIndex>
+		<szText>Arm! Ahh... it still works.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>894</uiIndex>
+		<szText>Shit! Still here.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>895</uiIndex>
+		<szText>Good shot, traitor. Your last.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>896</uiIndex>
+		<szText>Leg... it's nothing.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>897</uiIndex>
+		<szText>Bastard... noted.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>898</uiIndex>
+		<szText>Bleeding... not yet. Not yet.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>899</uiIndex>
+		<szText>Blood... there's enough left for you.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>900</uiIndex>
+		<szText>Eyes! I can still hear you.</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>901</uiIndex>
+		<szText>Ears... ringing. Doesn't matter.</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>902</uiIndex>
+		<szText>Gas... keep low. Keep low.</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>903</uiIndex>
+		<szText>Fall back. Make the occupiers chase.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>904</uiIndex>
+		<szText>Not today. Soon.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>905</uiIndex>
+		<szText>Let them have it. For now.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>906</uiIndex>
+		<szText>Pulling back. I know where they sleep.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>907</uiIndex>
+		<szText>Loading. Don't go anywhere.</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>908</uiIndex>
+		<szText>Empty. I'll use my hands.</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>909</uiIndex>
+		<szText>Enemy. They walk like they own us.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>910</uiIndex>
+		<szText>Hired guns. I count three.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>911</uiIndex>
+		<szText>I smell their tobacco. They're close.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>912</uiIndex>
+		<szText>Last time they came, I was asleep.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>913</uiIndex>
+		<szText>Up. Quietly. They're here.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>914</uiIndex>
+		<szText>Hear that? One of them is laughing.</szText>
+		<alert>1</alert>
+		<noticed_unseen>1</noticed_unseen>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>915</uiIndex>
+		<szText>I buried my whole family. Who buries you?</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>916</uiIndex>
+		<szText>I have nothing left to lose. You do.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>917</uiIndex>
+		<szText>Did Tracona promise you a farm here?</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>918</uiIndex>
+		<szText>Take a good look. I'm the last face.</szText>
+		<say_hi>1</say_hi>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>919</uiIndex>
+		<szText>Careless. Someone stepped wrong.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>920</uiIndex>
+		<szText>Hide well. I played this with my sons.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>921</uiIndex>
+		<szText>Wait here. If I don't come back, fire.</szText>
+		<seek_noise>1</seek_noise>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>922</uiIndex>
+		<szText>Two, on the left. The tall one is mine.</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>923</uiIndex>
+		<szText>Four on the right. Take them slowly.</szText>
+		<inform_about>1</inform_about>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>924</uiIndex>
+		<szText>Hush now.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>925</uiIndex>
+		<szText>One bullet each. I counted them.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>926</uiIndex>
+		<szText>My husband built boats. I build graves.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>927</uiIndex>
+		<szText>Nothing personal. That's a lie.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>928</uiIndex>
+		<szText>You're not the first. Not the last.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>929</uiIndex>
+		<szText>Run if you want. It changes nothing.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>930</uiIndex>
+		<szText>Die for a painted doll, then.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>931</uiIndex>
+		<szText>Hale and Burton won't bury you.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>932</uiIndex>
+		<szText>Lie down. It's easier.</szText>
+		<fire_gun>1</fire_gun>
+		<attack>1</attack>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>933</uiIndex>
+		<szText>Loud, for once.</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>934</uiIndex>
+		<szText>Clear behind. Soon nothing in front.</szText>
+		<fire_launcher>1</fire_launcher>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>935</uiIndex>
+		<szText>Supper's ready.</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>936</uiIndex>
+		<szText>Grenade. Don't bother running.</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>937</uiIndex>
+		<szText>Five seconds. Think of your mother.</szText>
+		<throw_grenade>1</throw_grenade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>938</uiIndex>
+		<szText>Don't pull it out. You'll bleed.</szText>
+		<throw_knife>1</throw_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>939</uiIndex>
+		<szText>Just you and me now.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>940</uiIndex>
+		<szText>Don't scream. It won't help.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>941</uiIndex>
+		<szText>Come. I've been dead for years.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>942</uiIndex>
+		<szText>I butchered pigs every winter.</szText>
+		<charge_blade>1</charge_blade>
+		<charge_hth>1</charge_hth>
+		<attack_blade>1</attack_blade>
+		<attack_hth>1</attack_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>943</uiIndex>
+		<szText>One hole. I'll make more.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>944</uiIndex>
+		<szText>Stay awake. I'm not finished.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>945</uiIndex>
+		<szText>Crawl. Show me where your friends are.</szText>
+		<hit>1</hit>
+		<hit_gunfire>1</hit_gunfire>
+		<hit_blade>1</hit_blade>
+		<hit_hth>1</hit_hth>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>946</uiIndex>
+		<szText>Close the casket.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>947</uiIndex>
+		<szText>Your mother won't know you.</szText>
+		<head_pop>1</head_pop>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>948</uiIndex>
+		<szText>You moved. Don't do that.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>949</uiIndex>
+		<szText>My eyes are old. My hands aren't.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>950</uiIndex>
+		<szText>Run. I'll wait for you to stop.</szText>
+		<miss>1</miss>
+		<miss_gunfire>1</miss_gunfire>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>951</uiIndex>
+		<szText>There. You can stop being afraid.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>952</uiIndex>
+		<szText>My son was younger than you.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>953</uiIndex>
+		<szText>I'll tell my husband tonight.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>954</uiIndex>
+		<szText>Tell Tracona the price went up.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>955</uiIndex>
+		<szText>Now you're quiet too.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>956</uiIndex>
+		<szText>I thought this would feel like something.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>957</uiIndex>
+		<szText>Who sent you? Doesn't matter now.</szText>
+		<kill>1</kill>
+		<kill_gunfire>1</kill_gunfire>
+		<kill_blade>1</kill_blade>
+		<kill_hth>1</kill_hth>
+		<kill_throwing_knife>1</kill_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>958</uiIndex>
+		<szText>You blinked.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>959</uiIndex>
+		<szText>Death has walked past me before.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>960</uiIndex>
+		<szText>God keeps me alive for this.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>961</uiIndex>
+		<szText>Missed. I didn't even move.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>962</uiIndex>
+		<szText>I don't flinch anymore.</szText>
+		<got_missed>1</got_missed>
+		<got_missed_gunfire>1</got_missed_gunfire>
+		<got_missed_blade>1</got_missed_blade>
+		<got_missed_hth>1</got_missed_hth>
+		<got_missed_throwing_knife>1</got_missed_throwing_knife>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>963</uiIndex>
+		<szText>Neck! Ahh. Just a graze.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>964</uiIndex>
+		<szText>Blood. Mine, this time.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>965</uiIndex>
+		<szText>Ribs! You'll wish you'd killed me.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>966</uiIndex>
+		<szText>Pain. I know pain. This is nothing.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>967</uiIndex>
+		<szText>Thigh! Ahh. Now you have my attention.</szText>
+		<got_hit>1</got_hit>
+		<got_hit_gunfire>1</got_hit_gunfire>
+		<got_hit_hth>1</got_hit_hth>
+		<got_hit_blade>1</got_hit_blade>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>968</uiIndex>
+		<szText>My loves... not yet. Wait for me.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>969</uiIndex>
+		<szText>Dizzy... give me the rifle. One more.</szText>
+		<got_hit_bloodloss>1</got_hit_bloodloss>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>970</uiIndex>
+		<szText>Blind! Fine. I know the dark.</szText>
+		<got_blinded>1</got_blinded>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>971</uiIndex>
+		<szText>Deaf... I still hear my daughter.</szText>
+		<got_deafened>1</got_deafened>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>972</uiIndex>
+		<szText>Gas! Don't breathe. Wait it out.</szText>
+		<got_hit_gas>1</got_hit_gas>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>973</uiIndex>
+		<szText>Back. Let them think they won.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>974</uiIndex>
+		<szText>Move. Dying here helps no one.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>975</uiIndex>
+		<szText>Go. I'll remember every face.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>976</uiIndex>
+		<szText>Back. I can wait one more day.</szText>
+		<run_away>1</run_away>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>977</uiIndex>
+		<szText>Reloading. Count your breaths.</szText>
+		<reload>1</reload>
+	</TAUNT>
+	<TAUNT>
+		<uiIndex>978</uiIndex>
+		<szText>Empty. Somebody, a magazine. Quietly.</szText>
+		<out_of_ammo>1</out_of_ammo>
+	</TAUNT>
+</TAUNTS>

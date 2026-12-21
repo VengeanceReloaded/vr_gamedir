@@ -271,12 +271,6 @@ Message:		The email message body
 		<Message>Please consider this correspondance legal notice. Numb's daily fee has been increased to account for his improved performance. ± ± Speck T. Kline ± </Message>
 	</EMAIL>
 	<EMAIL>
-		<!-- Bubba -->
-		<uiIndex>50</uiIndex>
-		<Subject>Notice of Fee Increase</Subject>
-		<Message>This is a legal notice that Bubba's fees for services provided has been increased to properly reflect his abilities. ± ± Speck T. Kline ± </Message>
-	</EMAIL>
-	<EMAIL>
 		<uiIndex>51</uiIndex>
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
@@ -311,12 +305,12 @@ Message:		The email message body
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
 	</EMAIL>
-	<EMAIL>		
+	<EMAIL>
 		<uiIndex>58</uiIndex>
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
 	</EMAIL>
-	<EMAIL>		
+	<EMAIL>
 		<uiIndex>59</uiIndex>
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
@@ -362,11 +356,6 @@ Message:		The email message body
 		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
-		<uiIndex>68</uiIndex>
-		<Subject>Subject: None</Subject>
-		<Message>Message : None</Message>
-	</EMAIL>
-	<EMAIL>
 		<uiIndex>69</uiIndex>
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
@@ -383,11 +372,6 @@ Message:		The email message body
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>72</uiIndex>
-		<Subject>Subject: None</Subject>
-		<Message>Message : None</Message>
-	</EMAIL>
-	<EMAIL>
-		<uiIndex>73</uiIndex>
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
 	</EMAIL>
@@ -472,11 +456,6 @@ Message:		The email message body
 		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
-		<uiIndex>90</uiIndex>
-		<Subject>Subject: None</Subject>
-		<Message>Message : None</Message>
-	</EMAIL>
-	<EMAIL>
 		<uiIndex>91</uiIndex>
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
@@ -537,11 +516,6 @@ Message:		The email message body
 		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
-		<uiIndex>103</uiIndex>
-		<Subject>Subject: None</Subject>
-		<Message>Message : None</Message>
-	</EMAIL>
-	<EMAIL>
 		<uiIndex>104</uiIndex>
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
@@ -588,11 +562,6 @@ Message:		The email message body
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>113</uiIndex>
-		<Subject>Subject: None</Subject>
-		<Message>Message : None</Message>
-	</EMAIL>
-	<EMAIL>
-		<uiIndex>114</uiIndex>
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
 	</EMAIL>
@@ -919,7 +888,7 @@ Message:		The email message body
 		<!-- Spooky -->
 		<uiIndex>178</uiIndex>
 		<Subject>Notice of Fee Increase</Subject>
-		<Message>Please take note. Due to the improved performance of Spooky his fees for services rendered have been increased. ± ± Speck T. Kline ± </Message>
+		<Message>Please take note. Due to the improving performance of Spooky, his fee for his services has been increased. ± ± Speck T. Kline ± </Message>
 	</EMAIL>
 	<EMAIL>
 	<!-- Skitz-->
@@ -1073,8 +1042,8 @@ Message:		The email message body
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>206</uiIndex>
-		<Subject>Notice of Fee Increase</Subject>
-		<Message>Please note due to Wildcat's outstanding performance in Arulco her experience is now reflected with a salary increase. ± ± Speck T. Kline ±</Message>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>207</uiIndex>
@@ -1082,15 +1051,14 @@ Message:		The email message body
 		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
-		<!-- Arsenal -->
 		<uiIndex>208</uiIndex>
-		<Subject>Notice of Fee Increase</Subject>
-		<Message>Please note due to Arsenal's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>209</uiIndex>
-		<Subject>Notice of Fee Increase</Subject>
-		<Message>Please note due to Ash's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>210</uiIndex>
@@ -1114,8 +1082,8 @@ Message:		The email message body
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>214</uiIndex>
-		<Subject>Notice of Fee Increase</Subject>
-		<Message>Please note due to Sioux's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>215</uiIndex>
@@ -1129,18 +1097,18 @@ Message:		The email message body
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>217</uiIndex>
-		<Subject>Notice of Fee Increase</Subject>
-		<Message>Please note due to Disco's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>218</uiIndex>
-		<Subject>Notice of Fee Increase</Subject>
-		<Message>Please note due to Eskimo's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>219</uiIndex>
-		<Subject>Notice of Fee Increase</Subject>
-		<Message>Please note due to Hustler's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>220</uiIndex>
@@ -1319,5 +1287,283 @@ Message:		The email message body
 		<uiIndex>254</uiIndex>
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>50</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>68</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>73</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>90</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>103</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>114</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<!-- Bubba -->
+		<uiIndex>550</uiIndex>
+		<Subject>Notice of Fee Increase</Subject>
+		<Message>This is a legal notice that Bubba's fees for services provided has been increased to properly reflect his abilities. ± ± Speck T. Kline ± </Message>
+	</EMAIL>
+	<EMAIL>		
+		<uiIndex>558</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>		
+		<uiIndex>559</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>560</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>561</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>563</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>565</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>568</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>569</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>573</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>580</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>600</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>603</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>609</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>611</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>612</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>614</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>623</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>631</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>632</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>634</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>639</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>641</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>643</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>647</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>650</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>660</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>662</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>663</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>664</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<!-- Spooky -->
+		<uiIndex>678</uiIndex>
+		<Subject>Notice of Fee Increase</Subject>
+		<Message>Please take note. Due to the improved performance of Spooky his fees for services rendered have been increased. ± ± Speck T. Kline ± </Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>702</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>703</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>704</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>705</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>706</uiIndex>
+		<Subject>Notice of Fee Increase</Subject>
+		<Message>Please note due to Wildcat's outstanding performance in Arulco her experience is now reflected with a salary increase. ± ± Speck T. Kline ±</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>707</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<!-- Arsenal -->
+		<uiIndex>708</uiIndex>
+		<Subject>Notice of Fee Increase</Subject>
+		<Message>Please note due to Arsenal's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>709</uiIndex>
+		<Subject>Notice of Fee Increase</Subject>
+		<Message>Please note due to Ash's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>710</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>711</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>712</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>713</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>714</uiIndex>
+		<Subject>Notice of Fee Increase</Subject>
+		<Message>Please note due to Sioux's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>715</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>716</uiIndex>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>717</uiIndex>
+		<Subject>Notice of Fee Increase</Subject>
+		<Message>Please note due to Disco's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>718</uiIndex>
+		<Subject>Notice of Fee Increase</Subject>
+		<Message>Please note due to Eskimo's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
+	</EMAIL>
+	<EMAIL>
+		<uiIndex>719</uiIndex>
+		<Subject>Notice of Fee Increase</Subject>
+		<Message>Please note due to Hustler's outstanding performance in Arulco his experience is now reflected with a salary increase. ± ± Speck T. Kline ± </Message>
 	</EMAIL>
 </EMAIL_MERC_LEVEL_UP>

@@ -19,39 +19,39 @@ MouthY		 -  position of mouth Y (required)
 	</FACE>
 	<FACE>
 		<uiIndex>1</uiIndex>
-		<Name>CARLOS</Name>
+		<Name>Carlos</Name>
 		<FaceIndex>58</FaceIndex>
-		<EyesX>12</EyesX>
-		<EyesY>9</EyesY>
-		<MouthX>9</MouthX>
-		<MouthY>25</MouthY>
+		<EyesX>8</EyesX>
+		<EyesY>8</EyesY>
+		<MouthX>7</MouthX>
+		<MouthY>24</MouthY>
 	</FACE>
 	<FACE>
 		<uiIndex>2</uiIndex>
-		<Name>IRA</Name>
+		<Name>Ira</Name>
 		<FaceIndex>59</FaceIndex>
-		<EyesX>7</EyesX>
-		<EyesY>9</EyesY>
-		<MouthX>9</MouthX>
-		<MouthY>28</MouthY>
+		<EyesX>10</EyesX>
+		<EyesY>8</EyesY>
+		<MouthX>8</MouthX>
+		<MouthY>26</MouthY>
 	</FACE>
 	<FACE>
 		<uiIndex>3</uiIndex>
-		<Name>FRAZZLER</Name>
+		<Name>Dimitri</Name>
 		<FaceIndex>60</FaceIndex>
-		<EyesX>8</EyesX>
+		<EyesX>7</EyesX>
 		<EyesY>8</EyesY>
-		<MouthX>10</MouthX>
-		<MouthY>27</MouthY>
+		<MouthX>7</MouthX>
+		<MouthY>26</MouthY>
 	</FACE>
 	<FACE>
 		<uiIndex>4</uiIndex>
-		<Name>DEVIN</Name>
+		<Name>Devin</Name>
 		<FaceIndex>61</FaceIndex>
-		<EyesX>9</EyesX>
-		<EyesY>4</EyesY>
+		<EyesX>6</EyesX>
+		<EyesY>7</EyesY>
 		<MouthX>7</MouthX>
-		<MouthY>22</MouthY>
+		<MouthY>23</MouthY>
 	</FACE>
 	<FACE>
 		<uiIndex>5</uiIndex>
@@ -64,12 +64,12 @@ MouthY		 -  position of mouth Y (required)
 	</FACE>
 	<FACE>
 		<uiIndex>6</uiIndex>
-		<Name>63</Name>
+		<Name>Hamous</Name>
 		<FaceIndex>63</FaceIndex>
-		<EyesX>4</EyesX>
-		<EyesY>3</EyesY>
-		<MouthX>7</MouthX>
-		<MouthY>26</MouthY>
+		<EyesX>8</EyesX>
+		<EyesY>7</EyesY>
+		<MouthX>8</MouthX>
+		<MouthY>23</MouthY>
 	</FACE>
 	<FACE>
 		<uiIndex>7</uiIndex>
@@ -82,12 +82,12 @@ MouthY		 -  position of mouth Y (required)
 	</FACE>
 	<FACE>
 		<uiIndex>8</uiIndex>
-		<Name>65</Name>
+		<Name>RPC65</Name>
 		<FaceIndex>65</FaceIndex>
-		<EyesX>7</EyesX>
-		<EyesY>5</EyesY>
-		<MouthX>11</MouthX>
-		<MouthY>25</MouthY>
+		<EyesX>0</EyesX>
+		<EyesY>0</EyesY>
+		<MouthX>0</MouthX>
+		<MouthY>0</MouthY>
 	</FACE>
 	<FACE>
 		<uiIndex>9</uiIndex>
@@ -108,22 +108,13 @@ MouthY		 -  position of mouth Y (required)
 		<MouthY>25</MouthY>
 	</FACE>
 	<FACE>
-		<uiIndex>11</uiIndex>
-		<Name>IGGY</Name>
-		<FaceIndex>68</FaceIndex>
-		<EyesX>6</EyesX>
-		<EyesY>9</EyesY>
-		<MouthX>6</MouthX>
-		<MouthY>28</MouthY>
-	</FACE>
-	<FACE>
 		<uiIndex>12</uiIndex>
-		<Name>VINCE</Name>
+		<Name>Vince</Name>
 		<FaceIndex>69</FaceIndex>
-		<EyesX>14</EyesX>
-		<EyesY>8</EyesY>
-		<MouthX>17</MouthX>
-		<MouthY>28</MouthY>
+		<EyesX>8</EyesX>
+		<EyesY>9</EyesY>
+		<MouthX>7</MouthX>
+		<MouthY>25</MouthY>
 	</FACE>
 	<FACE>
 		<uiIndex>13</uiIndex>
@@ -136,30 +127,21 @@ MouthY		 -  position of mouth Y (required)
 	</FACE>
 	<FACE>
 		<uiIndex>14</uiIndex>
-		<Name>CARL</Name>
+		<Name>RPC71</Name>
 		<FaceIndex>71</FaceIndex>
 		<EyesX>9</EyesX>
-		<EyesY>3</EyesY>
+		<EyesY>7</EyesY>
 		<MouthX>8</MouthX>
-		<MouthY>25</MouthY>
+		<MouthY>22</MouthY>
 	</FACE>
 	<FACE>
 		<uiIndex>15</uiIndex>
-		<Name>MADDOG</Name>
+		<Name>Maddog</Name>
 		<FaceIndex>72</FaceIndex>
 		<EyesX>9</EyesX>
 		<EyesY>7</EyesY>
 		<MouthX>9</MouthX>
-		<MouthY>24</MouthY>
-	</FACE>
-	<FACE>
-		<uiIndex>16</uiIndex>
-		<Name>73</Name>
-		<FaceIndex>73</FaceIndex>
-		<EyesX>6</EyesX>
-		<EyesY>1</EyesY>
-		<MouthX>6</MouthX>
-		<MouthY>21</MouthY>
+		<MouthY>25</MouthY>
 	</FACE>
 	<FACE>
 		<uiIndex>17</uiIndex>
@@ -180,15 +162,6 @@ MouthY		 -  position of mouth Y (required)
 		<MouthY>27</MouthY>
 	</FACE>
 	<FACE>
-		<uiIndex>19</uiIndex>
-		<Name>Darrel</Name>
-		<FaceIndex>84</FaceIndex>
-		<EyesX>8</EyesX>
-		<EyesY>3</EyesY>
-		<MouthX>12</MouthX>
-		<MouthY>24</MouthY>
-	</FACE>
-	<FACE>
 		<uiIndex>20</uiIndex>
 		<Name>MARIA</Name>
 		<FaceIndex>88</FaceIndex>
@@ -196,15 +169,6 @@ MouthY		 -  position of mouth Y (required)
 		<EyesY>3</EyesY>
 		<MouthX>8</MouthX>
 		<MouthY>23</MouthY>
-	</FACE>
-	<FACE>
-		<uiIndex>21</uiIndex>
-		<Name>JOEY</Name>
-		<FaceIndex>90</FaceIndex>
-		<EyesX>7</EyesX>
-		<EyesY>10</EyesY>
-		<MouthX>7</MouthX>
-		<MouthY>30</MouthY>
 	</FACE>
 	<FACE>
 		<uiIndex>22</uiIndex>
@@ -243,15 +207,6 @@ MouthY		 -  position of mouth Y (required)
 		<MouthY>24</MouthY>
 	</FACE>
 	<FACE>
-		<uiIndex>26</uiIndex>
-		<Name>Iggy</Name>
-		<FaceIndex>140</FaceIndex>
-		<EyesX>4</EyesX>
-		<EyesY>6</EyesY>
-		<MouthX>5</MouthX>
-		<MouthY>22</MouthY>
-	</FACE>
-	<FACE>
 		<uiIndex>27</uiIndex>
 		<Name>Miner</Name>
 		<FaceIndex>148</FaceIndex>
@@ -288,24 +243,6 @@ MouthY		 -  position of mouth Y (required)
 		<MouthY>22</MouthY>
 	</FACE>
 	<FACE>
-		<uiIndex>31</uiIndex>
-		<Name>Jerry</Name>
-		<FaceIndex>215</FaceIndex>
-		<EyesX>9</EyesX>
-		<EyesY>3</EyesY>
-		<MouthX>8</MouthX>
-		<MouthY>25</MouthY>
-	</FACE>
-	<FACE>
-		<uiIndex>32</uiIndex>
-		<Name>Dwight</Name>
-		<FaceIndex>202</FaceIndex>
-		<EyesX>10</EyesX>
-		<EyesY>5</EyesY>
-		<MouthX>12</MouthX>
-		<MouthY>26</MouthY>
-	</FACE>
-	<FACE>
 		<uiIndex>33</uiIndex>
 		<Name>Mike</Name>
 		<FaceIndex>149</FaceIndex>
@@ -322,5 +259,167 @@ MouthY		 -  position of mouth Y (required)
 		<EyesY>9</EyesY>
 		<MouthX>9</MouthX>
 		<MouthY>27</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>48</uiIndex>
+		<Name>Iggy</Name>
+		<FaceIndex>68</FaceIndex>
+		<EyesX>4</EyesX>
+		<EyesY>6</EyesY>
+		<MouthX>5</MouthX>
+		<MouthY>22</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>46</uiIndex>
+		<Name>Darrel</Name>
+		<FaceIndex>73</FaceIndex>
+		<EyesX>8</EyesX>
+		<EyesY>3</EyesY>
+		<MouthX>12</MouthX>
+		<MouthY>24</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>43</uiIndex>
+		<Name>CARL</Name>
+		<FaceIndex>90</FaceIndex>
+		<EyesX>9</EyesX>
+		<EyesY>3</EyesY>
+		<MouthX>8</MouthX>
+		<MouthY>25</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>44</uiIndex>
+		<Name>MADDOG</Name>
+		<FaceIndex>103</FaceIndex>
+		<EyesX>9</EyesX>
+		<EyesY>7</EyesY>
+		<MouthX>9</MouthX>
+		<MouthY>24</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>47</uiIndex>
+		<Name>JOEY</Name>
+		<FaceIndex>114</FaceIndex>
+		<EyesX>7</EyesX>
+		<EyesY>10</EyesY>
+		<MouthX>7</MouthX>
+		<MouthY>30</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>35</uiIndex>
+		<Name>CARLOS</Name>
+		<FaceIndex>558</FaceIndex>
+		<EyesX>12</EyesX>
+		<EyesY>9</EyesY>
+		<MouthX>9</MouthX>
+		<MouthY>25</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>36</uiIndex>
+		<Name>IRA</Name>
+		<FaceIndex>559</FaceIndex>
+		<EyesX>7</EyesX>
+		<EyesY>9</EyesY>
+		<MouthX>9</MouthX>
+		<MouthY>28</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>37</uiIndex>
+		<Name>FRAZZLER</Name>
+		<FaceIndex>560</FaceIndex>
+		<EyesX>8</EyesX>
+		<EyesY>8</EyesY>
+		<MouthX>10</MouthX>
+		<MouthY>27</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>38</uiIndex>
+		<Name>DEVIN</Name>
+		<FaceIndex>561</FaceIndex>
+		<EyesX>9</EyesX>
+		<EyesY>4</EyesY>
+		<MouthX>7</MouthX>
+		<MouthY>22</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>39</uiIndex>
+		<Name>63</Name>
+		<FaceIndex>563</FaceIndex>
+		<EyesX>4</EyesX>
+		<EyesY>3</EyesY>
+		<MouthX>7</MouthX>
+		<MouthY>26</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>40</uiIndex>
+		<Name>65</Name>
+		<FaceIndex>565</FaceIndex>
+		<EyesX>7</EyesX>
+		<EyesY>5</EyesY>
+		<MouthX>11</MouthX>
+		<MouthY>25</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>41</uiIndex>
+		<Name>IGGY</Name>
+		<FaceIndex>568</FaceIndex>
+		<EyesX>6</EyesX>
+		<EyesY>9</EyesY>
+		<MouthX>6</MouthX>
+		<MouthY>28</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>42</uiIndex>
+		<Name>VINCE</Name>
+		<FaceIndex>569</FaceIndex>
+		<EyesX>14</EyesX>
+		<EyesY>8</EyesY>
+		<MouthX>17</MouthX>
+		<MouthY>28</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>45</uiIndex>
+		<Name>73</Name>
+		<FaceIndex>573</FaceIndex>
+		<EyesX>6</EyesX>
+		<EyesY>1</EyesY>
+		<MouthX>6</MouthX>
+		<MouthY>21</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>50</uiIndex>
+		<Name>Dwight</Name>
+		<FaceIndex>702</FaceIndex>
+		<EyesX>10</EyesX>
+		<EyesY>5</EyesY>
+		<MouthX>12</MouthX>
+		<MouthY>26</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>49</uiIndex>
+		<Name>Jerry</Name>
+		<FaceIndex>715</FaceIndex>
+		<EyesX>9</EyesX>
+		<EyesY>3</EyesY>
+		<MouthX>8</MouthX>
+		<MouthY>25</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>51</uiIndex>
+		<Name>BUBBA</Name>
+		<FaceIndex>50</FaceIndex>
+		<EyesX>5</EyesX>
+		<EyesY>3</EyesY>
+		<MouthX>4</MouthX>
+		<MouthY>23</MouthY>
+	</FACE>
+	<FACE>
+		<uiIndex>52</uiIndex>
+		<Name>MORRIS</Name>
+		<FaceIndex>641</FaceIndex>
+		<EyesX>10</EyesX>
+		<EyesY>3</EyesY>
+		<MouthX>6</MouthX>
+		<MouthY>21</MouthY>
 	</FACE>
 </SMALLFACE>

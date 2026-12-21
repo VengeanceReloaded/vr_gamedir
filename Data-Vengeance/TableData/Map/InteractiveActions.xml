@@ -419,14 +419,15 @@
 	</ACTION>
 	
 	<!-- command console, Chitzena SAM -->
+	<!-- VR: the tiles of V:R's D2 map (SamSites.xml SAM 1); 1.13 has 10195 and 10196 -->
 	<ACTION>
 		<SectorGrid>D2</SectorGrid>
 		<sectorlevel>0</sectorlevel>
 		<szTileSetName>control.sti</szTileSetName>		
 		<usTileIndex>2</usTileIndex>
 		<usTileIndex>3</usTileIndex>
-		<sStructureGridno>10195</sStructureGridno>
-		<sStructureGridno>10196</sStructureGridno>
+		<sStructureGridno>13052</sStructureGridno>
+		<sStructureGridno>12892</sStructureGridno>
 		<sLevel>0</sLevel>
 		<sActionType>1</sActionType>
 		<difficulty>15</difficulty>
@@ -481,14 +482,15 @@
 	</ACTION>
 	
 	<!-- command console, central SAM -->
+	<!-- VR: the tiles of V:R's I8 map (SamSites.xml SAM 3); 1.13 has 16080 and 15920 -->
 	<ACTION>
 		<SectorGrid>I8</SectorGrid>
 		<sectorlevel>0</sectorlevel>
 		<szTileSetName>control.sti</szTileSetName>		
 		<usTileIndex>2</usTileIndex>
 		<usTileIndex>3</usTileIndex>
-		<sStructureGridno>16080</sStructureGridno>
 		<sStructureGridno>15920</sStructureGridno>
+		<sStructureGridno>15760</sStructureGridno>
 		<sLevel>0</sLevel>
 		<sActionType>1</sActionType>
 		<difficulty>15</difficulty>
@@ -546,6 +548,23 @@
 		<luaactionid>24</luaactionid>
 	</ACTION>
 	<!-- |||||||||||||||||||| MEDUNA SAM |||||||||||||||||||| -->
+	
+	<!-- |||||||||||||||||||| VR: AIRFIELD SAM |||||||||||||||||||| -->
+	<!-- VR: command console, Airfield SAM (N16, V:R's fifth SAM); a tile of the tile pool, found by its file name -->
+	<ACTION>
+		<SectorGrid>N16</SectorGrid>
+		<sectorlevel>0</sectorlevel>
+		<szTileSetName>control.sti</szTileSetName>
+		<usTileIndex>2</usTileIndex>
+		<usTileIndex>3</usTileIndex>
+		<sStructureGridno>5984</sStructureGridno>
+		<sStructureGridno>5983</sStructureGridno>
+		<sLevel>0</sLevel>
+		<sActionType>1</sActionType>
+		<difficulty>15</difficulty>
+		<luaactionid>42</luaactionid>
+	</ACTION>
+	<!-- |||||||||||||||||||| VR: AIRFIELD SAM |||||||||||||||||||| -->
 	
 	<!-- |||||||||||||||||||| MEDUNA PALACE BUNKER |||||||||||||||||||| -->
 	<!-- desktop PC, Meduna palace bunker, entrance -->

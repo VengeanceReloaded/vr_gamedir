@@ -106,7 +106,7 @@ Profil =
     VR_HANK   = 647,	-- VR: Keith's slot (147) before (Vengeance/VRProfiles.h)
     VR_COCKEYE = 639,	-- VR: Doreen's slot (139) before
     VR_MANUEL = 609,	-- VR: Martha's slot (109) before
-    VR_PACOS  = 590,	-- VR: Joey's slot (90) before
+    VR_PACOS = 114,	-- VR: Joey's slot (90) before
     VR_LARISSA = 632,	-- VR: Jenny's slot (132) before (Vengeance/VRProfiles.h)
 }
 
