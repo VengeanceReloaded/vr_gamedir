@@ -21,4 +21,4 @@ window, or set `fullscreen=false` in `ddraw.ini`. Playable packages will come as
 | `Data-Maps-Tiles` | Maps and tilesets |
 | `Data-AIMv53` | Weapons and items |
 | `Data-UI`, `Data-Weapon-Sounds`, `Data-Voice-Taunts`, `Data-Music` | Interface, sounds, shouts, music |
-| `VR-Docs` | Changelogs of the earlier versions, notes on the merged mods, the starting gear editor |
+| `VR-Docs` | Changelogs of the earlier versions, notes on the merged mods |
