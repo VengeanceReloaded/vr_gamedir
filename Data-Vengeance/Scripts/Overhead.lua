@@ -452,11 +452,9 @@ local function HandleMaryArrival( ID )
 	--new requirements: player close by
 	elseif ( PythSpacesAway( ID,8228) < 40 ) then
 	
-		-- VR: ClosestPC returns the tile and the distance (vr LuaInitNPCs.cpp); 1.13's call passed the distance in
-		-- as an argument, which Lua cannot fill, and both functions returned nothing
 		local sGridNo
 		sGridNo, sDist = ClosestPC( ID )
-		if ( not TileIsOutOfBounds( sGridNo ) and sDist > NPC_TALK_RADIUS * 2 ) then
+		if ( not sGridNo or ( not TileIsOutOfBounds( sGridNo ) and sDist > NPC_TALK_RADIUS * 2 ) ) then
 			--too far away
 			return
 		end
@@ -555,7 +553,7 @@ function HandleAtNewGridNo( ProfileId )
 			or ProfileId == Profil.VR_IGGY ) then
 	
 			local sGridNo, sDesiredMercDist = ClosestPC( ProfileId )
-			if ( not TileIsOutOfBounds( sGridNo ) ) then
+			if ( sGridNo and not TileIsOutOfBounds( sGridNo ) ) then
 				if ( sDesiredMercDist <= NPC_TALK_RADIUS * 2 ) then
 					CancelAIAction ( ProfileId ) 
 					if ( ProfileId == Profil.VR_IGGY ) then
