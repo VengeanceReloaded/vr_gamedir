@@ -5623,7 +5623,7 @@
 		<bNewSkillTrait2>7</bNewSkillTrait2>
 		<bNewSkillTrait3>11</bNewSkillTrait3>
 		<bBuddy1>558</bBuddy1>
-		<bBuddy2>559</bBuddy2>
+		<bBuddy2>224</bBuddy2>
 		<bBuddy3>255</bBuddy3>
 		<bBuddy4>255</bBuddy4>
 		<bBuddy5>255</bBuddy5>
@@ -18332,7 +18332,7 @@
 		<bBuddy5>255</bBuddy5>
 		<bLearnToLike>255</bLearnToLike>
 		<bLearnToLikeTime>0</bLearnToLikeTime>
-		<bHated1>580</bHated1>
+		<bHated1>228</bHated1>
 		<bHatedTime1>32</bHatedTime1>
 		<bHated2>255</bHated2>
 		<bHatedTime2>0</bHatedTime2>
@@ -21845,100 +21845,99 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>224</uiIndex>
-		<Type>0</Type>
-		<zName></zName>
-		<zNickname></zNickname>
-		<Type>0</Type>
-		<zName></zName>
-		<zNickname></zNickname>
-		<ubFaceIndex>714</ubFaceIndex>
-		<usEyesX>0</usEyesX>
-		<usEyesY>0</usEyesY>
-		<usMouthX>0</usMouthX>
-		<usMouthY>0</usMouthY>
+		<Type>3</Type>
+		<zName>Megan "Sparky" Roachburn</zName>
+		<zNickname>Sparky</zNickname>
+		<ubFaceIndex>224</ubFaceIndex>
+		<usEyesX>21</usEyesX>
+		<usEyesY>35</usEyesY>
+		<usMouthX>21</usMouthX>
+		<usMouthY>58</usMouthY>
 		<uiEyeDelay>0</uiEyeDelay>
 		<uiMouthDelay>0</uiMouthDelay>
-		<uiBlinkFrequency>0</uiBlinkFrequency>
-		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS></PANTS>
-		<VEST></VEST>
-		<SKIN></SKIN>
-		<HAIR></HAIR>
-		<bSex>0</bSex>
-		<ubBodyType>0</ubBodyType>
+		<uiBlinkFrequency>3000</uiBlinkFrequency>
+		<uiExpressionFrequency>2000</uiExpressionFrequency>
+		<PANTS>BLACKPANTS</PANTS>
+		<VEST>WHITEVEST</VEST>
+		<SKIN>PINKSKIN</SKIN>
+		<HAIR>BLONDHEAD</HAIR>
+		<bSex>1</bSex>
+		<ubBodyType>3</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
 		<bAttitude>0</bAttitude>
-		<bCharacterTrait>0</bCharacterTrait>
+		<bCharacterTrait>8</bCharacterTrait>
 		<bDisability>0</bDisability>
-		<ubNeedForSleep>0</ubNeedForSleep>
+		<ubNeedForSleep>6</ubNeedForSleep>
 		<bReputationTolerance>101</bReputationTolerance>
 		<bDeathRate>101</bDeathRate>
-		<bLifeMax>0</bLifeMax>
-		<bLife>0</bLife>
-		<bStrength>0</bStrength>
-		<bAgility>0</bAgility>
-		<bDexterity>0</bDexterity>
-		<bWisdom>0</bWisdom>
-		<bMarksmanship>0</bMarksmanship>
-		<bExplosive>0</bExplosive>
-		<bLeadership>0</bLeadership>
-		<bMedical>0</bMedical>
-		<bMechanical>0</bMechanical>
-		<bExpLevel>0</bExpLevel>
-		<bOldSkillTrait>0</bOldSkillTrait>
-		<bOldSkillTrait2>0</bOldSkillTrait2>
-		<bNewSkillTrait1>0</bNewSkillTrait1>
-		<bNewSkillTrait2>0</bNewSkillTrait2>
-		<bNewSkillTrait3>0</bNewSkillTrait3>
-		<bBuddy1>0</bBuddy1>
-		<bBuddy2>0</bBuddy2>
-		<bBuddy3>0</bBuddy3>
-		<bBuddy4>0</bBuddy4>
-		<bBuddy5>0</bBuddy5>
-		<bLearnToLike>0</bLearnToLike>
-		<bLearnToLikeTime>0</bLearnToLikeTime>
-		<bHated1>0</bHated1>
-		<bHatedTime1>0</bHatedTime1>
-		<bHated2>0</bHated2>
+		<bLifeMax>60</bLifeMax>
+		<bLife>60</bLife>
+		<bStrength>75</bStrength>
+		<bAgility>76</bAgility>
+		<bDexterity>96</bDexterity>
+		<bWisdom>59</bWisdom>
+		<bMarksmanship>55</bMarksmanship>
+		<bExplosive>1</bExplosive>
+		<bLeadership>36</bLeadership>
+		<bMedical>6</bMedical>
+		<bMechanical>94</bMechanical>
+		<bExpLevel>5</bExpLevel>
+		<bOldSkillTrait>10</bOldSkillTrait>
+		<bOldSkillTrait2>6</bOldSkillTrait2>
+		<bNewSkillTrait1>8</bNewSkillTrait1>
+		<bNewSkillTrait2>7</bNewSkillTrait2>
+		<bNewSkillTrait3>18</bNewSkillTrait3>
+		<bBuddy1>558</bBuddy1>
+		<bBuddy2>561</bBuddy2>
+		<bBuddy3>255</bBuddy3>
+		<bBuddy4>255</bBuddy4>
+		<bBuddy5>255</bBuddy5>
+		<bLearnToLike>3</bLearnToLike>
+		<bLearnToLikeTime>7</bLearnToLikeTime>
+		<bHated1>42</bHated1>
+		<bHatedTime1>4</bHatedTime1>
+		<bHated2>255</bHated2>
 		<bHatedTime2>0</bHatedTime2>
-		<bHated3>0</bHated3>
+		<bHated3>255</bHated3>
 		<bHatedTime3>0</bHatedTime3>
-		<bHated4>0</bHated4>
+		<bHated4>255</bHated4>
 		<bHatedTime4>0</bHatedTime4>
-		<bHated5>0</bHated5>
+		<bHated5>255</bHated5>
 		<bHatedTime5>0</bHatedTime5>
-		<bLearnToHate>0</bLearnToHate>
+		<bLearnToHate>255</bLearnToHate>
 		<bLearnToHateTime>0</bLearnToHateTime>
 		<bRace>0</bRace>
 		<bNationality>0</bNationality>
-		<bAppearance>0</bAppearance>
+		<bAppearance>3</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
 		<bRefinementCareLevel>0</bRefinementCareLevel>
-		<bHatedNationality>-1</bHatedNationality>
-		<bHatedNationalityCareLevel>0</bHatedNationalityCareLevel>
+		<bHatedNationality>0</bHatedNationality>
+		<bHatedNationalityCareLevel>1</bHatedNationalityCareLevel>
 		<bRacist>0</bRacist>
 		<bSexist>0</bSexist>
-		<sSalary>0</sSalary>
+		<sSalary>750</sSalary>
 		<uiWeeklySalary>0</uiWeeklySalary>
 		<uiBiWeeklySalary>0</uiBiWeeklySalary>
 		<bMedicalDeposit>0</bMedicalDeposit>
 		<sMedicalDepositAmount>0</sMedicalDepositAmount>
-		<usOptionalGearCost>0</usOptionalGearCost>
-		<bArmourAttractiveness>-1</bArmourAttractiveness>
-		<bMainGunAttractiveness>-1</bMainGunAttractiveness>
-		<fGoodGuy>0</fGoodGuy>
-		<usApproachFactorFriendly>100</usApproachFactorFriendly>
-		<usApproachFactorDirect>100</usApproachFactorDirect>
-		<usApproachFactorThreaten>100</usApproachFactorThreaten>
-		<usApproachFactorRecruit>100</usApproachFactorRecruit>
-		<sSectorX>0</sSectorX>
-		<sSectorY>0</sSectorY>
+		<usOptionalGearCost>2833</usOptionalGearCost>
+		<bArmourAttractiveness>25</bArmourAttractiveness>
+		<bMainGunAttractiveness>21</bMainGunAttractiveness>
+		<fGoodGuy>1</fGoodGuy>
+		<usApproachFactorFriendly>120</usApproachFactorFriendly>
+		<usApproachFactorDirect>80</usApproachFactorDirect>
+		<usApproachFactorThreaten>50</usApproachFactorThreaten>
+		<usApproachFactorRecruit>170</usApproachFactorRecruit>
+		<ubApproachVal>80 120 110 130</ubApproachVal>
+		<ubApproachMod>200 100 10 90  140 100 20 120  60 80 100 70</ubApproachMod>
+		<sSectorX>5</sSectorX>
+		<sSectorY>3</sSectorY>
 		<sSectorZ>0</sSectorZ>
 		<ubCivilianGroup>0</ubCivilianGroup>
-		<bTown>0</bTown>
-		<bTownAttachment>0</bTownAttachment>
-		<usBackground>224</usBackground>
+		<bTown>7</bTown>
+		<bTownAttachment>20</bTownAttachment>
+		<usBackground>59</usBackground>
 		<usVoiceIndex>224</usVoiceIndex>
 	</PROFILE>
 	<PROFILE>
@@ -22240,74 +22239,70 @@
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>228</uiIndex>
-		<Type>0</Type>
-		<zName></zName>
-		<zNickname></zNickname>
+		<Type>4</Type>
+		<zName>Dr. Ahmad "Doc" Koolhan</zName>
+		<zNickname>Doc</zNickname>
 		<ubFaceIndex>228</ubFaceIndex>
-		<Type>0</Type>
-		<zName></zName>
-		<zNickname></zNickname>
-		<ubFaceIndex>214</ubFaceIndex>
-		<usEyesX>0</usEyesX>
-		<usEyesY>0</usEyesY>
-		<usMouthX>0</usMouthX>
-		<usMouthY>0</usMouthY>
+		<usEyesX>15</usEyesX>
+		<usEyesY>27</usEyesY>
+		<usMouthX>14</usMouthX>
+		<usMouthY>60</usMouthY>
 		<uiEyeDelay>0</uiEyeDelay>
 		<uiMouthDelay>0</uiMouthDelay>
-		<uiBlinkFrequency>0</uiBlinkFrequency>
-		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS></PANTS>
-		<VEST></VEST>
-		<SKIN></SKIN>
-		<HAIR></HAIR>
+		<uiBlinkFrequency>3000</uiBlinkFrequency>
+		<uiExpressionFrequency>2000</uiExpressionFrequency>
+		<PANTS>TANPANTS</PANTS>
+		<VEST>BROWNVEST</VEST>
+		<SKIN>TANSKIN</SKIN>
+		<HAIR>BLACKHEAD</HAIR>
 		<bSex>0</bSex>
-		<ubBodyType>0</ubBodyType>
+		<ubBodyType>12</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
-		<bAttitude>0</bAttitude>
-		<bCharacterTrait>0</bCharacterTrait>
+		<bAttitude>1</bAttitude>
+		<bCharacterTrait>1</bCharacterTrait>
 		<bDisability>0</bDisability>
-		<ubNeedForSleep>0</ubNeedForSleep>
+		<ubNeedForSleep>7</ubNeedForSleep>
 		<bReputationTolerance>101</bReputationTolerance>
 		<bDeathRate>101</bDeathRate>
-		<bLifeMax>0</bLifeMax>
-		<bLife>0</bLife>
-		<bStrength>0</bStrength>
-		<bAgility>0</bAgility>
-		<bDexterity>0</bDexterity>
-		<bWisdom>0</bWisdom>
-		<bMarksmanship>0</bMarksmanship>
+		<bLifeMax>74</bLifeMax>
+		<bLife>74</bLife>
+		<bStrength>80</bStrength>
+		<bAgility>77</bAgility>
+		<bDexterity>61</bDexterity>
+		<bWisdom>83</bWisdom>
+		<bMarksmanship>67</bMarksmanship>
 		<bExplosive>0</bExplosive>
-		<bLeadership>0</bLeadership>
-		<bMedical>0</bMedical>
-		<bMechanical>0</bMechanical>
-		<bExpLevel>0</bExpLevel>
-		<bOldSkillTrait>0</bOldSkillTrait>
-		<bOldSkillTrait2>0</bOldSkillTrait2>
-		<bNewSkillTrait1>0</bNewSkillTrait1>
-		<bNewSkillTrait2>0</bNewSkillTrait2>
-		<bNewSkillTrait3>0</bNewSkillTrait3>
-		<bBuddy1>0</bBuddy1>
-		<bBuddy2>0</bBuddy2>
-		<bBuddy3>0</bBuddy3>
-		<bBuddy4>0</bBuddy4>
-		<bBuddy5>0</bBuddy5>
-		<bLearnToLike>0</bLearnToLike>
+		<bLeadership>56</bLeadership>
+		<bMedical>88</bMedical>
+		<bMechanical>3</bMechanical>
+		<bExpLevel>3</bExpLevel>
+		<bOldSkillTrait>13</bOldSkillTrait>
+		<bOldSkillTrait2>13</bOldSkillTrait2>
+		<bNewSkillTrait1>9</bNewSkillTrait1>
+		<bNewSkillTrait2>7</bNewSkillTrait2>
+		<bNewSkillTrait3>18</bNewSkillTrait3>
+		<bBuddy1>255</bBuddy1>
+		<bBuddy2>255</bBuddy2>
+		<bBuddy3>255</bBuddy3>
+		<bBuddy4>255</bBuddy4>
+		<bBuddy5>255</bBuddy5>
+		<bLearnToLike>255</bLearnToLike>
 		<bLearnToLikeTime>0</bLearnToLikeTime>
-		<bHated1>0</bHated1>
+		<bHated1>255</bHated1>
 		<bHatedTime1>0</bHatedTime1>
-		<bHated2>0</bHated2>
+		<bHated2>255</bHated2>
 		<bHatedTime2>0</bHatedTime2>
-		<bHated3>0</bHated3>
+		<bHated3>255</bHated3>
 		<bHatedTime3>0</bHatedTime3>
-		<bHated4>0</bHated4>
+		<bHated4>255</bHated4>
 		<bHatedTime4>0</bHatedTime4>
-		<bHated5>0</bHated5>
+		<bHated5>255</bHated5>
 		<bHatedTime5>0</bHatedTime5>
-		<bLearnToHate>0</bLearnToHate>
+		<bLearnToHate>255</bLearnToHate>
 		<bLearnToHateTime>0</bLearnToHateTime>
 		<bRace>0</bRace>
-		<bNationality>0</bNationality>
-		<bAppearance>0</bAppearance>
+		<bNationality>60</bNationality>
+		<bAppearance>2</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
 		<bRefinementCareLevel>0</bRefinementCareLevel>
@@ -22320,97 +22315,96 @@
 		<uiBiWeeklySalary>0</uiBiWeeklySalary>
 		<bMedicalDeposit>0</bMedicalDeposit>
 		<sMedicalDepositAmount>0</sMedicalDepositAmount>
-		<usOptionalGearCost>0</usOptionalGearCost>
+		<usOptionalGearCost>300</usOptionalGearCost>
 		<bArmourAttractiveness>-1</bArmourAttractiveness>
 		<bMainGunAttractiveness>-1</bMainGunAttractiveness>
-		<fGoodGuy>0</fGoodGuy>
+		<fGoodGuy>1</fGoodGuy>
 		<usApproachFactorFriendly>100</usApproachFactorFriendly>
 		<usApproachFactorDirect>100</usApproachFactorDirect>
 		<usApproachFactorThreaten>100</usApproachFactorThreaten>
 		<usApproachFactorRecruit>100</usApproachFactorRecruit>
-		<sSectorX>0</sSectorX>
-		<sSectorY>0</sSectorY>
+		<ubApproachVal>140 90 110 0</ubApproachVal>
+		<ubApproachMod>120 120 160 0  90 70 110 0  30 70 150 0</ubApproachMod>
+		<sSectorX>9</sSectorX>
+		<sSectorY>4</sSectorY>
 		<sSectorZ>0</sSectorZ>
-		<ubCivilianGroup>0</ubCivilianGroup>
-		<bTown>0</bTown>
-		<bTownAttachment>0</bTownAttachment>
-		<usBackground>228</usBackground>
+		<ubCivilianGroup>8</ubCivilianGroup>
+		<bTown>6</bTown>
+		<bTownAttachment>53</bTownAttachment>
+		<usBackground>80</usBackground>
 		<usVoiceIndex>228</usVoiceIndex>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>229</uiIndex>
-		<Type>0</Type>
-		<zName></zName>
-		<zNickname></zNickname>
-		<Type>0</Type>
-		<zName></zName>
-		<zNickname></zNickname>
-		<ubFaceIndex>714</ubFaceIndex>
-		<usEyesX>0</usEyesX>
-		<usEyesY>0</usEyesY>
-		<usMouthX>0</usMouthX>
-		<usMouthY>0</usMouthY>
+		<Type>3</Type>
+		<zName>Manuel Rivas</zName>
+		<zNickname>Manuel</zNickname>
+		<ubFaceIndex>229</ubFaceIndex>
+		<usEyesX>32</usEyesX>
+		<usEyesY>26</usEyesY>
+		<usMouthX>18</usMouthX>
+		<usMouthY>58</usMouthY>
 		<uiEyeDelay>0</uiEyeDelay>
 		<uiMouthDelay>0</uiMouthDelay>
-		<uiBlinkFrequency>0</uiBlinkFrequency>
-		<uiExpressionFrequency>0</uiExpressionFrequency>
-		<PANTS></PANTS>
-		<VEST></VEST>
-		<SKIN></SKIN>
-		<HAIR></HAIR>
+		<uiBlinkFrequency>3000</uiBlinkFrequency>
+		<uiExpressionFrequency>2000</uiExpressionFrequency>
+		<PANTS>BLACKPANTS</PANTS>
+		<VEST>BROWNVEST</VEST>
+		<SKIN>TANSKIN</SKIN>
+		<HAIR>BLACKHEAD</HAIR>
 		<bSex>0</bSex>
-		<ubBodyType>0</ubBodyType>
+		<ubBodyType>17</ubBodyType>
 		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
-		<bAttitude>0</bAttitude>
-		<bCharacterTrait>0</bCharacterTrait>
+		<bAttitude>2</bAttitude>
+		<bCharacterTrait>2</bCharacterTrait>
 		<bDisability>0</bDisability>
-		<ubNeedForSleep>0</ubNeedForSleep>
+		<ubNeedForSleep>3</ubNeedForSleep>
 		<bReputationTolerance>101</bReputationTolerance>
 		<bDeathRate>101</bDeathRate>
-		<bLifeMax>0</bLifeMax>
-		<bLife>0</bLife>
-		<bStrength>0</bStrength>
-		<bAgility>0</bAgility>
-		<bDexterity>0</bDexterity>
-		<bWisdom>0</bWisdom>
-		<bMarksmanship>0</bMarksmanship>
-		<bExplosive>0</bExplosive>
-		<bLeadership>0</bLeadership>
-		<bMedical>0</bMedical>
-		<bMechanical>0</bMechanical>
-		<bExpLevel>0</bExpLevel>
-		<bOldSkillTrait>0</bOldSkillTrait>
-		<bOldSkillTrait2>0</bOldSkillTrait2>
-		<bNewSkillTrait1>0</bNewSkillTrait1>
-		<bNewSkillTrait2>0</bNewSkillTrait2>
-		<bNewSkillTrait3>0</bNewSkillTrait3>
-		<bBuddy1>0</bBuddy1>
-		<bBuddy2>0</bBuddy2>
-		<bBuddy3>0</bBuddy3>
-		<bBuddy4>0</bBuddy4>
-		<bBuddy5>0</bBuddy5>
-		<bLearnToLike>0</bLearnToLike>
-		<bLearnToLikeTime>0</bLearnToLikeTime>
-		<bHated1>0</bHated1>
-		<bHatedTime1>0</bHatedTime1>
-		<bHated2>0</bHated2>
+		<bLifeMax>76</bLifeMax>
+		<bLife>76</bLife>
+		<bStrength>76</bStrength>
+		<bAgility>72</bAgility>
+		<bDexterity>91</bDexterity>
+		<bWisdom>83</bWisdom>
+		<bMarksmanship>78</bMarksmanship>
+		<bExplosive>22</bExplosive>
+		<bLeadership>45</bLeadership>
+		<bMedical>40</bMedical>
+		<bMechanical>10</bMechanical>
+		<bExpLevel>4</bExpLevel>
+		<bOldSkillTrait>9</bOldSkillTrait>
+		<bOldSkillTrait2>9</bOldSkillTrait2>
+		<bNewSkillTrait1>4</bNewSkillTrait1>
+		<bNewSkillTrait2>14</bNewSkillTrait2>
+		<bNewSkillTrait3>15</bNewSkillTrait3>
+		<bBuddy1>224</bBuddy1>
+		<bBuddy2>560</bBuddy2>
+		<bBuddy3>57</bBuddy3>
+		<bBuddy4>558</bBuddy4>
+		<bBuddy5>50</bBuddy5>
+		<bLearnToLike>569</bLearnToLike>
+		<bLearnToLikeTime>10</bLearnToLikeTime>
+		<bHated1>50</bHated1>
+		<bHatedTime1>72</bHatedTime1>
+		<bHated2>255</bHated2>
 		<bHatedTime2>0</bHatedTime2>
-		<bHated3>0</bHated3>
+		<bHated3>255</bHated3>
 		<bHatedTime3>0</bHatedTime3>
-		<bHated4>0</bHated4>
+		<bHated4>255</bHated4>
 		<bHatedTime4>0</bHatedTime4>
-		<bHated5>0</bHated5>
+		<bHated5>255</bHated5>
 		<bHatedTime5>0</bHatedTime5>
-		<bLearnToHate>0</bLearnToHate>
+		<bLearnToHate>255</bLearnToHate>
 		<bLearnToHateTime>0</bLearnToHateTime>
-		<bRace>0</bRace>
-		<bNationality>0</bNationality>
+		<bRace>4</bRace>
+		<bNationality>18</bNationality>
 		<bAppearance>0</bAppearance>
 		<bAppearanceCareLevel>0</bAppearanceCareLevel>
 		<bRefinement>0</bRefinement>
 		<bRefinementCareLevel>0</bRefinementCareLevel>
-		<bHatedNationality>-1</bHatedNationality>
-		<bHatedNationalityCareLevel>0</bHatedNationalityCareLevel>
+		<bHatedNationality>23</bHatedNationality>
+		<bHatedNationalityCareLevel>1</bHatedNationalityCareLevel>
 		<bRacist>0</bRacist>
 		<bSexist>0</bSexist>
 		<sSalary>0</sSalary>
@@ -22418,21 +22412,23 @@
 		<uiBiWeeklySalary>0</uiBiWeeklySalary>
 		<bMedicalDeposit>0</bMedicalDeposit>
 		<sMedicalDepositAmount>0</sMedicalDepositAmount>
-		<usOptionalGearCost>0</usOptionalGearCost>
-		<bArmourAttractiveness>-1</bArmourAttractiveness>
-		<bMainGunAttractiveness>-1</bMainGunAttractiveness>
-		<fGoodGuy>0</fGoodGuy>
+		<usOptionalGearCost>866</usOptionalGearCost>
+		<bArmourAttractiveness>28</bArmourAttractiveness>
+		<bMainGunAttractiveness>19</bMainGunAttractiveness>
+		<fGoodGuy>1</fGoodGuy>
 		<usApproachFactorFriendly>100</usApproachFactorFriendly>
 		<usApproachFactorDirect>100</usApproachFactorDirect>
 		<usApproachFactorThreaten>100</usApproachFactorThreaten>
 		<usApproachFactorRecruit>100</usApproachFactorRecruit>
-		<sSectorX>0</sSectorX>
-		<sSectorY>0</sSectorY>
+		<ubApproachVal>120 100 150 0</ubApproachVal>
+		<ubApproachMod>100 100 100 0  130 100 80 0  200 150 70 0</ubApproachMod>
+		<sSectorX>8</sSectorX>
+		<sSectorY>7</sSectorY>
 		<sSectorZ>0</sSectorZ>
-		<ubCivilianGroup>0</ubCivilianGroup>
-		<bTown>0</bTown>
-		<bTownAttachment>0</bTownAttachment>
-		<usBackground>229</usBackground>
+		<ubCivilianGroup>15</ubCivilianGroup>
+		<bTown>6</bTown>
+		<bTownAttachment>51</bTownAttachment>
+		<usBackground>109</usBackground>
 		<usVoiceIndex>229</usVoiceIndex>
 	</PROFILE>
 	<PROFILE>
@@ -25555,7 +25551,7 @@
 		<bOldSkillTrait2>10</bOldSkillTrait2>
 		<bNewSkillTrait1>10</bNewSkillTrait1>
 		<bNewSkillTrait2>15</bNewSkillTrait2>
-		<bBuddy1>559</bBuddy1>
+		<bBuddy1>224</bBuddy1>
 		<bBuddy2>33</bBuddy2>
 		<bBuddy3>255</bBuddy3>
 		<bBuddy4>255</bBuddy4>
@@ -25607,103 +25603,6 @@
 		<bTownAttachment>20</bTownAttachment>
 		<usBackground>58</usBackground>
 		<usVoiceIndex>558</usVoiceIndex>
-	</PROFILE>
-	<PROFILE>
-		<uiIndex>559</uiIndex>
-		<Type>3</Type>
-		<zName>Megan "Sparky" Roachburn</zName>
-		<zNickname>Sparky</zNickname>
-		<ubFaceIndex>559</ubFaceIndex>
-		<usEyesX>21</usEyesX>
-		<usEyesY>35</usEyesY>
-		<usMouthX>21</usMouthX>
-		<usMouthY>58</usMouthY>
-		<uiEyeDelay>0</uiEyeDelay>
-		<uiMouthDelay>0</uiMouthDelay>
-		<uiBlinkFrequency>3000</uiBlinkFrequency>
-		<uiExpressionFrequency>2000</uiExpressionFrequency>
-		<PANTS>BLACKPANTS</PANTS>
-		<VEST>WHITEVEST</VEST>
-		<SKIN>PINKSKIN</SKIN>
-		<HAIR>BLONDHEAD</HAIR>
-		<bSex>1</bSex>
-		<ubBodyType>3</ubBodyType>
-		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
-		<bAttitude>0</bAttitude>
-		<bCharacterTrait>8</bCharacterTrait>
-		<bDisability>0</bDisability>
-		<ubNeedForSleep>6</ubNeedForSleep>
-		<bReputationTolerance>101</bReputationTolerance>
-		<bDeathRate>101</bDeathRate>
-		<bLifeMax>60</bLifeMax>
-		<bLife>60</bLife>
-		<bStrength>75</bStrength>
-		<bAgility>76</bAgility>
-		<bDexterity>96</bDexterity>
-		<bWisdom>59</bWisdom>
-		<bMarksmanship>55</bMarksmanship>
-		<bExplosive>1</bExplosive>
-		<bLeadership>36</bLeadership>
-		<bMedical>6</bMedical>
-		<bMechanical>94</bMechanical>
-		<bExpLevel>5</bExpLevel>
-		<bOldSkillTrait>10</bOldSkillTrait>
-		<bOldSkillTrait2>6</bOldSkillTrait2>
-		<bNewSkillTrait1>8</bNewSkillTrait1>
-		<bNewSkillTrait2>7</bNewSkillTrait2>
-		<bNewSkillTrait3>18</bNewSkillTrait3>
-		<bBuddy1>558</bBuddy1>
-		<bBuddy2>561</bBuddy2>
-		<bBuddy3>255</bBuddy3>
-		<bBuddy4>255</bBuddy4>
-		<bBuddy5>255</bBuddy5>
-		<bLearnToLike>3</bLearnToLike>
-		<bLearnToLikeTime>7</bLearnToLikeTime>
-		<bHated1>42</bHated1>
-		<bHatedTime1>4</bHatedTime1>
-		<bHated2>255</bHated2>
-		<bHatedTime2>0</bHatedTime2>
-		<bHated3>255</bHated3>
-		<bHatedTime3>0</bHatedTime3>
-		<bHated4>255</bHated4>
-		<bHatedTime4>0</bHatedTime4>
-		<bHated5>255</bHated5>
-		<bHatedTime5>0</bHatedTime5>
-		<bLearnToHate>255</bLearnToHate>
-		<bLearnToHateTime>0</bLearnToHateTime>
-		<bRace>0</bRace>
-		<bNationality>0</bNationality>
-		<bAppearance>3</bAppearance>
-		<bAppearanceCareLevel>0</bAppearanceCareLevel>
-		<bRefinement>0</bRefinement>
-		<bRefinementCareLevel>0</bRefinementCareLevel>
-		<bHatedNationality>0</bHatedNationality>
-		<bHatedNationalityCareLevel>1</bHatedNationalityCareLevel>
-		<bRacist>0</bRacist>
-		<bSexist>0</bSexist>
-		<sSalary>750</sSalary>
-		<uiWeeklySalary>0</uiWeeklySalary>
-		<uiBiWeeklySalary>0</uiBiWeeklySalary>
-		<bMedicalDeposit>0</bMedicalDeposit>
-		<sMedicalDepositAmount>0</sMedicalDepositAmount>
-		<usOptionalGearCost>2833</usOptionalGearCost>
-		<bArmourAttractiveness>25</bArmourAttractiveness>
-		<bMainGunAttractiveness>21</bMainGunAttractiveness>
-		<fGoodGuy>1</fGoodGuy>
-		<usApproachFactorFriendly>120</usApproachFactorFriendly>
-		<usApproachFactorDirect>80</usApproachFactorDirect>
-		<usApproachFactorThreaten>50</usApproachFactorThreaten>
-		<usApproachFactorRecruit>170</usApproachFactorRecruit>
-		<ubApproachVal>80 120 110 130</ubApproachVal>
-		<ubApproachMod>200 100 10 90  140 100 20 120  60 80 100 70</ubApproachMod>
-		<sSectorX>5</sSectorX>
-		<sSectorY>3</sSectorY>
-		<sSectorZ>0</sSectorZ>
-		<ubCivilianGroup>0</ubCivilianGroup>
-		<bTown>7</bTown>
-		<bTownAttachment>20</bTownAttachment>
-		<usBackground>59</usBackground>
-		<usVoiceIndex>559</usVoiceIndex>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>560</uiIndex>
@@ -25846,7 +25745,7 @@
 		<bNewSkillTrait1>17</bNewSkillTrait1>
 		<bNewSkillTrait2>21</bNewSkillTrait2>
 		<bNewSkillTrait3>0</bNewSkillTrait3>
-		<bBuddy1>559</bBuddy1>
+		<bBuddy1>224</bBuddy1>
 		<bBuddy2>26</bBuddy2>
 		<bBuddy3>255</bBuddy3>
 		<bBuddy4>255</bBuddy4>
@@ -26389,103 +26288,6 @@
 		<VRKeepsOnQuote>62</VRKeepsOnQuote>
 	</PROFILE>
 	<PROFILE>
-		<uiIndex>580</uiIndex>
-		<Type>4</Type>
-		<zName>Dr. Ahmad "Doc" Koolhan</zName>
-		<zNickname>Doc</zNickname>
-		<ubFaceIndex>580</ubFaceIndex>
-		<usEyesX>15</usEyesX>
-		<usEyesY>27</usEyesY>
-		<usMouthX>14</usMouthX>
-		<usMouthY>60</usMouthY>
-		<uiEyeDelay>0</uiEyeDelay>
-		<uiMouthDelay>0</uiMouthDelay>
-		<uiBlinkFrequency>3000</uiBlinkFrequency>
-		<uiExpressionFrequency>2000</uiExpressionFrequency>
-		<PANTS>TANPANTS</PANTS>
-		<VEST>BROWNVEST</VEST>
-		<SKIN>TANSKIN</SKIN>
-		<HAIR>BLACKHEAD</HAIR>
-		<bSex>0</bSex>
-		<ubBodyType>12</ubBodyType>
-		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
-		<bAttitude>1</bAttitude>
-		<bCharacterTrait>1</bCharacterTrait>
-		<bDisability>0</bDisability>
-		<ubNeedForSleep>7</ubNeedForSleep>
-		<bReputationTolerance>101</bReputationTolerance>
-		<bDeathRate>101</bDeathRate>
-		<bLifeMax>74</bLifeMax>
-		<bLife>74</bLife>
-		<bStrength>80</bStrength>
-		<bAgility>77</bAgility>
-		<bDexterity>61</bDexterity>
-		<bWisdom>83</bWisdom>
-		<bMarksmanship>67</bMarksmanship>
-		<bExplosive>0</bExplosive>
-		<bLeadership>56</bLeadership>
-		<bMedical>88</bMedical>
-		<bMechanical>3</bMechanical>
-		<bExpLevel>3</bExpLevel>
-		<bOldSkillTrait>13</bOldSkillTrait>
-		<bOldSkillTrait2>13</bOldSkillTrait2>
-		<bNewSkillTrait1>9</bNewSkillTrait1>
-		<bNewSkillTrait2>7</bNewSkillTrait2>
-		<bNewSkillTrait3>18</bNewSkillTrait3>
-		<bBuddy1>255</bBuddy1>
-		<bBuddy2>255</bBuddy2>
-		<bBuddy3>255</bBuddy3>
-		<bBuddy4>255</bBuddy4>
-		<bBuddy5>255</bBuddy5>
-		<bLearnToLike>255</bLearnToLike>
-		<bLearnToLikeTime>0</bLearnToLikeTime>
-		<bHated1>255</bHated1>
-		<bHatedTime1>0</bHatedTime1>
-		<bHated2>255</bHated2>
-		<bHatedTime2>0</bHatedTime2>
-		<bHated3>255</bHated3>
-		<bHatedTime3>0</bHatedTime3>
-		<bHated4>255</bHated4>
-		<bHatedTime4>0</bHatedTime4>
-		<bHated5>255</bHated5>
-		<bHatedTime5>0</bHatedTime5>
-		<bLearnToHate>255</bLearnToHate>
-		<bLearnToHateTime>0</bLearnToHateTime>
-		<bRace>0</bRace>
-		<bNationality>60</bNationality>
-		<bAppearance>2</bAppearance>
-		<bAppearanceCareLevel>0</bAppearanceCareLevel>
-		<bRefinement>0</bRefinement>
-		<bRefinementCareLevel>0</bRefinementCareLevel>
-		<bHatedNationality>-1</bHatedNationality>
-		<bHatedNationalityCareLevel>0</bHatedNationalityCareLevel>
-		<bRacist>0</bRacist>
-		<bSexist>0</bSexist>
-		<sSalary>0</sSalary>
-		<uiWeeklySalary>0</uiWeeklySalary>
-		<uiBiWeeklySalary>0</uiBiWeeklySalary>
-		<bMedicalDeposit>0</bMedicalDeposit>
-		<sMedicalDepositAmount>0</sMedicalDepositAmount>
-		<usOptionalGearCost>300</usOptionalGearCost>
-		<bArmourAttractiveness>-1</bArmourAttractiveness>
-		<bMainGunAttractiveness>-1</bMainGunAttractiveness>
-		<fGoodGuy>1</fGoodGuy>
-		<usApproachFactorFriendly>100</usApproachFactorFriendly>
-		<usApproachFactorDirect>100</usApproachFactorDirect>
-		<usApproachFactorThreaten>100</usApproachFactorThreaten>
-		<usApproachFactorRecruit>100</usApproachFactorRecruit>
-		<ubApproachVal>140 90 110 0</ubApproachVal>
-		<ubApproachMod>120 120 160 0  90 70 110 0  30 70 150 0</ubApproachMod>
-		<sSectorX>9</sSectorX>
-		<sSectorY>4</sSectorY>
-		<sSectorZ>0</sSectorZ>
-		<ubCivilianGroup>8</ubCivilianGroup>
-		<bTown>6</bTown>
-		<bTownAttachment>53</bTownAttachment>
-		<usBackground>80</usBackground>
-		<usVoiceIndex>580</usVoiceIndex>
-	</PROFILE>
-	<PROFILE>
 		<uiIndex>600</uiIndex>
 		<Type>4</Type>
 		<zName>Natsuko Iwa</zName>
@@ -26678,103 +26480,6 @@
 		<bTownAttachment>50</bTownAttachment>
 		<usBackground>103</usBackground>
 		<usVoiceIndex>603</usVoiceIndex>
-	</PROFILE>
-	<PROFILE>
-		<uiIndex>609</uiIndex>
-		<Type>3</Type>
-		<zName>Manuel Rivas</zName>
-		<zNickname>Manuel</zNickname>
-		<ubFaceIndex>609</ubFaceIndex>
-		<usEyesX>32</usEyesX>
-		<usEyesY>26</usEyesY>
-		<usMouthX>18</usMouthX>
-		<usMouthY>58</usMouthY>
-		<uiEyeDelay>0</uiEyeDelay>
-		<uiMouthDelay>0</uiMouthDelay>
-		<uiBlinkFrequency>3000</uiBlinkFrequency>
-		<uiExpressionFrequency>2000</uiExpressionFrequency>
-		<PANTS>BLACKPANTS</PANTS>
-		<VEST>BROWNVEST</VEST>
-		<SKIN>TANSKIN</SKIN>
-		<HAIR>BLACKHEAD</HAIR>
-		<bSex>0</bSex>
-		<ubBodyType>17</ubBodyType>
-		<uiBodyTypeSubFlags>0</uiBodyTypeSubFlags>
-		<bAttitude>2</bAttitude>
-		<bCharacterTrait>2</bCharacterTrait>
-		<bDisability>0</bDisability>
-		<ubNeedForSleep>3</ubNeedForSleep>
-		<bReputationTolerance>101</bReputationTolerance>
-		<bDeathRate>101</bDeathRate>
-		<bLifeMax>76</bLifeMax>
-		<bLife>76</bLife>
-		<bStrength>76</bStrength>
-		<bAgility>72</bAgility>
-		<bDexterity>91</bDexterity>
-		<bWisdom>83</bWisdom>
-		<bMarksmanship>78</bMarksmanship>
-		<bExplosive>22</bExplosive>
-		<bLeadership>45</bLeadership>
-		<bMedical>40</bMedical>
-		<bMechanical>10</bMechanical>
-		<bExpLevel>4</bExpLevel>
-		<bOldSkillTrait>9</bOldSkillTrait>
-		<bOldSkillTrait2>9</bOldSkillTrait2>
-		<bNewSkillTrait1>4</bNewSkillTrait1>
-		<bNewSkillTrait2>14</bNewSkillTrait2>
-		<bNewSkillTrait3>15</bNewSkillTrait3>
-		<bBuddy1>559</bBuddy1>
-		<bBuddy2>560</bBuddy2>
-		<bBuddy3>57</bBuddy3>
-		<bBuddy4>558</bBuddy4>
-		<bBuddy5>50</bBuddy5>
-		<bLearnToLike>569</bLearnToLike>
-		<bLearnToLikeTime>10</bLearnToLikeTime>
-		<bHated1>50</bHated1>
-		<bHatedTime1>72</bHatedTime1>
-		<bHated2>255</bHated2>
-		<bHatedTime2>0</bHatedTime2>
-		<bHated3>255</bHated3>
-		<bHatedTime3>0</bHatedTime3>
-		<bHated4>255</bHated4>
-		<bHatedTime4>0</bHatedTime4>
-		<bHated5>255</bHated5>
-		<bHatedTime5>0</bHatedTime5>
-		<bLearnToHate>255</bLearnToHate>
-		<bLearnToHateTime>0</bLearnToHateTime>
-		<bRace>4</bRace>
-		<bNationality>18</bNationality>
-		<bAppearance>0</bAppearance>
-		<bAppearanceCareLevel>0</bAppearanceCareLevel>
-		<bRefinement>0</bRefinement>
-		<bRefinementCareLevel>0</bRefinementCareLevel>
-		<bHatedNationality>23</bHatedNationality>
-		<bHatedNationalityCareLevel>1</bHatedNationalityCareLevel>
-		<bRacist>0</bRacist>
-		<bSexist>0</bSexist>
-		<sSalary>0</sSalary>
-		<uiWeeklySalary>0</uiWeeklySalary>
-		<uiBiWeeklySalary>0</uiBiWeeklySalary>
-		<bMedicalDeposit>0</bMedicalDeposit>
-		<sMedicalDepositAmount>0</sMedicalDepositAmount>
-		<usOptionalGearCost>866</usOptionalGearCost>
-		<bArmourAttractiveness>28</bArmourAttractiveness>
-		<bMainGunAttractiveness>19</bMainGunAttractiveness>
-		<fGoodGuy>1</fGoodGuy>
-		<usApproachFactorFriendly>100</usApproachFactorFriendly>
-		<usApproachFactorDirect>100</usApproachFactorDirect>
-		<usApproachFactorThreaten>100</usApproachFactorThreaten>
-		<usApproachFactorRecruit>100</usApproachFactorRecruit>
-		<ubApproachVal>120 100 150 0</ubApproachVal>
-		<ubApproachMod>100 100 100 0  130 100 80 0  200 150 70 0</ubApproachMod>
-		<sSectorX>8</sSectorX>
-		<sSectorY>7</sSectorY>
-		<sSectorZ>0</sSectorZ>
-		<ubCivilianGroup>15</ubCivilianGroup>
-		<bTown>6</bTown>
-		<bTownAttachment>51</bTownAttachment>
-		<usBackground>109</usBackground>
-		<usVoiceIndex>609</usVoiceIndex>
 	</PROFILE>
 	<PROFILE>
 		<uiIndex>611</uiIndex>
@@ -29807,7 +29512,7 @@
 		<bLearnToLikeTime>10</bLearnToLikeTime>
 		<bHated1>35</bHated1>
 		<bHatedTime1>25</bHatedTime1>
-		<bHated2>559</bHated2>
+		<bHated2>224</bHated2>
 		<bHatedTime2>50</bHatedTime2>
 		<bHated3>255</bHated3>
 		<bHatedTime3>0</bHatedTime3>
@@ -29894,7 +29599,7 @@
 		<bNewSkillTrait2>5</bNewSkillTrait2>
 		<bNewSkillTrait3>18</bNewSkillTrait3>
 		<bNewSkillTrait4>24</bNewSkillTrait4>
-		<bBuddy1>559</bBuddy1>
+		<bBuddy1>224</bBuddy1>
 		<bBuddy2>253</bBuddy2>
 		<bBuddy3>255</bBuddy3>
 		<bBuddy4>255</bBuddy4>

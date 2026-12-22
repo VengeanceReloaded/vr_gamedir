@@ -4644,24 +4644,6 @@ RandomScientific        - 0/1 disabled/enabled random Scientific
 		<RandomScientific>1</RandomScientific>
 	</PROFILE>
 	<PROFILE>
-		<uiIndex>559</uiIndex>
-		<Name>Ira</Name>
-		<Enabled>1</Enabled>
-		<BaseAttribute>45</BaseAttribute>
-		<RandomExpLevel>1</RandomExpLevel>
-		<RandomLife>1</RandomLife>
-		<RandomAgility>1</RandomAgility>
-		<RandomDexterity>1</RandomDexterity>
-		<RandomStrength>1</RandomStrength>		
-		<RandomLeadership>1</RandomLeadership>
-		<RandomWisdom>1</RandomWisdom>
-		<RandomMarksmanship>1</RandomMarksmanship>
-		<RandomMechanical>1</RandomMechanical>
-		<RandomExplosive>1</RandomExplosive>
-		<RandomMedical>1</RandomMedical>
-		<RandomScientific>1</RandomScientific>
-	</PROFILE>
-	<PROFILE>
 		<uiIndex>560</uiIndex>
 		<Name>Dimitri</Name>
 		<Enabled>1</Enabled>
@@ -4788,24 +4770,6 @@ RandomScientific        - 0/1 disabled/enabled random Scientific
 		<RandomScientific>1</RandomScientific>
 	</PROFILE>
 	<PROFILE>
-		<uiIndex>580</uiIndex>
-		<Name>Steve</Name>
-		<Enabled>0</Enabled>
-		<BaseAttribute>45</BaseAttribute>
-		<RandomExpLevel>1</RandomExpLevel>
-		<RandomLife>1</RandomLife>
-		<RandomAgility>1</RandomAgility>
-		<RandomDexterity>1</RandomDexterity>
-		<RandomStrength>1</RandomStrength>		
-		<RandomLeadership>1</RandomLeadership>
-		<RandomWisdom>1</RandomWisdom>
-		<RandomMarksmanship>1</RandomMarksmanship>
-		<RandomMechanical>1</RandomMechanical>
-		<RandomExplosive>1</RandomExplosive>
-		<RandomMedical>1</RandomMedical>
-		<RandomScientific>1</RandomScientific>
-	</PROFILE>
-	<PROFILE>
 		<uiIndex>600</uiIndex>
 		<Name>Father</Name>
 		<Enabled>0</Enabled>
@@ -4826,24 +4790,6 @@ RandomScientific        - 0/1 disabled/enabled random Scientific
 	<PROFILE>
 		<uiIndex>603</uiIndex>
 		<Name>Gordon</Name>
-		<Enabled>0</Enabled>
-		<BaseAttribute>45</BaseAttribute>
-		<RandomExpLevel>1</RandomExpLevel>
-		<RandomLife>1</RandomLife>
-		<RandomAgility>1</RandomAgility>
-		<RandomDexterity>1</RandomDexterity>
-		<RandomStrength>1</RandomStrength>		
-		<RandomLeadership>1</RandomLeadership>
-		<RandomWisdom>1</RandomWisdom>
-		<RandomMarksmanship>1</RandomMarksmanship>
-		<RandomMechanical>1</RandomMechanical>
-		<RandomExplosive>1</RandomExplosive>
-		<RandomMedical>1</RandomMedical>
-		<RandomScientific>1</RandomScientific>
-	</PROFILE>
-	<PROFILE>
-		<uiIndex>609</uiIndex>
-		<Name>Martha</Name>
 		<Enabled>0</Enabled>
 		<BaseAttribute>45</BaseAttribute>
 		<RandomExpLevel>1</RandomExpLevel>

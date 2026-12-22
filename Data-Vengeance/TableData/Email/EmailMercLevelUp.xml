@@ -1130,10 +1130,10 @@ Message:		The email message body
 		<Subject>Notice of Fee Increase</Subject>
 		<Message>Please do not answer. Following Gary's personal improvement, his fees for services rendered have been reestimated.  ± ± Speck T. Kline ± </Message>
 	</EMAIL>
-	<EMAIL>
+	<EMAIL>		
 		<uiIndex>224</uiIndex>
-		<Subject>Notice of Fee Increase</Subject>
-		<Message>Please take note of this notification. Due to Sparky's significantly improved performance her salary has been increased.  ± ± Speck T. Kline ± </Message>
+		<Subject>Subject: None</Subject>
+		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>225</uiIndex>
@@ -1329,11 +1329,6 @@ Message:		The email message body
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
 	</EMAIL>
-	<EMAIL>		
-		<uiIndex>559</uiIndex>
-		<Subject>Subject: None</Subject>
-		<Message>Message : None</Message>
-	</EMAIL>
 	<EMAIL>
 		<uiIndex>560</uiIndex>
 		<Subject>Subject: None</Subject>
@@ -1370,22 +1365,12 @@ Message:		The email message body
 		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
-		<uiIndex>580</uiIndex>
-		<Subject>Subject: None</Subject>
-		<Message>Message : None</Message>
-	</EMAIL>
-	<EMAIL>
 		<uiIndex>600</uiIndex>
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
 	</EMAIL>
 	<EMAIL>
 		<uiIndex>603</uiIndex>
-		<Subject>Subject: None</Subject>
-		<Message>Message : None</Message>
-	</EMAIL>
-	<EMAIL>
-		<uiIndex>609</uiIndex>
 		<Subject>Subject: None</Subject>
 		<Message>Message : None</Message>
 	</EMAIL>

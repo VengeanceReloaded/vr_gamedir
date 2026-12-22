@@ -268,7 +268,7 @@ Profil =
 	VR_TNT = 561,		-- VR: Devin's slot (61) before
 	VR_COBRA = 563,		-- VR: Hamous's slot (63) before
 	VR_JEEP = 662,		-- VR: the ice cream truck's slot (162) before
-	VR_DOC = 580,		-- VR: Willis's slot (80) before
+	VR_DOC = 228,		-- VR: Willis's slot (80) before
 }
 
 Facts = 
