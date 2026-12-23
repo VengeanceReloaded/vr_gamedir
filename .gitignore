@@ -28,6 +28,8 @@ unins000.exe
 unins000.ini
 unins000.msg
 Launch Jagged Alliance 2.lnk
+goggame-galaxyFileList.ini
+webcache.zip
 
 # 1.13
 /Base/
@@ -53,6 +55,10 @@ vfs_config.JA2113.ini
 vfs_config.JA2Vanilla.ini
 vfs_config.UB113.ini
 vfs_config.UBVanilla.ini
+german.cp
+transfer_rules.txt
+SFI Source Code license agreement.txt
+JA2_113-Version.txt
 
 # Misc
 dplayerx.dll
@@ -61,6 +67,9 @@ fmod.dll
 libwine.dll
 sound.log
 wined3d.dll
+DDrawCompat*
+VR-Version.txt
+*.pdb
 Profiles/UserProfile_Vengeance/vfs.log
 Profiles/UserProfile_Vengeance/ERROR_REPORT.ini
 Profiles/UserProfile_Vengeance/ErrorMessages.txt
