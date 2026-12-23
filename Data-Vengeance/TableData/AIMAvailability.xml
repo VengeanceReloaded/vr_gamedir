@@ -317,8 +317,9 @@ Important: When USE_PROFILE_DATA_FROM_XML = FALSE, you can only remove mercs fro
 	</AIM>
 	<AIM>
 		<uiIndex>60</uiIndex>
-		<ProfilId>-1</ProfilId>
-		<AimBioID>-1</AimBioID>
+		<description>Frazzler, lost in Arulco: shown missing until hired there</description>
+		<ProfilId>560</ProfilId>
+		<AimBioID>76</AimBioID>
 	</AIM>
 	<AIM>
 		<uiIndex>61</uiIndex>
